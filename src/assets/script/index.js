@@ -2,6 +2,7 @@
 'use strict';
 
 import '../css/index.css';
+import { renderWorkCards, initAboutStats } from './additional.js';
 
 /* ── 0. GSAP ScrollSmoother ── */
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -344,24 +345,10 @@ ScrollTrigger.create({
   }
 });
 
+
 /* ── 11b. About stat counters ── */
-ScrollTrigger.create({
-  trigger: '.abt-stats',
-  start: 'top 80%',
-  once: true,
-  onEnter: () => {
-    const abtStats = [
-      { id: 'abtProjects', v: 300, suffix: '+', float: false },
-      { id: 'abtReviews', v: 100, suffix: 'K', float: false },
-      { id: 'abtYears', v: 10, suffix: '+', float: false },
-      { id: 'abtTeam', v: 280, suffix: '+', float: false }
-    ];
-    abtStats.forEach((s, i) => {
-      const el = document.getElementById(s.id);
-      if (el) setTimeout(() => cnt(el, s.v, s.suffix, 1200, s.float), i * 80);
-    });
-  }
-});
+initAboutStats();
+
 
 /* ── 12. Proof marquee: clone tracks for seamless loop ── */
 document.querySelectorAll('.proof-track').forEach(track => {
@@ -371,6 +358,7 @@ document.querySelectorAll('.proof-track').forEach(track => {
 
 /* ── 14. Case Studies — Card Stack Animation (v4) ── */
 (function () {
+  renderWorkCards();
   const stackContainer = document.querySelector('.work-section-pin-wrap');
   const cards = gsap.utils.toArray('.work-section-card');
   const cardInners = gsap.utils.toArray('.work-section-card-inner');
