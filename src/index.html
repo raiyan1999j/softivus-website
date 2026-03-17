@@ -1,0 +1,2020 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Softivus — Engineering Digital Excellence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&family=Lexend:wght@300;400;500;600;700&family=Fira+Code:wght@400;500;600&family=Satisfy&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" type="text/css"
+    href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+</head>
+
+<body>
+
+  <!-- FIX: Skip to main content — keyboard accessibility -->
+  <a href="#hero-main" class="skip-link">Skip to main content</a>
+
+  <!-- Cursor — shown only via CSS @media (pointer: fine) -->
+  <div class="cursor-dot" id="cD" aria-hidden="true"></div>
+  <div class="cursor-round" id="cR" aria-hidden="true"></div>
+
+  <include-header />
+
+  <div id="smooth-wrapper">
+    <div id="smooth-content">
+
+      <!-- ═══ HERO ═══ -->
+      <section class="hero" aria-label="Softivus — Engineering Digital Excellence">
+        <!-- Hero Background Video -->
+        <video class="hero-video" id="heroVideo" autoplay muted loop playsinline aria-hidden="true">
+          <source src="assets/resources/herovideo.mp4" type="video/mp4">
+        </video>
+        <div class="hero-video-overlay" aria-hidden="true"></div>
+
+        <!-- Main Content -->
+        <div class="hero-main" id="hero-main">
+
+          <!-- Status badge -->
+          <div class="hero-badge" role="status" aria-label="System online">
+            <span class="hero-badge-dot" aria-hidden="true"></span>
+            System Online
+          </div>
+
+          <div class="hero-title-wrap" data-text="DIGITAL PRODUCTS THAT SCALE">
+            <h1 class="hero-title" aria-label="Digital Products That Scale">
+              <span aria-hidden="true">Digital Products</span><br aria-hidden="true" />
+              <span aria-hidden="true">That </span><span class="hero-morph-container" aria-hidden="true"><span
+                  class="hero-morph" id="morphW" role="presentation">Scale</span></span>
+            </h1>
+            <span class="sr-only" id="morphAnnounce" aria-live="polite">Scale</span>
+          </div>
+
+          <p class="hero-sub">
+            From enterprise web apps to high&#8209;converting platforms — we partner with <strong>ambitious
+              brands</strong> to build, launch, and scale with precision engineering.
+          </p>
+
+          <div class="hero-btn">
+            <a href="#contact" class="hb hb-main">
+              Book a Strategy Call
+              <i class="ph ph-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="#work" class="hb hb-out">View Our Work</a>
+          </div>
+
+          <div class="hero-trust">
+            <div class="h-avatars" aria-hidden="true">
+              <img class="h-av" src="assets/resources/avatar/a1.webp" alt="" loading="eager" />
+              <img class="h-av" src="assets/resources/avatar/a2.webp" alt="" loading="eager" />
+              <img class="h-av" src="assets/resources/avatar/a3.webp" alt="" loading="eager" />
+              <img class="h-av" src="assets/resources/avatar/a4.webp" alt="" loading="eager" />
+              <span class="h-av h-av-count">+1K</span>
+            </div>
+            <div class="hero-trust-txt"><b>1,300+</b> clients across <b>40+</b> countries</div>
+          </div>
+
+          <!-- FIX #7: Scroll indicator -->
+          <div class="scroll-cue" aria-hidden="true">
+            <div class="scroll-cue-line"></div>
+            <span class="scroll-cue-label">Scroll</span>
+          </div>
+
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="hero-bar">
+
+          <div class="bottom-grid" role="list" aria-label="Core services">
+            <!-- Service group -->
+            <div class="feature-column" role="listitem">
+              <span class="feature-icon" aria-hidden="true"><i class="ph ph-monitor"></i></span>
+              <div class="feature-info">
+                <div class="feature-heading">Web Apps</div>
+                <div class="feature-title">SaaS / Enterprise</div>
+              </div>
+            </div>
+            <div class="feature-column" role="listitem">
+              <span class="feature-icon" aria-hidden="true"><i class="ph ph-device-mobile"></i></span>
+              <div class="feature-info">
+                <div class="feature-heading">Mobile</div>
+                <div class="feature-title">Cross-platform</div>
+              </div>
+            </div>
+            <div class="feature-column" role="listitem">
+              <span class="feature-icon" aria-hidden="true"><i class="ph ph-palette"></i></span>
+              <div class="feature-info">
+                <div class="feature-heading">UI / UX</div>
+                <div class="feature-title">Design Systems</div>
+              </div>
+            </div>
+            <div class="feature-column" role="listitem">
+              <span class="feature-icon" aria-hidden="true"><i class="ph ph-shield-check"></i></span>
+              <div class="feature-info">
+                <div class="feature-heading">Security</div>
+                <div class="feature-title">Audits</div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- SOCIAL PROOF -->
+      <section class="proof" aria-labelledby="proof-heading">
+
+        <!-- Heading with divider lines -->
+        <div class="proof-rule" aria-hidden="true">
+          <div class="proof-rule-line"></div>
+          <span class="proof-label">Trusted by teams across 40+ countries</span>
+          <div class="proof-rule-line"></div>
+        </div>
+        <h2 id="proof-heading" class="sr-only">Trusted by teams across 40+ countries</h2>
+
+        <!-- Marquee Row 1 — scrolls left -->
+        <div class="proof-marquee" aria-hidden="true">
+          <div class="proof-track proof-track--ltr">
+            <!-- Set 1 -->
+            <div class="proof-logo"><svg viewBox="0 0 120 28" fill="currentColor" aria-label="Lenovo"><text x="0" y="22"
+                  font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="24"
+                  letter-spacing="-0.5">Lenovo</text></svg></div>
+            <div class="proof-logo"><svg viewBox="0 0 150 28" fill="currentColor" aria-label="YouTube">
+                <rect x="0" y="3" width="28" height="20" rx="5" />
+                <polygon points="11,8 11,18 20,13" fill="var(--bg)" /><text x="34" y="21" font-family="Arial,sans-serif"
+                  font-weight="700" font-size="20">YouTube</text>
+              </svg></div>
+            <div class="proof-logo"><svg viewBox="0 0 100 32" fill="currentColor" aria-label="NBA">
+                <path d="M8 2h16c3.3 0 6 2.7 6 6v16c0 3.3-2.7 6-6 6H8c-3.3 0-6-2.7-6-6V8c0-3.3 2.7-6 6-6z" />
+                <circle cx="16" cy="16" r="8" fill="none" stroke="var(--bg)" stroke-width="1.5" />
+                <line x1="16" y1="8" x2="16" y2="24" stroke="var(--bg)" stroke-width="1" /><text x="38" y="24"
+                  font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="26"
+                  letter-spacing="1">NBA</text>
+              </svg></div>
+            <div class="proof-logo"><svg viewBox="0 0 170 32" fill="currentColor" aria-label="AUD"><text x="0" y="24"
+                  font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="26"
+                  letter-spacing="2">AUD</text>
+                <line x1="78" y1="4" x2="78" y2="28" stroke="currentColor" stroke-width="1.5" /><text x="86" y="12"
+                  font-family="Arial,sans-serif" font-weight="400" font-size="7.5"
+                  letter-spacing="0.5">AMERICAN</text><text x="86" y="20" font-family="Arial,sans-serif"
+                  font-weight="400" font-size="7.5" letter-spacing="0.5">UNIVERSITY</text><text x="86" y="28"
+                  font-family="Arial,sans-serif" font-weight="400" font-size="7.5" letter-spacing="0.5">IN DUBAI</text>
+              </svg></div>
+            <div class="proof-logo"><svg viewBox="0 0 140 28" fill="currentColor" aria-label="Dribbble">
+                <circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2.5" />
+                <path d="M4 20c6-2 12-8 14-18" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M10 2c2 8 2 16-2 24" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M2 14c8 0 16-2 24-6" fill="none" stroke="currentColor" stroke-width="2" /><text x="32" y="21"
+                  font-family="Arial,sans-serif" font-weight="700" font-size="20">Dribbble</text>
+              </svg></div>
+            <div class="proof-logo"><svg viewBox="0 0 100 28" fill="currentColor" aria-label="Lexus"><text x="0" y="22"
+                  font-family="Georgia,serif" font-weight="400" font-size="24" letter-spacing="4">LEXUS</text></svg>
+            </div>
+            <!-- Set 2 (duplicate for seamless loop) -->
+            <div class="proof-logo" aria-hidden="true"><svg viewBox="0 0 120 28" fill="currentColor"><text x="0" y="22"
+                  font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="24"
+                  letter-spacing="-0.5">Lenovo</text></svg></div>
+            <div class="proof-logo" aria-hidden="true"><svg viewBox="0 0 150 28" fill="currentColor">
+                <rect x="0" y="3" width="28" height="20" rx="5" />
+                <polygon points="11,8 11,18 20,13" fill="var(--bg)" /><text x="34" y="21" font-family="Arial,sans-serif"
+                  font-weight="700" font-size="20">YouTube</text>
+              </svg></div>
+            <div class="proof-logo" aria-hidden="true"><svg viewBox="0 0 100 32" fill="currentColor">
+                <path d="M8 2h16c3.3 0 6 2.7 6 6v16c0 3.3-2.7 6-6 6H8c-3.3 0-6-2.7-6-6V8c0-3.3 2.7-6 6-6z" />
+                <circle cx="16" cy="16" r="8" fill="none" stroke="var(--bg)" stroke-width="1.5" />
+                <line x1="16" y1="8" x2="16" y2="24" stroke="var(--bg)" stroke-width="1" /><text x="38" y="24"
+                  font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="26"
+                  letter-spacing="1">NBA</text>
+              </svg></div>
+            <div class="proof-logo" aria-hidden="true"><svg viewBox="0 0 170 32" fill="currentColor"><text x="0" y="24"
+                  font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="26"
+                  letter-spacing="2">AUD</text>
+                <line x1="78" y1="4" x2="78" y2="28" stroke="currentColor" stroke-width="1.5" /><text x="86" y="12"
+                  font-family="Arial,sans-serif" font-weight="400" font-size="7.5"
+                  letter-spacing="0.5">AMERICAN</text><text x="86" y="20" font-family="Arial,sans-serif"
+                  font-weight="400" font-size="7.5" letter-spacing="0.5">UNIVERSITY</text><text x="86" y="28"
+                  font-family="Arial,sans-serif" font-weight="400" font-size="7.5" letter-spacing="0.5">IN DUBAI</text>
+              </svg></div>
+            <div class="proof-logo" aria-hidden="true"><svg viewBox="0 0 140 28" fill="currentColor">
+                <circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2.5" />
+                <path d="M4 20c6-2 12-8 14-18" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M10 2c2 8 2 16-2 24" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M2 14c8 0 16-2 24-6" fill="none" stroke="currentColor" stroke-width="2" /><text x="32" y="21"
+                  font-family="Arial,sans-serif" font-weight="700" font-size="20">Dribbble</text>
+              </svg></div>
+            <div class="proof-logo" aria-hidden="true"><svg viewBox="0 0 100 28" fill="currentColor"><text x="0" y="22"
+                  font-family="Georgia,serif" font-weight="400" font-size="24" letter-spacing="4">LEXUS</text></svg>
+            </div>
+          </div>
+          <div class="proof-fade proof-fade--l"></div>
+          <div class="proof-fade proof-fade--r"></div>
+        </div>
+
+        <!-- Separator -->
+        <div class="proof-sep" aria-hidden="true"></div>
+
+        <!-- Marquee Row 2 — scrolls right -->
+        <div class="proof-marquee" aria-hidden="true">
+          <div class="proof-track proof-track--rtl">
+            <!-- Set 1 -->
+            <div class="proof-logo"><svg viewBox="0 0 140 36" fill="currentColor" aria-label="Toyota">
+                <ellipse cx="28" cy="14" rx="26" ry="13" fill="none" stroke="currentColor" stroke-width="2" />
+                <ellipse cx="28" cy="14" rx="16" ry="9" fill="none" stroke="currentColor" stroke-width="2" />
+                <ellipse cx="28" cy="14" rx="8" ry="13" fill="none" stroke="currentColor" stroke-width="2" /><text x="0"
+                  y="34" font-family="Arial,sans-serif" font-weight="700" font-size="12"
+                  letter-spacing="3">TOYOTA</text>
+              </svg></div>
+            <div class="proof-logo"><svg viewBox="0 0 100 28" fill="currentColor" aria-label="Near">
+                <path d="M4 22V6l6 8V6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                  stroke-linejoin="round" /><text x="22" y="22" font-family="Arial,sans-serif" font-weight="400"
+                  font-size="22">near</text>
+              </svg></div>
+            <div class="proof-logo"><svg viewBox="0 0 140 28" fill="currentColor" aria-label="Pampers">
+                <path
+                  d="M16 4c-3 0-7 4-7 10s4 10 7 10c2 0 3.5-1 4.5-3 1 2 2.5 3 4.5 3 3 0 7-4 7-10S28 4 25 4c-2 0-3.5 1-4.5 3C19.5 5 18 4 16 4z" />
+                <text x="36" y="21" font-family="Georgia,serif" font-weight="700" font-style="italic"
+                  font-size="22">Pampers</text>
+              </svg></div>
+            <div class="proof-logo"><svg viewBox="0 0 200 36" fill="currentColor"
+                aria-label="California Community Colleges">
+                <circle cx="16" cy="18" r="14" fill="none" stroke="currentColor" stroke-width="2" /><text x="16" y="22"
+                  font-family="Arial,sans-serif" font-weight="700" font-size="14" text-anchor="middle">C</text><text
+                  x="36" y="14" font-family="Arial,sans-serif" font-weight="400" font-size="9">California</text><text
+                  x="36" y="24" font-family="Arial,sans-serif" font-weight="400" font-size="9">Community</text><text
+                  x="36" y="34" font-family="Arial,sans-serif" font-weight="400" font-size="9">Colleges</text>
+              </svg></div>
+            <div class="proof-logo"><svg viewBox="0 0 60 28" fill="currentColor" aria-label="MIT"><text x="0" y="24"
+                  font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="28"
+                  letter-spacing="-1">MIT</text></svg></div>
+            <div class="proof-logo"><svg viewBox="0 0 40 40" fill="currentColor" aria-label="HP">
+                <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2.5" /><text x="20"
+                  y="27" font-family="Arial,sans-serif" font-weight="300" font-size="22" text-anchor="middle"
+                  letter-spacing="-1">hp</text>
+              </svg></div>
+            <!-- Set 2 (duplicate for seamless loop) -->
+            <div class="proof-logo" aria-hidden="true"><svg viewBox="0 0 140 36" fill="currentColor">
+                <ellipse cx="28" cy="14" rx="26" ry="13" fill="none" stroke="currentColor" stroke-width="2" />
+                <ellipse cx="28" cy="14" rx="16" ry="9" fill="none" stroke="currentColor" stroke-width="2" />
+                <ellipse cx="28" cy="14" rx="8" ry="13" fill="none" stroke="currentColor" stroke-width="2" /><text x="0"
+                  y="34" font-family="Arial,sans-serif" font-weight="700" font-size="12"
+                  letter-spacing="3">TOYOTA</text>
+              </svg></div>
+            <div class="proof-logo" aria-hidden="true"><svg viewBox="0 0 100 28" fill="currentColor">
+                <path d="M4 22V6l6 8V6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                  stroke-linejoin="round" /><text x="22" y="22" font-family="Arial,sans-serif" font-weight="400"
+                  font-size="22">near</text>
+              </svg></div>
+            <div class="proof-logo" aria-hidden="true"><svg viewBox="0 0 140 28" fill="currentColor">
+                <path
+                  d="M16 4c-3 0-7 4-7 10s4 10 7 10c2 0 3.5-1 4.5-3 1 2 2.5 3 4.5 3 3 0 7-4 7-10S28 4 25 4c-2 0-3.5 1-4.5 3C19.5 5 18 4 16 4z" />
+                <text x="36" y="21" font-family="Georgia,serif" font-weight="700" font-style="italic"
+                  font-size="22">Pampers</text>
+              </svg></div>
+            <div class="proof-logo" aria-hidden="true"><svg viewBox="0 0 200 36" fill="currentColor">
+                <circle cx="16" cy="18" r="14" fill="none" stroke="currentColor" stroke-width="2" /><text x="16" y="22"
+                  font-family="Arial,sans-serif" font-weight="700" font-size="14" text-anchor="middle">C</text><text
+                  x="36" y="14" font-family="Arial,sans-serif" font-weight="400" font-size="9">California</text><text
+                  x="36" y="24" font-family="Arial,sans-serif" font-weight="400" font-size="9">Community</text><text
+                  x="36" y="34" font-family="Arial,sans-serif" font-weight="400" font-size="9">Colleges</text>
+              </svg></div>
+            <div class="proof-logo" aria-hidden="true"><svg viewBox="0 0 60 28" fill="currentColor"><text x="0" y="24"
+                  font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="28"
+                  letter-spacing="-1">MIT</text></svg></div>
+            <div class="proof-logo" aria-hidden="true"><svg viewBox="0 0 40 40" fill="currentColor">
+                <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2.5" /><text x="20"
+                  y="27" font-family="Arial,sans-serif" font-weight="300" font-size="22" text-anchor="middle"
+                  letter-spacing="-1">hp</text>
+              </svg></div>
+          </div>
+          <div class="proof-fade proof-fade--l"></div>
+          <div class="proof-fade proof-fade--r"></div>
+        </div>
+
+      </section>
+
+      <!-- PROCESS -->
+      <section section-color="black" class="section is-cases-new">
+        <div section-color="black" class="height-cases">
+          <div class="cases-sticky-wrap">
+
+            <div class="section-header section-header--center case--new-heading-wrap _2">
+              <div class="section-rule reveal" aria-hidden="true">
+                <div class="section-rule-line"></div>
+                <span class="section-label">// Momentum</span>
+                <div class="section-rule-line"></div>
+              </div>
+              <h2 id="section-heading-conditional" class="sr-only">Our Momentum</h2>
+
+              <div class="reveal reveal-d1">
+                <h3 class="section-heading"><span class="section-heading-dim">Stages of </span>startup development</h3>
+                <p class="section-description">Examples of our most common engagement models into early-stage start-ups
+                  on
+                  different
+                  stages of the lifecycle.</p>
+              </div>
+            </div>
+
+            <div class="cards-cases">
+              <div class="cards-cases-left">
+                <div class="cards-cases-left-wrap">
+                  <div class="cases-cards-left-item first">
+                    <h3 class="cases-cards-left-item-heading">Pre-seed Bootstrapped</h3>
+                    <div class="cases-cards-left-item-text-wrap">
+                      <div class="cases-cards-left-item-text">This is POC stage. You have a hypothetical
+                        product idea, you want it done &amp; tested properly to know whether it’s worth
+                        the time and resources.</div>
+                      <div class="cases-cards-left-item-text"><span class="text-color-white">More than
+                          40%</span> of our clients on this stage get initial investment for MVPs
+                      </div>
+                    </div><a href="#" class="nav_link-c contact grey _2 hide w-inline-block">
+                      <div class="btn-text opacity-90">View detais</div>
+                      <div class="explode violet"></div>
+                    </a>
+                  </div>
+                  <div class="cases-cards-left-item second">
+                    <h3 class="cases-cards-left-item-heading">Seed</h3>
+                    <div class="cases-cards-left-item-text-wrap">
+                      <div class="cases-cards-left-item-text">This is an MVP stage. You approved a
+                        product-market fit and want to start working with real users, and start initial
+                        marketing efforts.</div>
+                      <div class="cases-cards-left-item-text"><span class="text-color-white">More than
+                          25%</span> of our clients get Series A investments to build full-scale
+                        product and start marketing</div>
+                    </div><a href="#" class="nav_link-c contact grey _2 hide w-inline-block">
+                      <div class="btn-text opacity-90">View detais</div>
+                      <div class="explode violet"></div>
+                    </a>
+                  </div>
+                  <div class="cases-cards-left-item">
+                    <h3 class="cases-cards-left-item-heading">Series A</h3>
+                    <div class="cases-cards-left-item-text-wrap">
+                      <div class="cases-cards-left-item-text">This is a product optimisation stage. You
+                        raised the investment and faced burn-rates while expanding further.</div>
+                      <div class="cases-cards-left-item-text">We’ve helped <span class="text-color-white">every
+                          start-up</span> we worked with at this stage
+                        to cut costs and improve user experience</div>
+                    </div><a href="#" class="nav_link-c contact grey _2 hide w-inline-block">
+                      <div class="btn-text opacity-90">View detais</div>
+                      <div class="explode violet"></div>
+                    </a>
+                  </div>
+                </div>
+                <div class="top-gradient"></div>
+                <div class="top-gradient-copy"></div>
+              </div>
+              <div class="cards-cases-right">
+                <div class="rotate-cards-flexbox-2">
+                  <div class="rotate-ellipse-2">
+                    <div class="rotate-card-2 card-1"></div>
+                    <div class="rotate-card-2 card-2"><img
+                        src="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1.webp"
+                        loading="lazy" sizes="(max-width: 1400px) 100vw, 1400px"
+                        srcset="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1-p-500.webp 500w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1-p-800.webp 800w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1-p-1080.webp 1080w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1.webp 1400w"
+                        alt="" class="case-rotate-img set-1">
+                    </div>
+                    <div class="rotate-card-2 card-3"><img
+                        src="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2.webp"
+                        loading="lazy" sizes="(max-width: 1400px) 100vw, 1400px"
+                        srcset="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2-p-500.webp 500w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2-p-800.webp 800w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2-p-1080.webp 1080w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2.webp 1400w"
+                        alt="" class="case-rotate-img set-2">
+                    </div>
+                    <div class="rotate-card-2 card-4"><img
+                        src="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3.webp"
+                        loading="lazy" sizes="(max-width: 1400px) 100vw, 1400px"
+                        srcset="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3-p-500.webp 500w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3-p-800.webp 800w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3-p-1080.webp 1080w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3.webp 1400w"
+                        alt="" class="case-rotate-img set-3">
+                    </div>
+                    <div class="rotate-card-2 card-5"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="case-mob-wrap">
+                <div class="case-mob-home">
+                  <div class="case-mob-home-img-block"><img
+                      src="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1.webp"
+                      loading="lazy" sizes="(max-width: 1400px) 100vw, 1400px"
+                      srcset="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1-p-500.webp 500w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1-p-800.webp 800w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1-p-1080.webp 1080w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1.webp 1400w"
+                      alt="" class="mob-case-home-img"></div>
+                  <div class="card-case-bot-item">
+                    <div class="card-case-bot-item-heading">Pre-seed Bootstrapped</div>
+                    <div class="card-case-bot-item-text">This is POC stage. You got hypothetical product
+                      idea, you want it done &amp; tested properly to know whether it’s worth time and
+                      resources.<br><br><span class="text-color-white">More than 40%</span> of our clients
+                      on this stage get initial investment for MVPs</div><a href="#"
+                      class="nav_link-c contact grey _2 w-inline-block">
+                      <div class="btn-text opacity-90">View detais</div>
+                      <div class="explode violet u-opacity-0"></div>
+                    </a>
+                  </div>
+                </div>
+                <div class="case-mob-home">
+                  <div class="case-mob-home-img-block"><img
+                      src="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2.webp"
+                      loading="lazy" sizes="(max-width: 1400px) 100vw, 1400px"
+                      srcset="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2-p-500.webp 500w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2-p-800.webp 800w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2-p-1080.webp 1080w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2.webp 1400w"
+                      alt="" class="mob-case-home-img"></div>
+                  <div class="card-case-bot-item">
+                    <div class="card-case-bot-item-heading">Seed</div>
+                    <div class="card-case-bot-item-text">This is an MVP stage. You approved a product-market
+                      fit and want to start working with real users, and start initial marketing
+                      efforts.<br><br><span class="text-color-white">More than 25%</span> of our clients
+                      get Series A investment to build full-scale product and start marketing</div><a href="#"
+                      class="nav_link-c contact grey _2 w-inline-block">
+                      <div class="btn-text opacity-90">View detais</div>
+                      <div class="explode violet u-opacity-0"></div>
+                    </a>
+                  </div>
+                </div>
+                <div class="case-mob-home">
+                  <div class="case-mob-home-img-block"><img
+                      src="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3.webp"
+                      loading="lazy" sizes="(max-width: 1400px) 100vw, 1400px"
+                      srcset="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3-p-500.webp 500w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3-p-800.webp 800w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3-p-1080.webp 1080w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3.webp 1400w"
+                      alt="" class="mob-case-home-img"></div>
+                  <div class="card-case-bot-item">
+                    <div class="card-case-bot-item-heading">Series A</div>
+                    <div class="card-case-bot-item-text">This is a product optimisation stage. You raised
+                      the investment and faced burn-rates while expanding further.<br><br>We’ve helped
+                      each and <span class="text-color-white">every start-up</span> we worked with at this
+                      stage to cut costs and improve user experience</div><a href="#"
+                      class="nav_link-c contact grey _2 w-inline-block">
+                      <div class="btn-text opacity-90">View detais</div>
+                      <div class="explode violet u-opacity-0"></div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- process temporary -->
+      <section>
+
+      </section>
+
+      <!-- SERVICES -->
+      <section class="sec svc" id="services" aria-labelledby="section-heading-conditional">
+
+        <div class="section-header section-header--center">
+          <div class="section-rule reveal" aria-hidden="true">
+            <div class="section-rule-line"></div>
+            <span class="section-label">// Services</span>
+            <div class="section-rule-line"></div>
+          </div>
+          <h2 id="section-heading-conditional" class="sr-only">Our Services</h2>
+
+          <div class="reveal reveal-d1">
+            <h3 class="section-heading"><span class="section-heading-dim">We Design </span>Build & <span
+                class="section-heading-teal">Ship</span>
+            </h3>
+            <p class="section-description">From first pixel to final deployment — every engagement is end-to-end,
+              in-house,
+              and
+              built
+              to perform.</p>
+          </div>
+        </div>
+
+        <div class="svc-v2-grid reveal" style="margin-bottom: clamp(80px, 10vw, 140px);">
+
+          <!-- Card 01: Web Application -->
+          <div class="svc-v2-card svc-v2-card--tall reveal reveal-d1">
+            <span class="svc-num" aria-hidden="true">01</span>
+            <h4 class="svc-v2-title">Web Application</h4>
+            <p class="svc-v2-desc">SaaS platforms and custom dashboards with real-time data pipelines. Multi-tenant
+              architectures serving 100K+ concurrent users.</p>
+            <div class="svc-tags">
+              <span class="svc-tag"><i class="ph ph-browser"></i> Next.js</span>
+              <span class="svc-tag"><i class="ph ph-server"></i> Laravel</span>
+              <span class="svc-tag"><i class="ph ph-atom"></i> React</span>
+              <span class="svc-tag"><i class="ph ph-node-js-logo"></i> Node.js</span>
+            </div>
+
+            <div class="svc-v2-viz">
+              <div class="viz-platforms">
+                <div class="plat-browser">
+                  <div class="plat-browser-header">
+                    <div class="plat-browser-dots"><span></span><span></span><span></span></div>
+                    <div class="plat-browser-bar"></div>
+                  </div>
+                  <div class="plat-browser-body">
+                    <div class="plat-app-layout">
+                      <div class="plat-app-sidebar">
+                        <div class="plat-side-item active"></div>
+                        <div class="plat-side-item"></div>
+                        <div class="plat-side-item"></div>
+                        <div class="plat-side-spacer"></div>
+                        <div class="plat-side-icon">
+                          <i class="ph-fill ph-sliders-horizontal plat-icon--pulse"></i>
+                        </div>
+                      </div>
+                      <div class="plat-app-main">
+                        <div class="plat-hub-card">
+                          <div class="plat-hub-viz">
+                            <div class="plat-hub-gear">
+                              <i class="ph-fill ph-gear-six plat-icon--spin"></i>
+                            </div>
+                            <div class="plat-hub-rings">
+                              <span></span><span></span><span></span>
+                            </div>
+                          </div>
+                          <div class="plat-hub-info">
+                            <div class="plat-hub-line" style="width: 80%"></div>
+                            <div class="plat-hub-line" style="width: 50%"></div>
+                          </div>
+                        </div>
+                        <div class="plat-stats-row">
+                          <div class="plat-mini-card"></div>
+                          <div class="plat-mini-card"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button class="svc-toggle" aria-expanded="false">
+              <span>View Details</span>
+              <i class="ph ph-plus" aria-hidden="true"></i>
+            </button>
+            <div class="svc-expand">
+              <div class="svc-expand-inner">
+                <ul class="svc-highlights">
+                  <li>End-to-end from database design to production</li>
+                  <li>Integrates with Stripe, Twilio, and 30+ services</li>
+                  <li>Average time-to-MVP: 8 weeks</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 02: Web Development -->
+          <div class="svc-v2-card svc-v2-card--med reveal reveal-d2">
+            <span class="svc-num" aria-hidden="true">02</span>
+            <h4 class="svc-v2-title">WordPress Dev</h4>
+            <p class="svc-v2-desc">Custom Gutenberg blocks, Full Site Editing themes, and WooCommerce stores handling
+              $1M+ monthly volume.</p>
+            <div class="svc-tags">
+              <span class="svc-tag"><i class="ph ph-palette"></i> Theme Dev</span>
+              <span class="svc-tag"><i class="ph ph-puzzle-piece"></i> Plugins</span>
+              <span class="svc-tag"><i class="ph ph-shopping-cart"></i> WooCommerce</span>
+            </div>
+
+            <div class="svc-v2-viz">
+              <div class="viz-dev">
+                <div class="dev-orbit">
+                  <div class="dev-circle"></div>
+                  <div class="dev-circle dev-circle--2"></div>
+                  <div class="dev-icon dev-icon--1" style="background:#7B61FF"><i class="ph ph-lightning"></i></div>
+                  <div class="dev-icon dev-icon--2" style="background:#61DAFB"><i class="ph ph-atom"></i></div>
+                  <div class="dev-icon dev-icon--3" style="background:#21759B"><i class="ph ph-wordpress-logo"></i>
+                  </div>
+                  <div class="dev-icon dev-icon--4" style="background:#F7DF1E; color:#000;"><i class="ph ph-code"></i>
+                  </div>
+                  <div class="dev-icon dev-icon--5" style="background:#FF4B2B"><i class="ph ph-cloud"></i></div>
+                </div>
+              </div>
+            </div>
+
+            <button class="svc-toggle" aria-expanded="false">
+              <span>View Details</span>
+              <i class="ph ph-plus" aria-hidden="true"></i>
+            </button>
+            <div class="svc-expand">
+              <div class="svc-expand-inner">
+                <ul class="svc-highlights">
+                  <li>Headless WordPress with Next.js frontends</li>
+                  <li>Plugin development with zero-conflict architecture</li>
+                  <li>White-label admin panels for client teams</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 03: Mobile Apps Development -->
+          <div class="svc-v2-card svc-v2-card--med reveal reveal-d2">
+            <span class="svc-num" aria-hidden="true">03</span>
+            <h4 class="svc-v2-title">Mobile Apps</h4>
+            <p class="svc-v2-desc">Single codebase shipping to iOS & Android simultaneously. Offline-first
+              architecture
+              with background sync and push notifications.</p>
+            <div class="svc-tags">
+              <span class="svc-tag"><i class="ph ph-device-mobile"></i> React Native</span>
+              <span class="svc-tag"><i class="ph ph-apple-logo"></i> iOS</span>
+              <span class="svc-tag"><i class="ph ph-android-logo"></i> Android</span>
+            </div>
+
+            <div class="svc-v2-viz">
+              <div class="viz-mobile">
+                <div class="mob-frame">
+                  <div class="mob-screen">
+                    <div class="mob-header">
+                      <div class="mob-time">9:41</div>
+                      <div class="mob-icons"><i class="ph ph-wifi-high"></i><i class="ph ph-battery-full"></i></div>
+                    </div>
+                    <div class="mob-content">
+                      <div class="mob-card mob-card--main"></div>
+                      <div class="mob-grid">
+                        <div class="mob-item"></div>
+                        <div class="mob-item"></div>
+                      </div>
+                      <div class="mob-chart"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button class="svc-toggle" aria-expanded="false">
+              <span>View Details</span>
+              <i class="ph ph-plus" aria-hidden="true"></i>
+            </button>
+            <div class="svc-expand">
+              <div class="svc-expand-inner">
+                <ul class="svc-highlights">
+                  <li>React Native + native modules for peak performance</li>
+                  <li>App store optimization with 4.5+ average ratings</li>
+                  <li>Deep linking and analytics integration</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+
+
+          <!-- Card 04: UI/UX Design -->
+          <div class="svc-v2-card svc-v2-card--med reveal reveal-d1">
+            <span class="svc-num" aria-hidden="true">04</span>
+            <h4 class="svc-v2-title">UI/UX Design</h4>
+            <p class="svc-v2-desc">Design systems with 200+ reusable components. A/B tested interfaces driving 2-3x
+              conversion lift on average.</p>
+            <div class="svc-tags">
+              <span class="svc-tag"><i class="ph ph-figma-logo"></i> Figma</span>
+              <span class="svc-tag"><i class="ph ph-intersect"></i> Prototyping</span>
+              <span class="svc-tag"><i class="ph ph-grid-four"></i> Design Systems</span>
+            </div>
+
+            <div class="svc-v2-viz">
+              <div class="viz-design">
+                <div class="ds-blueprint">
+                  <div class="ds-line ds-line--v"></div>
+                  <div class="ds-box">
+                    <div class="ds-corner"></div>
+                    <div class="ds-corner"></div>
+                    <div class="ds-corner"></div>
+                    <div class="ds-corner"></div>
+                    <p class="ds-label">Selection</p>
+                    <i class="ph ph-selection-all"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button class="svc-toggle" aria-expanded="false">
+              <span>View Details</span>
+              <i class="ph ph-plus" aria-hidden="true"></i>
+            </button>
+            <div class="svc-expand">
+              <div class="svc-expand-inner">
+                <ul class="svc-highlights">
+                  <li>User research with 50+ usability test methodology</li>
+                  <li>Figma-to-code handoff with pixel-perfect specs</li>
+                  <li>Motion design and micro-interaction libraries</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 05: WordPress Development -->
+          <div class="svc-v2-card svc-v2-card--tall reveal reveal-d2">
+            <span class="svc-num" aria-hidden="true">05</span>
+            <h4 class="svc-v2-title">Web Development</h4>
+            <p class="svc-v2-desc">Responsive sites averaging 95+ Lighthouse scores. JAMstack and server-rendered
+              builds
+              tested across 20+ device profiles.</p>
+            <div class="svc-tags">
+              <span class="svc-tag"><i class="ph ph-html-5-logo"></i> HTML5</span>
+              <span class="svc-tag"><i class="ph ph-css-3-logo"></i> CSS3</span>
+              <span class="svc-tag"><i class="ph ph-javascript-logo"></i> JavaScript</span>
+            </div>
+
+            <div class="svc-v2-viz">
+              <div class="viz-website">
+                <div class="web-layers">
+
+                  <!-- Layer 1: Analytics Overview -->
+                  <div class="web-alt-layer web-alt-layer--back">
+                    <div class="web-alt-header">
+                      <div class="web-alt-dots"><span></span><span></span><span></span></div>
+                    </div>
+                    <div class="web-alt-body">
+                      <div class="web-alt-main">
+                        <div class="web-alt-title-row">
+                          <div class="web-alt-title-skeleton" style="width:30%"></div>
+                        </div>
+                        <div class="web-alt-chart">
+                          <div class="web-alt-chart-line" style="top:30%"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Layer 2: Performance Metrics -->
+                  <div class="web-alt-layer web-alt-layer--back">
+                    <div class="web-alt-header">
+                      <div class="web-alt-dots"><span></span><span></span><span></span></div>
+                    </div>
+                    <div class="web-alt-body">
+                      <div class="web-alt-main">
+                        <div class="web-alt-stats">
+                          <div class="web-alt-stat"></div>
+                          <div class="web-alt-stat"></div>
+                        </div>
+                        <div class="web-alt-chart">
+                          <div class="web-alt-chart-line" style="top:60%"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Layer 3: Security Status -->
+                  <div class="web-alt-layer web-alt-layer--back">
+                    <div class="web-alt-header">
+                      <div class="web-alt-dots"><span></span><span></span><span></span></div>
+                    </div>
+                    <div class="web-alt-body">
+                      <div class="web-alt-sidebar">
+                        <div class="web-alt-side-i"></div>
+                        <div class="web-alt-side-i"></div>
+                      </div>
+                      <div class="web-alt-main">
+                        <div class="web-alt-title-row">
+                          <div class="web-alt-title-skeleton" style="width:50%"></div>
+                        </div>
+                        <div class="web-alt-chart">
+                          <div class="web-alt-chart-line" style="top:45%; background:var(--signal)"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Layer 4: Global Traffic -->
+                  <div class="web-alt-layer web-alt-layer--back">
+                    <div class="web-alt-header">
+                      <div class="web-alt-dots"><span></span><span></span><span></span></div>
+                    </div>
+                    <div class="web-alt-body">
+                      <div class="web-alt-main">
+                        <div class="web-alt-stats">
+                          <div class="web-alt-stat" style="background:var(--purple); opacity:0.1"></div>
+                        </div>
+                        <div class="web-alt-chart">
+                          <div class="web-alt-chart-line" style="top:20%"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Layer 5: SEO & Audit -->
+                  <div class="web-alt-layer web-alt-layer--back">
+                    <div class="web-alt-header">
+                      <div class="web-alt-dots"><span></span><span></span><span></span></div>
+                    </div>
+                    <div class="web-alt-body">
+                      <div class="web-alt-main" style="align-items:center;">
+                        <div class="web-alt-indicator"></div>
+                        <div class="web-alt-title-skeleton" style="width:60%"></div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Layer 6: Cloud Infrastructure -->
+                  <div class="web-alt-layer web-alt-layer--back">
+                    <div class="web-alt-header">
+                      <div class="web-alt-dots"><span></span><span></span><span></span></div>
+                    </div>
+                    <div class="web-alt-body">
+                      <div class="web-alt-sidebar">
+                        <div class="web-alt-side-i"></div>
+                      </div>
+                      <div class="web-alt-main">
+                        <div class="web-alt-rack">
+                          <div class="web-alt-rack-i">
+                            <div class="web-alt-p"></div>
+                            <div class="web-alt-p"></div>
+                          </div>
+                          <div class="web-alt-rack-i">
+                            <div class="web-alt-p"></div>
+                          </div>
+                          <div class="web-alt-rack-i">
+                            <div class="web-alt-p"></div>
+                            <div class="web-alt-p"></div>
+                            <div class="web-alt-p"></div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button class="svc-toggle" aria-expanded="false">
+              <span>View Details</span>
+              <i class="ph ph-plus" aria-hidden="true"></i>
+            </button>
+            <div class="svc-expand">
+              <div class="svc-expand-inner">
+                <ul class="svc-highlights">
+                  <li>SEO-first architecture with structured data</li>
+                  <li>Sub-2s load times on 3G connections</li>
+                  <li>WCAG AA accessibility compliance built in</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 06: Digital Marketing -->
+          <div class="svc-v2-card svc-v2-card--med reveal reveal-d3">
+            <span class="svc-num" aria-hidden="true">06</span>
+            <h4 class="svc-v2-title">Digital Marketing</h4>
+            <p class="svc-v2-desc">PPC campaigns averaging 4.2x ROAS. Technical SEO audits with actionable 90-day
+              roadmaps.</p>
+            <div class="svc-tags">
+              <span class="svc-tag"><i class="ph ph-magnifying-glass"></i> SEO</span>
+              <span class="svc-tag"><i class="ph ph-currency-dollar"></i> PPC</span>
+              <span class="svc-tag"><i class="ph ph-chart-line-up"></i> Analytics</span>
+              <span class="svc-tag"><i class="ph ph-funnel"></i> CRO</span>
+            </div>
+
+            <div class="svc-v2-viz">
+              <div class="viz-growth">
+                <div class="growth-stats">
+                  <div class="g-bar" style="--h: 60%"></div>
+                  <div class="g-bar active" style="--h: 90%">
+                    <div class="g-val">+12.4%</div>
+                  </div>
+                  <div class="g-bar" style="--h: 75%"></div>
+                  <div class="g-arrow-box">
+                    <svg viewBox="0 0 100 40" class="g-svg">
+                      <path d="M0,40 C20,38 40,15 100,2" fill="none" stroke="var(--teal)" stroke-width="2.5" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button class="svc-toggle" aria-expanded="false">
+              <span>View Details</span>
+              <i class="ph ph-plus" aria-hidden="true"></i>
+            </button>
+            <div class="svc-expand">
+              <div class="svc-expand-inner">
+                <ul class="svc-highlights">
+                  <li>Conversion rate optimization through experimentation</li>
+                  <li>Attribution modeling across multi-touch funnels</li>
+                  <li>Monthly performance dashboards with AI insights</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+
+
+          <!-- Card 07: Customization Services -->
+          <div class="svc-v2-card svc-v2-card--med reveal reveal-d1">
+            <span class="svc-num" aria-hidden="true">07</span>
+            <h4 class="svc-v2-title">Customization</h4>
+            <p class="svc-v2-desc">Platform modifications with zero breaking changes. Third-party API integrations —
+              Stripe, Salesforce, HubSpot, and more.</p>
+            <div class="svc-tags">
+              <span class="svc-tag"><i class="ph ph-paint-brush"></i> Theme Mods</span>
+              <span class="svc-tag"><i class="ph ph-plugs-connected"></i> API Integration</span>
+            </div>
+
+            <div class="svc-v2-viz">
+              <div class="viz-visual">
+                <div class="visual-item"><i class="ph ph-paint-brush"></i></div>
+                <div class="visual-item accent-purple"><i class="ph ph-bezier-curve"></i></div>
+                <div class="visual-item"><i class="ph ph-pencil-circle"></i></div>
+                <div class="visual-item accent-pink"><i class="ph ph-magic-wand"></i></div>
+              </div>
+            </div>
+
+            <button class="svc-toggle" aria-expanded="false">
+              <span>View Details</span>
+              <i class="ph ph-plus" aria-hidden="true"></i>
+            </button>
+            <div class="svc-expand">
+              <div class="svc-expand-inner">
+                <ul class="svc-highlights">
+                  <li>Performance optimization reducing load times 40-60%</li>
+                  <li>Theme/plugin mods with automated regression testing</li>
+                  <li>Migration services from legacy platforms</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 08: Installation Service -->
+          <div class="svc-v2-card svc-v2-card--tall reveal reveal-d2">
+            <span class="svc-num" aria-hidden="true">08</span>
+            <h4 class="svc-v2-title">Infrastructure</h4>
+            <p class="svc-v2-desc">Zero-downtime deployments with automated rollback. CI/CD pipelines cutting release
+              cycles from weeks to hours.</p>
+            <div class="svc-tags">
+              <span class="svc-tag"><i class="ph ph-infinity"></i> DevOps</span>
+              <span class="svc-tag"><i class="ph ph-arrows-clockwise"></i> CI/CD</span>
+              <span class="svc-tag"><i class="ph ph-package"></i> Docker</span>
+              <span class="svc-tag"><i class="ph ph-cloud"></i> AWS</span>
+            </div>
+
+            <div class="svc-v2-viz">
+              <div class="viz-strategy">
+                <div class="strategy-circle">
+                  <!-- Framework: Expanded Symmetric SVG Labels and Arcs -->
+                  <div class="strategy-framework">
+                    <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid meet">
+                      <defs>
+                        <path id="tp-ops" d="M 110,40 A 185,185 0 0 1 290,40" />
+                        <path id="tp-sec" d="M 380,210 A 185,185 0 0 1 280,380" />
+                        <path id="tp-scale" d="M 120,380 A 185,185 0 0 1 20,210" />
+                      </defs>
+                      <g fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1.2">
+                        <path d="M 315,65 A 185,185 0 0 1 385,190" />
+                        <path d="M 230,392 A 185,185 0 0 1 170,392" />
+                        <path d="M 15,190 A 185,185 0 0 1 85,65" />
+                      </g>
+                      <g fill="var(--bg)" stroke="rgba(255,255,255,0.25)" stroke-width="1">
+                        <circle cx="315" cy="65" r="4" />
+                        <circle cx="385" cy="190" r="4" />
+                        <circle cx="230" cy="392" r="4" />
+                        <circle cx="170" cy="392" r="4" />
+                        <circle cx="15" cy="190" r="4" />
+                        <circle cx="85" cy="65" r="4" />
+                      </g>
+                      <g font-family="var(--f-display)" font-size="28" font-weight="400" fill="rgba(255,255,255,0.4)">
+                        <text>
+                          <textPath xlink:href="#tp-ops" startOffset="50%" text-anchor="middle">Operations</textPath>
+                        </text>
+                        <text>
+                          <textPath xlink:href="#tp-sec" startOffset="50%" text-anchor="middle">Security</textPath>
+                        </text>
+                        <text>
+                          <textPath xlink:href="#tp-scale" startOffset="50%" text-anchor="middle">Scalability
+                          </textPath>
+                        </text>
+                      </g>
+                    </svg>
+                  </div>
+
+                  <div class="strategy-core">
+                    <div class="core-inner-rings">
+                      <div class="c-ring"></div>
+                      <div class="c-ring"></div>
+                      <div class="c-ring"></div>
+                    </div>
+                    <div class="core-chase-svg">
+                      <svg viewBox="0 0 100 100">
+                        <circle class="chase-path chase-path--yellow" cx="50" cy="50" r="42" />
+                        <circle class="chase-path chase-path--purple" cx="50" cy="50" r="42" />
+                        <circle class="chase-path chase-path--red" cx="50" cy="50" r="42" />
+                      </svg>
+                    </div>
+                    <div class="core-pill" style="min-width: 160px;">Infrastructure</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button class="svc-toggle" aria-expanded="false">
+              <span>View Details</span>
+              <i class="ph ph-plus" aria-hidden="true"></i>
+            </button>
+            <div class="svc-expand">
+              <div class="svc-expand-inner">
+                <ul class="svc-highlights">
+                  <li>Docker + Kubernetes orchestration at scale</li>
+                  <li>Infrastructure as Code with Terraform/Pulumi</li>
+                  <li>99.99% uptime SLA monitoring</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 09: Cyber Security -->
+          <div class="svc-v2-card svc-v2-card--med reveal reveal-d3">
+            <span class="svc-num" aria-hidden="true">09</span>
+            <h4 class="svc-v2-title">Cyber Security</h4>
+            <p class="svc-v2-desc">OWASP Top 10 assessments and SOC 2 Type II compliance guidance. 24/7 monitoring
+              with
+              real-time threat detection.</p>
+            <div class="svc-tags">
+              <span class="svc-tag"><i class="ph ph-fingerprint"></i> Pen Testing</span>
+              <span class="svc-tag"><i class="ph ph-shield-check"></i> SOC 2</span>
+            </div>
+
+            <div class="svc-v2-viz">
+              <div class="viz-ai">
+                <div class="ai-core">
+                  <div class="ai-node ai-node--main"><i class="ph ph-shield-check"></i></div>
+                  <div class="ai-pulses"><span></span><span></span></div>
+                </div>
+              </div>
+            </div>
+
+            <button class="svc-toggle" aria-expanded="false">
+              <span>View Details</span>
+              <i class="ph ph-plus" aria-hidden="true"></i>
+            </button>
+            <div class="svc-expand">
+              <div class="svc-expand-inner">
+                <ul class="svc-highlights">
+                  <li>Penetration testing with detailed remediation reports</li>
+                  <li>ISO 27001 readiness audits</li>
+                  <li>Incident response planning and tabletop exercises</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- ── CTA Strip ── -->
+        <div class="svc-cta reveal">
+          <div class="svc-cta-left">
+            <p class="svc-cta-text">Ready to build? <span>Let's scope your project.</span></p>
+            <span class="svc-cta-trust">300+ projects shipped across 60+ countries</span>
+          </div>
+          <a href="#contact" class="svc-cta-btn">Start a Project</a>
+        </div>
+
+      </section>
+
+      <!-- CASE STUDIES -->
+      <section class="cases-v3" id="work" aria-labelledby="cases-heading">
+        <!-- slide title -->
+        <div class="cases-marquee-strip reveal">
+          <div class="marquee-inner">
+            <div class="marquee-unit">
+              <span class="m-text-bold">WORKS</span>
+            </div>
+            <div class="marquee-unit">
+              <span class="m-text-bold">WORKS</span>
+            </div>
+            <div class="marquee-unit">
+              <span class="m-text-bold">WORKS</span>
+            </div>
+            <div class="marquee-unit">
+              <span class="m-text-bold">WORKS</span>
+            </div>
+            <div class="marquee-unit">
+              <span class="m-text-bold">WORKS</span>
+            </div>
+            <div class="marquee-unit">
+              <span class="m-text-bold">WORKS</span>
+            </div>
+            <div class="marquee-unit">
+              <span class="m-text-bold">WORKS</span>
+            </div>
+            <div class="marquee-unit">
+              <span class="m-text-bold">WORKS</span>
+            </div>
+            <div class="marquee-unit">
+              <span class="m-text-bold">WORKS</span>
+            </div>
+            <div class="marquee-unit">
+              <span class="m-text-bold">WORKS</span>
+            </div>
+            <!-- Duplicated for a seamless endless loop -->
+            <div class="marquee-unit">
+              <span class="m-text-bold">WORKS</span>
+            </div>
+            <div class="marquee-unit">
+              <span class="m-text-bold">WORKS</span>
+            </div>
+            <div class="marquee-unit">
+              <span class="m-text-bold">WORKS</span>
+            </div>
+            <div class="marquee-unit">
+              <span class="m-text-bold">WORKS</span>
+            </div>
+            <div class="marquee-unit">
+              <span class="m-text-bold">WORKS</span>
+            </div>
+            <div class="marquee-unit">
+              <span class="m-text-bold">WORKS</span>
+            </div>
+            <div class="marquee-unit">
+              <span class="m-text-bold">WORKS</span>
+            </div>
+            <div class="marquee-unit">
+              <span class="m-text-bold">WORKS</span>
+            </div>
+            <div class="marquee-unit">
+              <span class="m-text-bold">WORKS</span>
+            </div>
+            <div class="marquee-unit">
+              <span class="m-text-bold">WORKS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-section-pin-wrap">
+          <div class="work-section-container">
+            <div class="work-section-stack">
+
+              <!-- Case 01: NovaPay -->
+              <article class="work-section-card work-section-card--purple" data-index="0">
+                <div class="work-section-card-inner">
+                  <div class="work-section-content">
+                    <div class="work-section-meta">
+                      <div class="work-section-tag">Fintech &middot; SaaS Platform</div>
+                      <div class="work-section-stack-tags">
+                        <span>React</span><span>Node.js</span><span>PostgreSQL</span>
+                      </div>
+                    </div>
+                    <h3 class="work-section-title">NovaPay Transaction Dashboard</h3>
+                    <p class="work-section-description">Rebuilt a legacy payment processing interface into a real-time
+                      analytics
+                      platform handling 2M+ daily transactions with sub-200ms response times.</p>
+
+                    <div class="work-section-metrics">
+                      <div class="work-section-metric">
+                        <span class="work-section-metric-val">+340%</span>
+                        <span class="work-section-metric-label">Conversion Rate</span>
+                      </div>
+                      <div class="work-section-metric">
+                        <span class="work-section-metric-val">$2.4M</span>
+                        <span class="work-section-metric-label">Revenue Growth</span>
+                      </div>
+                      <div class="work-section-metric">
+                        <span class="work-section-metric-val">99.9%</span>
+                        <span class="work-section-metric-label">Reliability</span>
+                      </div>
+                    </div>
+
+                    <a href="#contact" class="work-section-btn">See Full Case Study</a>
+                  </div>
+                  <div class="work-section-visual">
+                    <img src="assets/resources/case%20study/case3.webp" alt="NovaPay" class="work-section-mockup">
+                  </div>
+                </div>
+              </article>
+
+              <!-- Case 02: HealthSync -->
+              <article class="work-section-card work-section-card--orange" data-index="1">
+                <div class="work-section-card-inner">
+                  <div class="work-section-content">
+                    <div class="work-section-meta">
+                      <div class="work-section-tag">Healthcare &middot; Enterprise</div>
+                      <div class="work-section-stack-tags">
+                        <span>Next.js</span><span>Python</span><span>AWS</span>
+                      </div>
+                    </div>
+                    <h3 class="work-section-title">HealthSync Patient Platform</h3>
+                    <p class="work-section-description">HIPAA-compliant diagnostics system serving 120+ clinics,
+                      reducing diagnosis
+                      delays by 40%.</p>
+
+                    <div class="work-section-metrics">
+                      <div class="work-section-metric">
+                        <span class="work-section-metric-val">40%</span>
+                        <span class="work-section-metric-label">Faster Diagnosis</span>
+                      </div>
+                      <div class="work-section-metric">
+                        <span class="work-section-metric-val">120+</span>
+                        <span class="work-section-metric-label">Clinics Live</span>
+                      </div>
+                      <div class="work-section-metric">
+                        <span class="work-section-metric-val">2.1M</span>
+                        <span class="work-section-metric-label">Patients Served</span>
+                      </div>
+                    </div>
+
+                    <a href="#contact" class="work-section-btn">Explore the Platform</a>
+                  </div>
+                  <div class="work-section-visual">
+                    <img src="assets/resources/case%20study/case1.webp" alt="HealthSync" class="work-section-mockup">
+                  </div>
+                </div>
+              </article>
+
+              <!-- Case 03: Cartly -->
+              <article class="work-section-card work-section-card--coral" data-index="2">
+                <div class="work-section-card-inner">
+                  <div class="work-section-content">
+                    <div class="work-section-meta">
+                      <div class="work-section-tag">E-Commerce &middot; Headless</div>
+                      <div class="work-section-stack-tags">
+                        <span>Shopify</span><span>React</span><span>GraphQL</span>
+                      </div>
+                    </div>
+                    <h3 class="work-section-title">Cartly Commerce Engine</h3>
+                    <p class="work-section-description">Headless migration achieving 4x faster loads and 215% mobile
+                      conversion lift in
+                      90 days.</p>
+
+                    <div class="work-section-metrics">
+                      <div class="work-section-metric">
+                        <span class="work-section-metric-val">215%</span>
+                        <span class="work-section-metric-label">Conversion Lift</span>
+                      </div>
+                      <div class="work-section-metric">
+                        <span class="work-section-metric-val">4x</span>
+                        <span class="work-section-metric-label">Faster Loads</span>
+                      </div>
+                      <div class="work-section-metric">
+                        <span class="work-section-metric-val">$3.2M</span>
+                        <span class="work-section-metric-label">Revenue (90d)</span>
+                      </div>
+                    </div>
+
+                    <a href="#contact" class="work-section-btn">View the Results</a>
+                  </div>
+                  <div class="work-section-visual">
+                    <img src="assets/resources/case%20study/case5.webp" alt="Cartly" class="work-section-mockup">
+                  </div>
+                </div>
+              </article>
+
+              <!-- Case 04: ReadFlow -->
+              <article class="work-section-card work-section-card--green" data-index="3">
+                <div class="work-section-card-inner">
+                  <div class="work-section-content">
+                    <div class="work-section-meta">
+                      <div class="work-section-tag">Mobile App &middot; iOS &amp; Android</div>
+                      <div class="work-section-stack-tags">
+                        <span>React Native</span><span>Firebase</span><span>Swift</span>
+                      </div>
+                    </div>
+                    <h3 class="work-section-title">ReadFlow Reading Platform</h3>
+                    <p class="work-section-description">Cross-platform book discovery app with personalized
+                      recommendations, social
+                      reading lists, and offline library sync for 500K+ active readers.</p>
+
+                    <div class="work-section-metrics">
+                      <div class="work-section-metric">
+                        <span class="work-section-metric-val">500K+</span>
+                        <span class="work-section-metric-label">Active Users</span>
+                      </div>
+                      <div class="work-section-metric">
+                        <span class="work-section-metric-val">4.8</span>
+                        <span class="work-section-metric-label">Store Rating</span>
+                      </div>
+                      <div class="work-section-metric">
+                        <span class="work-section-metric-val">68%</span>
+                        <span class="work-section-metric-label">Retention</span>
+                      </div>
+                    </div>
+
+                    <a href="#contact" class="work-section-btn">Download Study</a>
+                  </div>
+                  <div class="work-section-visual">
+                    <img src="assets/resources/case%20study/case6.webp" alt="ReadFlow" class="work-section-mockup">
+                  </div>
+                </div>
+              </article>
+
+            </div>
+          </div>
+        </div>
+        <!-- ABOUT -->
+        <section class="sec abt" id="about" aria-labelledby="abt-heading">
+
+          <div class="section-header section-header--center">
+            <div class="section-rule reveal" aria-hidden="true">
+              <div class="section-rule-line"></div>
+              <span class="section-label">// About</span>
+              <div class="section-rule-line"></div>
+            </div>
+            <h2 id="abt-heading" class="sr-only">About</h2>
+
+            <div class="reveal reveal-d1">
+              <h3 class="section-heading"><span class="section-heading-dim">We Strive to </span><span
+                  class="section-heading-teal">Innovate</span>
+              </h3>
+              <p class="section-description">We are a team of passionate individuals who are committed to delivering the
+                best
+                possible
+                results for our clients. We are always looking for new ways to improve our processes and deliver even
+                better results.</p>
+            </div>
+          </div>
+
+          <!-- 2-column: text left, rings diagram right -->
+          <div class="abt-hero reveal reveal-d2">
+            <div class="abt-hero-text">
+              <p class="abt-lead"><strong>Solid Strategy</strong> aligned with business needs and robust data analysis
+                are
+                fundamental ingredients to extract actionable insights.</p>
+              <a href="#contact" class="abt-cta">Become a Client <i class="ph ph-arrow-right"></i></a>
+            </div>
+            <div class="abt-hero-vis" aria-hidden="true">
+              <div class="abt-rings-container"
+                style="position: relative; width: 100%; max-width: 500px; margin: 0 auto; aspect-ratio: 1; overflow: visible;">
+                <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg"
+                  style="width: 100%; height: 100%; display: block; overflow: visible;">
+                  <!-- Nested Circles with Solid Masking (Hides background lines where they overlap) -->
+                  <!-- Tangent Circle Geometry (Converging at Top-Right) -->
+                  <circle cx="270" cy="250" r="240" fill="var(--bg-2)" stroke="rgba(255,255,255,0.06)" />
+                  <circle cx="305" cy="215" r="190" class="abt-ring-base" fill="var(--bg-2)"
+                    stroke="rgba(255,255,255,0.12)" style="pointer-events: all; cursor: pointer;" />
+                  <circle cx="347" cy="173" r="130" fill="var(--bg-2)" stroke="rgba(255,255,255,0.12)" />
+
+                  <!-- 4th Circle: More 'inside' but prominent (Radius 90) -->
+                  <circle cx="375" cy="145" r="90" fill="var(--bg-2)" stroke="var(--teal)" stroke-opacity="0.3"
+                    style="filter: drop-shadow(0 0 20px rgba(0,255,200,0.05));" />
+                  <!-- Product Lane - Seated on 4th Circle Line (Radius 90, Center 375, 145) -->
+                  <g class="abt-nodes-lane">
+                    <!-- Node 9: Precision -->
+                    <g class="abt-node-seq abt-node-seq--product" style="--seq: 9;">
+                      <circle cx="295" cy="95" r="14" fill="var(--teal)" fill-opacity="0.1" />
+                      <circle cx="295" cy="95" r="6" fill="var(--teal)" />
+                      <text x="282" y="90" font-family="var(--f-display)" font-weight="700" font-size="15"
+                        fill="var(--text)" text-anchor="end">Precision</text>
+                    </g>
+
+                    <!-- Node 10: Integrity -->
+                    <g class="abt-node-seq abt-node-seq--product" style="--seq: 10;">
+                      <circle cx="295" cy="195" r="14" fill="var(--teal)" fill-opacity="0.1" />
+                      <circle cx="295" cy="195" r="6" fill="var(--teal)" />
+                      <text x="282" y="200" font-family="var(--f-display)" font-weight="700" font-size="15"
+                        fill="var(--text)" text-anchor="end">Integrity</text>
+                    </g>
+                  </g>
+
+                  <!-- Product Node - Converging Point -->
+                  <g>
+                    <circle cx="438" cy="82" r="14" fill="var(--teal)" fill-opacity="0.1" />
+                    <circle cx="438" cy="82" r="6" fill="var(--teal)" />
+                    <text x="430" y="70" font-family="var(--f-display)" font-weight="700" font-size="22"
+                      fill="var(--text)" text-anchor="end">Product</text>
+                  </g>
+
+                  <!-- Insights Node - Fixed and aligned (On 2nd Circle) -->
+                  <!-- 2nd Circle Context Reveal -->
+                  <g class="abt-nodes-lane">
+                    <!-- Node 1: Analysis -->
+                    <g class="abt-node-seq" style="--seq: 1;">
+                      <circle cx="370" cy="36" r="14" fill="var(--teal)" fill-opacity="0.1" />
+                      <circle cx="370" cy="36" r="6" fill="var(--teal)" />
+                      <text x="384" y="26" font-family="var(--f-display)" font-weight="700" font-size="18"
+                        fill="var(--text)" text-anchor="start">Analysis</text>
+                    </g>
+
+                    <!-- Node 2: Strategy -->
+                    <g class="abt-node-seq" style="--seq: 2;">
+                      <circle cx="225" cy="43" r="14" fill="var(--teal)" fill-opacity="0.1" />
+                      <circle cx="225" cy="43" r="6" fill="var(--teal)" />
+                      <text x="211" y="33" font-family="var(--f-display)" font-weight="700" font-size="18"
+                        fill="var(--text)" text-anchor="end">Strategy</text>
+                    </g>
+
+                    <!-- Node 3: Insights -->
+                    <g class="abt-node-seq" style="--seq: 3;">
+                      <circle cx="126" cy="150" r="14" fill="var(--teal)" fill-opacity="0.1" />
+                      <circle cx="126" cy="150" r="6" fill="var(--teal)" />
+                      <text x="112" y="140" font-family="var(--f-display)" font-weight="700" font-size="20"
+                        fill="var(--text)" text-anchor="end">Insights</text>
+                    </g>
+
+                    <!-- Node 4: Data -->
+                    <g class="abt-node-seq" style="--seq: 4;">
+                      <circle cx="133" cy="295" r="14" fill="var(--teal)" fill-opacity="0.1" />
+                      <circle cx="133" cy="295" r="6" fill="var(--teal)" />
+                      <text x="119" y="285" font-family="var(--f-display)" font-weight="700" font-size="18"
+                        fill="var(--text)" text-anchor="end">Data</text>
+                    </g>
+
+                    <!-- Node 5: Patterns -->
+                    <g class="abt-node-seq" style="--seq: 5;">
+                      <circle cx="240" cy="393" r="14" fill="var(--teal)" fill-opacity="0.1" />
+                      <circle cx="240" cy="393" r="6" fill="var(--teal)" />
+                      <text x="226" y="383" font-family="var(--f-display)" font-weight="700" font-size="18"
+                        fill="var(--text)" text-anchor="end">Patterns</text>
+                    </g>
+                  </g>
+
+                  <!-- Growth Lane - Seated on 1st Circle Line (Radius 240, Center 270, 250) -->
+                  <g class="abt-nodes-lane">
+                    <!-- Node 6: Performance (Bottom-Right area) -->
+                    <g class="abt-node-seq abt-node-seq--growth" style="--seq: 6;">
+                      <circle cx="440" cy="420" r="14" fill="var(--teal)" fill-opacity="0.1" />
+                      <circle cx="440" cy="420" r="6" fill="var(--teal)" />
+                      <text x="454" y="415" font-family="var(--f-display)" font-weight="700" font-size="16"
+                        fill="var(--text)" text-anchor="start">Performance</text>
+                    </g>
+
+                    <!-- Node 7: Efficiency (Top-Right-ish area) -->
+                    <g class="abt-node-seq abt-node-seq--growth" style="--seq: 7;">
+                      <circle cx="332" cy="18" r="14" fill="var(--teal)" fill-opacity="0.1" />
+                      <circle cx="332" cy="18" r="6" fill="var(--teal)" />
+                      <text x="332" y="-2" font-family="var(--f-display)" font-weight="700" font-size="20"
+                        fill="var(--text)" text-anchor="middle">Efficiency</text>
+                    </g>
+
+                    <!-- Node 8: Success (Far Left) -->
+                    <g class="abt-node-seq abt-node-seq--growth" style="--seq: 8;">
+                      <circle cx="30" cy="250" r="14" fill="var(--teal)" fill-opacity="0.1" />
+                      <circle cx="30" cy="250" r="6" fill="var(--teal)" />
+                      <text x="16" y="245" font-family="var(--f-display)" font-weight="700" font-size="16"
+                        fill="var(--text)" text-anchor="end">Success</text>
+                    </g>
+                  </g>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stats label -->
+          <div class="reveal reveal-d2">
+            <p class="abt-stats-label">Impact in <span class="u-text-teal">Numbers</span></p>
+          </div>
+
+          <!-- 4 stat cards -->
+          <div class="abt-stats reveal reveal-d3">
+
+            <!-- Card 01: Projects -->
+            <div class="abt-stat">
+              <div class="abt-stat-box">
+                <div class="abt-stat-val" id="abtProjects">0+</div>
+                <div class="abt-stat-tag"><span>Projects</span></div>
+              </div>
+              <div class="abt-stat-info">
+                <p class="abt-stat-desc">We have successfully completed a total of 300+ projects</p>
+              </div>
+            </div>
+
+            <!-- Card 02: Reviews -->
+            <div class="abt-stat">
+              <div class="abt-stat-box">
+                <div class="abt-stat-val" id="abtReviews">0K</div>
+                <div class="abt-stat-tag"><span>Reviews</span></div>
+              </div>
+              <div class="abt-stat-info">
+                <p class="abt-stat-desc">We've gathered 100K+ reviews from clients and their users</p>
+              </div>
+            </div>
+
+            <!-- Card 03: Experience -->
+            <div class="abt-stat">
+              <div class="abt-stat-box">
+                <div class="abt-stat-val" id="abtYears">0+</div>
+                <div class="abt-stat-tag"><span>Years</span></div>
+              </div>
+              <div class="abt-stat-info">
+                <p class="abt-stat-desc">Years of experience building production systems globally</p>
+              </div>
+            </div>
+
+            <!-- Card 04: Team -->
+            <div class="abt-stat">
+              <div class="abt-stat-box">
+                <div class="abt-stat-val" id="abtTeam">0+</div>
+                <div class="abt-stat-tag"><span>Team</span></div>
+              </div>
+              <div class="abt-stat-info">
+                <p class="abt-stat-desc">Dedicated team members working all over the world</p>
+              </div>
+            </div>
+
+          </div>
+
+        </section>
+
+        <!-- INDUSTRIES -->
+        <section class="sec indus" id="industries" aria-labelledby="indus-heading">
+
+          <div class="section-rule reveal" aria-hidden="true">
+            <div class="section-rule-line"></div>
+            <span class="section-label">// Industries</span>
+            <div class="section-rule-line"></div>
+          </div>
+
+          <div class="indus-header reveal">
+            <div class="indus-header-left">
+              <h2 id="indus-heading" class="section-heading">
+                <span class="section-heading-dim">Shaping </span><span class="section-heading-teal">Success</span><br>
+                Across Industries
+              </h2>
+            </div>
+            <div class="indus-header-right">
+              <p class="indus-sub">Whatever your industry, we build technology that fixes what's slowing you down.</p>
+              <a href="#contact" class="indus-link u-text-teal">Explore All Industries <i
+                  class="ph ph-arrow-up-right"></i></a>
+            </div>
+          </div>
+
+          <div class="indus-grid reveal reveal-d1">
+            <!-- Row 1 -->
+            <article class="indus-card">
+              <div class="indus-icon" aria-hidden="true"><i class="ph ph-shopping-cart"></i></div>
+              <h3 class="indus-nm">Retail</h3>
+            </article>
+            <article class="indus-card">
+              <div class="indus-icon" aria-hidden="true"><i class="ph ph-graduation-cap"></i></div>
+              <h3 class="indus-nm">E-learning</h3>
+            </article>
+            <article class="indus-card">
+              <div class="indus-icon" aria-hidden="true"><i class="ph ph-airplane-tilt"></i></div>
+              <h3 class="indus-nm">Travel</h3>
+            </article>
+            <article class="indus-card">
+              <div class="indus-icon" aria-hidden="true"><i class="ph ph-heartbeat"></i></div>
+              <h3 class="indus-nm">Healthcare</h3>
+            </article>
+            <article class="indus-card">
+              <div class="indus-icon" aria-hidden="true"><i class="ph ph-truck"></i></div>
+              <h3 class="indus-nm">Logistics</h3>
+            </article>
+            <article class="indus-card">
+              <div class="indus-icon" aria-hidden="true"><i class="ph ph-play-circle"></i></div>
+              <h3 class="indus-nm">Entertainment</h3>
+            </article>
+
+            <!-- Row 2 -->
+            <article class="indus-card">
+              <div class="indus-icon" aria-hidden="true"><i class="ph ph-wallet"></i></div>
+              <h3 class="indus-nm">FinTech</h3>
+            </article>
+            <article class="indus-card">
+              <div class="indus-icon" aria-hidden="true"><i class="ph ph-house"></i></div>
+              <h3 class="indus-nm">Real Estate</h3>
+            </article>
+            <article class="indus-card">
+              <div class="indus-icon" aria-hidden="true"><i class="ph ph-broadcast"></i></div>
+              <h3 class="indus-nm">Telecommunications</h3>
+            </article>
+            <article class="indus-card">
+              <div class="indus-icon" aria-hidden="true"><i class="ph ph-car"></i></div>
+              <h3 class="indus-nm">Automotive &amp; Mobility</h3>
+            </article>
+            <article class="indus-card">
+              <div class="indus-icon" aria-hidden="true"><i class="ph ph-plant"></i></div>
+              <h3 class="indus-nm">Agriculture</h3>
+            </article>
+            <article class="indus-card">
+              <div class="indus-icon" aria-hidden="true"><i class="ph ph-airplane"></i></div>
+              <h3 class="indus-nm">Aviation</h3>
+            </article>
+
+            <!-- Row 3 -->
+            <article class="indus-card">
+              <div class="indus-icon" aria-hidden="true"><i class="ph ph-wrench"></i></div>
+              <h3 class="indus-nm">Construction</h3>
+            </article>
+            <article class="indus-card">
+              <div class="indus-icon" aria-hidden="true"><i class="ph ph-bank"></i></div>
+              <h3 class="indus-nm">Finance</h3>
+            </article>
+            <article class="indus-card">
+              <div class="indus-icon" aria-hidden="true"><i class="ph ph-target"></i></div>
+              <h3 class="indus-nm">Martech</h3>
+            </article>
+            <article class="indus-card">
+              <div class="indus-icon" aria-hidden="true"><i class="ph ph-gas-pump"></i></div>
+              <h3 class="indus-nm">Oil and Gas</h3>
+            </article>
+            <article class="indus-card">
+              <div class="indus-icon" aria-hidden="true"><i class="ph ph-package"></i></div>
+              <h3 class="indus-nm">Supply Chain</h3>
+            </article>
+            <article class="indus-card">
+              <div class="indus-icon" aria-hidden="true"><i class="ph ph-credit-card"></i></div>
+              <h3 class="indus-nm">Banking</h3>
+            </article>
+          </div>
+
+          <!-- Stack Marquee Part -->
+          <div class="indus-stack-wrap">
+            <div class="indus-header reveal">
+              <div class="indus-header-left">
+                <h2 class="section-heading">
+                  <span class="section-heading-dim">Any Stack. </span><span class="section-heading-teal">Any
+                    Challenge.</span><br>
+                  We Back It All.
+                </h2>
+              </div>
+              <div class="indus-header-right">
+                <p class="indus-sub">120+ engineers. 100+ technologies. No matter what your stack demands, we're ready.
+                </p>
+                <a href="#contact" class="indus-link u-text-teal">All Technology <i
+                    class="ph ph-arrow-up-right"></i></a>
+              </div>
+            </div>
+
+            <div class="stack-marquee-container reveal">
+              <div class="stack-marquee">
+                <div class="stack-item">
+                  <i class="ph ph-google-logo"></i>
+                  <span>Google Cloud</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-package"></i>
+                  <span>Docker</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-intersect"></i>
+                  <span>Kubernetes</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-brain"></i>
+                  <span>OpenAI</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-shopping-cart"></i>
+                  <span>WooCommerce</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-figma-logo"></i>
+                  <span>Figma</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-database"></i>
+                  <span>MySQL</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-file-sql"></i>
+                  <span>Postgres</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-database"></i>
+                  <span>Oracle</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-leaf"></i>
+                  <span>MongoDB</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-code"></i>
+                  <span>React</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-cpu"></i>
+                  <span>Node.js</span>
+                </div>
+
+                <!-- Duplicate for seamless loop -->
+                <div class="stack-item">
+                  <i class="ph ph-google-logo"></i>
+                  <span>Google Cloud</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-package"></i>
+                  <span>Docker</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-intersect"></i>
+                  <span>Kubernetes</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-brain"></i>
+                  <span>OpenAI</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-shopping-cart"></i>
+                  <span>WooCommerce</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-figma-logo"></i>
+                  <span>Figma</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-database"></i>
+                  <span>MySQL</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-file-sql"></i>
+                  <span>Postgres</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-database"></i>
+                  <span>Oracle</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-leaf"></i>
+                  <span>MongoDB</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-code"></i>
+                  <span>React</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-cpu"></i>
+                  <span>Node.js</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- TESTIMONIALS -->
+        <section class="sec testi" id="testimonials" aria-labelledby="testi-heading">
+
+          <div class="section-header section-header--center">
+            <div class="section-rule reveal" aria-hidden="true">
+              <div class="section-rule-line"></div>
+              <span class="section-label">// Testimonials</span>
+              <div class="section-rule-line"></div>
+            </div>
+            <h2 id="testi-heading" class="sr-only">Testimonials</h2>
+
+            <div class="reveal reveal-d1">
+              <h3 class="section-heading"><span class="section-heading-dim">What Our </span>Clients <span
+                  class="section-heading-teal">Report</span>
+              </h3>
+              <p class="section-description">Direct feedback from executives and technical leaders we've partnered with.
+              </p>
+            </div>
+          </div>
+
+          <!-- Testimonial Slider -->
+          <div class="testi-slider reveal" role="region" aria-roledescription="carousel"
+            aria-label="Client testimonials">
+
+            <div class="testi-stage">
+
+              <!-- Slide 1 -->
+              <blockquote class="testi-slide active" data-slide="0" aria-hidden="false">
+                <div class="testi-slide-inner">
+                  <div class="testi-quote-col">
+                    <div class="testi-quote-mark" aria-hidden="true">&ldquo;</div>
+                    <p class="testi-quote-text">Softivus rebuilt our entire payment infrastructure in 14 weeks.
+                      Transaction processing speed improved by 340%, and we haven't had a single minute of unplanned
+                      downtime since launch.</p>
+                  </div>
+                  <div class="testi-author-col">
+                    <div class="testi-slide-counter" aria-hidden="true">
+                      <span class="testi-counter-current">01</span><span class="testi-counter-sep">/</span><span
+                        class="testi-counter-total">03</span>
+                    </div>
+                    <div class="testi-author-card">
+                      <div class="testi-av testi-av--teal" aria-hidden="true">
+                        JM</div>
+                      <div class="testi-author-info">
+                        <div class="testi-name">Jonathan Mueller</div>
+                        <div class="testi-role">CTO, NovaPay</div>
+                      </div>
+                      <div class="testi-stars" aria-label="5 out of 5 stars">
+                        <span class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star"
+                          aria-hidden="true">&#9733;</span><span class="testi-star"
+                          aria-hidden="true">&#9733;</span><span class="testi-star"
+                          aria-hidden="true">&#9733;</span><span class="testi-star" aria-hidden="true">&#9733;</span>
+                      </div>
+                    </div>
+                    <div class="testi-scan-line" aria-hidden="true"></div>
+                  </div>
+                </div>
+              </blockquote>
+
+              <!-- Slide 2 -->
+              <blockquote class="testi-slide" data-slide="1" aria-hidden="true">
+                <div class="testi-slide-inner">
+                  <div class="testi-quote-col">
+                    <div class="testi-quote-mark" aria-hidden="true">&ldquo;</div>
+                    <p class="testi-quote-text">They didn't just build what we asked for &mdash; they challenged our
+                      assumptions, improved our architecture, and delivered a platform that scaled beyond our
+                      projections.
+                      Exceptional engineering team.</p>
+                  </div>
+                  <div class="testi-author-col">
+                    <div class="testi-slide-counter" aria-hidden="true">
+                      <span class="testi-counter-current">02</span><span class="testi-counter-sep">/</span><span
+                        class="testi-counter-total">03</span>
+                    </div>
+                    <div class="testi-author-card">
+                      <div class="testi-av testi-av--signal" aria-hidden="true">SP</div>
+                      <div class="testi-author-info">
+                        <div class="testi-name">Sarah Park</div>
+                        <div class="testi-role">VP Engineering, Orbix</div>
+                      </div>
+                      <div class="testi-stars" aria-label="5 out of 5 stars">
+                        <span class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star"
+                          aria-hidden="true">&#9733;</span><span class="testi-star"
+                          aria-hidden="true">&#9733;</span><span class="testi-star"
+                          aria-hidden="true">&#9733;</span><span class="testi-star" aria-hidden="true">&#9733;</span>
+                      </div>
+                    </div>
+                    <div class="testi-scan-line" aria-hidden="true"></div>
+                  </div>
+                </div>
+              </blockquote>
+
+              <!-- Slide 3 -->
+              <blockquote class="testi-slide" data-slide="2" aria-hidden="true">
+                <div class="testi-slide-inner">
+                  <div class="testi-quote-col">
+                    <div class="testi-quote-mark" aria-hidden="true">&ldquo;</div>
+                    <p class="testi-quote-text">After migrating to the headless architecture Softivus designed, our
+                      mobile
+                      conversion rate jumped 215% and page load dropped to under 1.2 seconds. The ROI was evident within
+                      the first month.</p>
+                  </div>
+                  <div class="testi-author-col">
+                    <div class="testi-slide-counter" aria-hidden="true">
+                      <span class="testi-counter-current">03</span><span class="testi-counter-sep">/</span><span
+                        class="testi-counter-total">03</span>
+                    </div>
+                    <div class="testi-author-card">
+                      <div class="testi-av testi-av--steel" aria-hidden="true">DA</div>
+                      <div class="testi-author-info">
+                        <div class="testi-name">David Andersen</div>
+                        <div class="testi-role">CEO, Cartly</div>
+                      </div>
+                      <div class="testi-stars" aria-label="5 out of 5 stars">
+                        <span class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star"
+                          aria-hidden="true">&#9733;</span><span class="testi-star"
+                          aria-hidden="true">&#9733;</span><span class="testi-star"
+                          aria-hidden="true">&#9733;</span><span class="testi-star" aria-hidden="true">&#9733;</span>
+                      </div>
+                    </div>
+                    <div class="testi-scan-line" aria-hidden="true"></div>
+                  </div>
+                </div>
+              </blockquote>
+
+            </div>
+
+            <!-- Navigation -->
+            <div class="testi-nav">
+              <div class="testi-dots" role="tablist" aria-label="Testimonial slides">
+                <button class="testi-dot active" role="tab" aria-selected="true" aria-label="Testimonial 1 of 3"
+                  data-slide="0">
+                  <span class="testi-dot-inner"></span>
+                  <i class="ph ph-circle testi-dot-ring" aria-hidden="true"></i>
+                </button>
+                <button class="testi-dot" role="tab" aria-selected="false" aria-label="Testimonial 2 of 3"
+                  data-slide="1">
+                  <span class="testi-dot-inner"></span>
+                  <i class="ph ph-circle testi-dot-ring" aria-hidden="true"></i>
+                </button>
+                <button class="testi-dot" role="tab" aria-selected="false" aria-label="Testimonial 3 of 3"
+                  data-slide="2">
+                  <span class="testi-dot-inner"></span>
+                  <i class="ph ph-circle testi-dot-ring" aria-hidden="true"></i>
+                </button>
+              </div>
+              <div class="testi-arrows">
+                <button class="testi-arrow testi-arrow--prev" aria-label="Previous testimonial">
+                  <i class="ph ph-arrow-left"></i>
+                </button>
+                <button class="testi-arrow testi-arrow--next" aria-label="Next testimonial">
+                  <i class="ph ph-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="sr-only" aria-live="polite" id="testiAnnounce"></div>
+
+          </div>
+
+        </section>
+
+        <!-- FINAL CTA -->
+        <section class="fcta reveal" id="contact" aria-labelledby="fcta-heading">
+
+          <video class="fcta-video" autoplay muted loop playsinline aria-hidden="true">
+            <source src="assets/resources/cta.mp4" type="video/mp4">
+          </video>
+          <div class="fcta-overlay" aria-hidden="true"></div>
+
+          <div class="fcta-inner">
+
+            <div class="fcta-badge" role="status">
+              <span class="fcta-badge-dot" aria-hidden="true"></span>
+              Accepting New Projects &middot; Q1 2026
+            </div>
+
+            <h2 id="fcta-heading" class="fcta-title">
+              <span class="section-heading-dim">Ready to </span>Build Something <span
+                class="section-heading-teal">Exceptional?</span>
+            </h2>
+            <p class="fcta-sub">Book a free 30-minute strategy call. We'll audit your current stack, identify
+              high-impact
+              opportunities, and map out a clear path to launch.</p>
+
+            <a href="/strategy" class="fcta-btn">
+              Book a Strategy Call
+              <i class="ph ph-arrow-right" aria-hidden="true"></i>
+            </a>
+
+            <p class="fcta-reassure" aria-hidden="true">
+              <span>Free 30-min consultation</span>
+              <span>No obligation</span>
+              <span>Reply within 2 hours</span>
+            </p>
+
+          </div>
+        </section>
+
+        <!-- COMMUNITY + NEWSLETTER -->
+        <section class="sec engage" id="resources" aria-labelledby="engage-heading">
+
+          <!-- Animated background orbs -->
+          <div class="engage-bg" aria-hidden="true">
+            <div class="engage-orb engage-orb-1"></div>
+            <div class="engage-orb engage-orb-2"></div>
+            <div class="engage-orb engage-orb-3"></div>
+          </div>
+
+          <!-- Section Header -->
+          <div class="section-header section-header--center">
+            <div class="section-rule reveal" aria-hidden="true">
+              <div class="section-rule-line"></div>
+              <span class="section-label">// Connect</span>
+              <div class="section-rule-line"></div>
+            </div>
+            <h2 id="engage-heading" class="sr-only">Community &amp; Newsletter</h2>
+
+            <div class="reveal reveal-d1">
+              <h3 class="section-heading"><span class="section-heading-dim">Join the </span><span
+                  class="section-heading-teal">Network</span></h3>
+              <p class="section-description">Be part of a growing community of engineers, founders, and builders pushing
+                the
+                boundaries
+                of the web.</p>
+            </div>
+          </div>
+
+          <div class="engage-grid reveal reveal-d2">
+
+            <!-- Discord Community -->
+            <div class="engage-card engage-card-discord">
+              <div class="engage-dots" aria-hidden="true"></div>
+
+              <div class="engage-ico-lg engage-ico-discord" aria-hidden="true">
+                <i class="ph ph-discord-logo"></i>
+              </div>
+
+              <h3 class="engage-title">Join the Softivus Developer Community</h3>
+              <p class="engage-desc">Connect with builders, engineers, and founders shaping the future of the web. Share
+                ideas, get help, and collaborate on cutting-edge projects.</p>
+
+              <div class="engage-members" aria-label="2,400+ active developers">
+                <span class="engage-members-dot" aria-hidden="true"></span>
+                <span class="engage-members-count">2,400+ developers online</span>
+              </div>
+
+              <a href="https://discord.gg" target="_blank" rel="noopener noreferrer"
+                class="engage-btn engage-btn-discord">
+                <i class="ph ph-discord-logo"></i>
+                Join Discord
+                <i class="ph ph-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="engage-card engage-card-news">
+              <div class="engage-hud-corners" aria-hidden="true"></div>
+
+              <div class="engage-ico-lg engage-ico-mail" aria-hidden="true">
+                <i class="ph ph-envelope-simple"></i>
+              </div>
+
+              <h3 class="engage-title">Stay in the Loop</h3>
+              <p class="engage-desc">Get product insights, engineering strategies, and exclusive updates from the
+                Softivus
+                team. Zero spam, pure signal.</p>
+
+              <div class="engage-members" aria-label="8,000+ subscribers">
+                <span class="engage-members-dot" aria-hidden="true"></span>
+                <span class="engage-members-count">Join 8,000+ subscribers</span>
+              </div>
+
+              <form class="engage-form" aria-label="Newsletter signup">
+                <input type="email" class="engage-input" placeholder="Enter your email" required
+                  aria-label="Email address">
+                <button type="submit" class="engage-btn engage-btn-news">
+                  Subscribe
+                  <i class="ph ph-arrow-right" aria-hidden="true"></i>
+                </button>
+              </form>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- FOOTER -->
+        <include-footer />
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollSmoother.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrambleTextPlugin.min.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,313 @@
+/* ========== Case Study Card Stack (v4) ============ */
+
+:root {
+    --work-section-purple: #B1A2FF;
+    --work-section-orange: #FFAC7D;
+    --work-section-coral: #FF5E5E;
+    /* More distinct from orange */
+    --work-section-green: #A4B272;
+}
+
+.work-section-pin-wrap {
+    height: auto !important;
+    padding: 120px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--bg);
+}
+
+.work-section-container {
+    position: relative;
+    width: min(100%, 1400px);
+    margin: 0 auto;
+    padding: 0 var(--pad);
+}
+
+.work-section-stack {
+    position: relative;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    align-items: start;
+    min-height: 850px;
+    /* Increased for the deep stack */
+    padding-top: 20px;
+    padding-bottom: 140px;
+    perspective: 2000px;
+    transform-style: preserve-3d;
+}
+
+.work-section-card {
+    grid-area: 1 / 1;
+    width: 100%;
+    height: 600px;
+    /* Fixed height to prevent cards from covering layers below */
+    border-radius: 32px;
+    display: flex;
+    align-items: center;
+    padding: clamp(32px, 5vw, 60px);
+    overflow: hidden;
+    transition: none;
+    color: #111;
+    transform-origin: top center;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    backface-visibility: hidden;
+}
+
+/* Stacking Geometry: Fixed 50px steps for guaranteed visibility */
+.work-section-card[data-index="0"] {
+    z-index: 40;
+    transform: translateY(0) scale(1);
+    background-color: var(--work-section-purple);
+    box-shadow: 0 40px 80px rgba(0, 0, 0, 0.15);
+}
+
+.work-section-card[data-index="1"] {
+    z-index: 30;
+    transform: translateY(40px) scale(0.97);
+    background-color: var(--work-section-orange);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12);
+}
+
+.work-section-card[data-index="2"] {
+    z-index: 20;
+    transform: translateY(80px) scale(0.94);
+    background-color: var(--work-section-coral);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.work-section-card[data-index="3"] {
+    z-index: 10;
+    transform: translateY(120px) scale(0.91);
+    background-color: var(--work-section-green);
+}
+
+/* Content visibility adjustments */
+.work-section-card .work-section-card-inner {
+    transition: opacity 0.5s ease;
+}
+
+/* Optional: Fade background cards' content to keep focus on top card */
+.work-section-card:not([data-index="0"]) .work-section-card-inner {
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Ensure content visibility on darker background cards */
+.work-section-card--purple,
+.work-section-card--orange,
+.work-section-card--coral,
+.work-section-card--green {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.work-section-card--purple {
+    background-color: var(--work-section-purple);
+}
+
+.work-section-card--orange {
+    background-color: var(--work-section-orange);
+}
+
+.work-section-card--coral {
+    background-color: var(--work-section-coral);
+}
+
+.work-section-card--green {
+    background-color: var(--work-section-green);
+}
+
+.work-section-card-inner {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 40px;
+    width: 100%;
+    align-items: center;
+}
+
+.work-section-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 620px;
+}
+
+.work-section-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.work-section-tag {
+    font-family: var(--f-mono);
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.work-section-tag::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    border-radius: 2px;
+    background-color: #000;
+    opacity: 0.5;
+}
+
+.work-section-stack-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.work-section-stack-tags span {
+    font-family: var(--f-mono);
+    font-size: 10px;
+    background: rgba(0, 0, 0, 0.06);
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-weight: 500;
+    color: #111;
+}
+
+.work-section-title {
+    font-family: var(--f-display);
+    font-size: clamp(32px, 4.5vw, 64px);
+    font-weight: 800;
+    line-height: 1.1;
+    text-transform: uppercase;
+    margin: 0;
+    letter-spacing: -0.02em;
+    color: #111;
+}
+
+.work-section-description {
+    font-family: var(--f-body);
+    font-size: clamp(15px, 1.1vw, 17px);
+    line-height: 1.6;
+    opacity: 0.8;
+    color: #111;
+    max-width: 520px;
+}
+
+.work-section-metrics {
+    display: flex;
+    gap: 40px;
+    margin-top: 10px;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+    padding-top: 24px;
+}
+
+.work-section-metric {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.work-section-metric-val {
+    font-family: var(--f-display);
+    font-size: 24px;
+    font-weight: 700;
+    color: #000;
+}
+
+.work-section-metric-label {
+    font-family: var(--f-mono);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: rgba(0, 0, 0, 0.5);
+}
+
+.work-section-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    width: fit-content;
+    padding: 14px 28px;
+    border: 1.5px solid rgba(0, 0, 0, 0.8);
+    border-radius: 100px;
+    font-family: var(--f-display);
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #111;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.work-section-btn::before {
+    content: '';
+    width: 18px;
+    height: 2px;
+    background-color: #111;
+}
+
+.work-section-btn:hover {
+    background-color: #111;
+    color: #fff;
+}
+
+.work-section-btn:hover::before {
+    background-color: #fff;
+}
+
+.work-section-visual {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.work-section-mockup {
+    width: 110%;
+    height: auto;
+    filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.25));
+    transform: perspective(1000px) rotateY(-5deg) rotateX(2deg);
+    transition: transform 0.8s var(--ease);
+}
+
+.work-section-card:hover .work-section-mockup {
+    transform: perspective(1000px) rotateY(0deg) rotateX(0deg);
+}
+
+/* Stacking Decoration - Hidden since cards are now the layers */
+.work-section-layers-decor {
+    display: none;
+}
+
+.work-section-layer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 40px;
+    border-radius: 0 0 32px 32px;
+    transform-origin: top;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 900px) {
+    .work-section-card-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .work-section-content {
+        align-items: center;
+        max-width: 100%;
+    }
+
+    .work-section-mockup {
+        width: 80%;
+        margin-top: 20px;
+    }
+}

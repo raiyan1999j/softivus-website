@@ -1,0 +1,81 @@
+<!-- HUD Frame — FIX #3: aria-hidden, purely decorative chrome -->
+<div class="hud" aria-hidden="true">
+  <div class="hud-corner hud-tl"></div>
+  <div class="hud-corner hud-tr"></div>
+  <div class="hud-corner hud-bl"></div>
+  <div class="hud-corner hud-br"></div>
+  <div class="hud-coord hud-c1" id="coordTL">SYS://SOFTIVUS.ENG.V8</div>
+  <div class="hud-coord hud-c2">UPLINK:ACTIVE &middot; NODES:24 &middot; STATUS:NOMINAL</div>
+  <div class="hud-coord hud-c3">&#9608; ENGINEERING DIGITAL EXCELLENCE SINCE 2016</div>
+  <div class="hud-coord hud-c4">&#9608; SIGNAL:LOCKED &middot; MESH:STABLE</div>
+  <div class="hud-scan"></div>
+</div>
+
+<!-- ═══ NAV ═══ -->
+<nav class="nav" id="mainNav" aria-label="Primary navigation">
+  <a href="/" class="nav-logo" aria-label="Softivus home">
+    <div class="logo-hex" aria-hidden="true"><span>S</span></div>
+    <span class="logo-nm">Softivus<i aria-hidden="true">.</i></span>
+  </a>
+  <div class="nav-links" role="list">
+    <a href="#services" role="listitem">Services</a>
+    <a href="#work" role="listitem">Work</a>
+    <a href="#about" role="listitem">About</a>
+    <a href="#resources" role="listitem">Resources</a>
+    <a href="#contact" role="listitem">Contact</a>
+  </div>
+  <div class="nav-end">
+    <a href="#contact" class="nb nb-g">Contact</a>
+    <a href="#contact" class="nb nb-f">
+      Book a Call
+      <i class="ph ph-arrow-right" aria-hidden="true"></i>
+    </a>
+    <button class="burger" id="burger" aria-label="Open navigation menu" aria-expanded="false"
+      aria-controls="mobile-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-nav" id="mobile-nav" role="dialog" aria-label="Navigation menu" aria-modal="true">
+  <a href="#services">Services</a><a href="#work">Work</a>
+  <a href="#about">About</a><a href="#resources">Resources</a>
+  <a href="#contact">Contact</a>
+  <a href="#contact" class="mob-cta">Book a Strategy Call &rarr;</a>
+</div>
+
+<!-- ═══ FLOATING VIDEO WIDGET ═══ -->
+<div class="video-widget" id="videoWidget" aria-label="Introduction video">
+  <!-- Video Card (independent) -->
+  <div class="view-video-card" id="vwVidCard">
+    <div class="view-video-inner">
+      <video class="view-video view-preview" id="viewVideo" autoplay muted loop playsinline preload="metadata">
+        <source src="assets/resources/floating%20widget/widget.mp4" type="video/mp4">
+      </video>
+      <video class="view-video view-full" id="vwFullVideo" loop playsinline preload="none">
+        <source src="assets/resources/floating%20widget/scale%20and%20play%20video%20.mp4" type="video/mp4">
+      </video>
+
+      <div class="view-control">
+        <button class="view-mute" id="vwMute" aria-label="Toggle mute">
+          <i class="ph ph-speaker-high"></i>
+        </button>
+        <button class="view-close" id="vwClose" aria-label="Close video">
+          <i class="ph ph-x"></i>
+        </button>
+      </div>
+      <div class="view-caption" aria-hidden="true">
+        Building <span class="view-caption-headline">outstanding</span> digital products
+      </div>
+    </div>
+  </div>
+  <!-- Info Card (independent) -->
+  <div class="view-info-card">
+    <div class="view-role">Chief Technology Officer</div>
+    <div class="view-name">Shahidul</div>
+    <a href="#contact" class="view-link">
+      Let's talk
+      <span class="view-link-dot" aria-hidden="true"></span>
+    </a>
+  </div>
+</div>

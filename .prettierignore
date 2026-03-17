@@ -1,0 +1,8 @@
+# Ignore CSS files because they contain Tailwind v4 custom syntax (@utility, @apply)
+# that Prettier doesn't understand
+*.css
+
+# Ignore build output
+dist/
+build/
+node_modules/
