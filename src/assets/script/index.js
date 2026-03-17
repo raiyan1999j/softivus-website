@@ -997,7 +997,7 @@ if (footBtt) {
 
 /* ── 17. Extend custom cursor to new interactive elements ── */
 if (window.matchMedia('(pointer: fine)').matches) {
-  document.querySelectorAll('.svc-card,.case-panel,.proc-step,.proc-dot,.team-member-inner,.team-dot,.testi-slide,.testi-dot,.testi-arrow,.case-link,.cases-cta-btn,.svc-toggle,.fcta-btn,.foot-cta-link,.foot-links a,.proof-logo,.engage-card,.engage-btn,.engage-input,.foot-social,.foot-btt').forEach(el => {
+  document.querySelectorAll('.svc-card,.case-panel,.proc-step,.proc-dot,.team-member-inner,.team-dot,.testi-slide,.testi-dot,.testi-arrow,.case-link,.cases-cta-btn,.svc-toggle,.fcta-btn,.foot-cta-link,.foot-links a,.proof-logo,.engage-btn,.engage-input,.foot-social,.foot-btt').forEach(el => {
     el.addEventListener('mouseenter', () => { cD.classList.add('on'); cR.classList.add('on'); });
     el.addEventListener('mouseleave', () => { cD.classList.remove('on'); cR.classList.remove('on'); });
   });

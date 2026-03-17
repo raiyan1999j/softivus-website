@@ -1708,12 +1708,16 @@ body::after {
   padding: clamp(20px, 3vw, 36px);
   @apply bg-[#0D0E12];
   border-color: rgba(255, 255, 255, 0.04);
-  transition: transform 0.6s var(--ease), border-color 0.4s var(--ease), background 0.4s var(--ease);
+  transition: transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1), 
+              box-shadow 0.8s cubic-bezier(0.2, 0.8, 0.2, 1), 
+              border-color 0.5s ease;
+  will-change: transform, box-shadow;
 }
 
 .svc-v2-card:hover {
-  @apply -translate-y-[8px] bg-[#121318];
-  border-color: rgba(255, 255, 255, 0.1);
+  transform: translateY(-14px) scale(1.015);
+  border-color: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 32px 64px -16px rgba(0, 0, 0, 0.6);
 }
 
 .svc-v2-card--tall {
@@ -1742,109 +1746,6 @@ body::after {
   margin-top: clamp(12px, 1.5vw, 24px);
 }
 
-/* PLATFORMS / BROWSER VIZ */
-.viz-platforms {
-  @apply w-full relative max-w-[460px];
-  perspective: 2000px;
-}
-
-.plat-browser {
-  @apply backdrop-blur-[20px] border border-solid border-(--border-2) overflow-hidden rounded-[16px];
-  background-color: rgba(var(--bg-3-rgb), 0.7);
-  box-shadow:
-    0 40px 80px rgba(0, 0, 0, 0.6),
-    0 0 0 1px rgba(var(--white-rgb), 0.05),
-    inset 0 0 32px rgba(var(--teal-rgb), 0.02);
-  transform: rotateX(8deg) rotateY(-8deg) rotateZ(2deg);
-  transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
-  transform-style: preserve-3d;
-}
-
-.svc-v2-card:hover .plat-browser {
-  @apply -translate-y-[15px];
-  border-color: rgba(0, 255, 200, 0.3);
-  transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg);
-  box-shadow:
-    0 50px 100px rgba(var(--black-rgb), 0.8),
-    0 0 30px rgba(var(--teal-rgb), 0.1);
-}
-
-.plat-browser-header {
-  @apply flex items-center border-b border-solid border-(--border) pt-[12px] pb-[12px] pl-[20px] pr-[20px] gap-[16px];
-  background-color: rgba(var(--white-rgb), 0.05);
-}
-
-.plat-browser-dots {
-  @apply flex gap-[8px];
-}
-
-.plat-browser-dots span {
-  @apply w-2 h-2 rounded-full bg-(--border-2);
-}
-
-.plat-browser-dots span:nth-child(1) {
-  @apply bg-(--status-red);
-}
-
-.plat-browser-dots span:nth-child(2) {
-  @apply bg-(--status-yellow);
-}
-
-.plat-browser-dots span:nth-child(3) {
-  @apply bg-(--status-green);
-}
-
-.plat-browser-bar {
-  @apply flex-1 h-2 rounded-[4px];
-  background-color: rgba(var(--white-rgb), 0.05);
-}
-
-.plat-browser-body {
-  @apply pt-[16px] pb-[16px] pl-[20px] pr-[20px] h-[200px];
-  background: linear-gradient(135deg, rgba(var(--white-rgb), 0.01) 0%, transparent 100%);
-}
-
-.plat-app-layout {
-  @apply flex h-full gap-[20px];
-}
-
-.plat-app-sidebar {
-  @apply flex flex-col border-r border-solid border-(--border) pr-[16px] w-[60px] gap-[14px];
-}
-
-.plat-side-item {
-  @apply w-full h-[5px] rounded-[3px];
-  background-color: rgba(var(--white-rgb), 0.05);
-}
-
-.plat-side-item.active {
-  @apply bg-(--teal);
-  box-shadow: 0 0 12px var(--teal-glow);
-}
-
-.plat-side-spacer {
-  @apply flex-1;
-}
-
-.plat-side-icon {
-  @apply text-(--teal) flex justify-center text-[20px];
-  filter: drop-shadow(0 0 8px var(--teal-glow));
-}
-
-.plat-app-main {
-  @apply flex-1 flex flex-col gap-[16px];
-}
-
-.plat-hub-card {
-  @apply border border-solid border-(--border) flex items-center relative overflow-hidden rounded-[12px] p-[20px] gap-[24px];
-  background-color: rgba(var(--white-rgb), 0.03);
-}
-
-.plat-hub-card::before {
-  @apply content-[''] absolute inset-0 pointer-events-none h-[50%];
-  background: linear-gradient(0deg, transparent, rgba(0, 255, 200, 0.05), transparent);
-  animation: scanMove 4s linear infinite;
-}
 
 .plat-hub-viz {
   @apply relative flex items-center justify-center w-[70px] h-[70px];
@@ -3205,6 +3106,7 @@ body::after {
 
 /* Keep icons upright as orbit spins */
 .svc-v2-card:hover .dev-orbit {
+  transform: translateY(-20px) scale(1.1);
   animation-play-state: paused;
 }
 
@@ -5275,20 +5177,14 @@ body::after {
   @apply bg-(--bg-2) border border-solid border-(--border) border-t-2 border-t-transparent rounded-(--r) px-9 md:px-14 py-9 md:py-14 flex flex-col relative overflow-hidden transition-all duration-500 min-h-[420px];
 }
 
-.engage-card:hover {
-  @apply -translate-y-1.5 scale-[1.02] border-(--border-2);
-  box-shadow: 0 20px 60px rgba(var(--black-rgb), .5), 0 4px 16px rgba(var(--black-rgb), .3);
-}
-
 .engage-card-discord:hover {
-  @apply border-t-(--discord);
-  box-shadow: 0 20px 60px rgba(var(--black-rgb), .5), 0 0 40px rgba(var(--discord-rgb), .08);
+  background-color: rgba(var(--discord-rgb), 0.15);
 }
 
 .engage-card-news:hover {
-  @apply border-t-(--teal);
-  box-shadow: 0 20px 60px rgba(var(--black-rgb), .5), 0 0 40px rgba(var(--teal-rgb), .06);
+  background-color: rgba(var(--teal-rgb), 0.08);
 }
+
 
 /* Bottom glow */
 .engage-card::before {
@@ -5296,9 +5192,6 @@ body::after {
   background: linear-gradient(90deg, transparent, rgba(var(--teal-rgb), .12), transparent);
 }
 
-.engage-card:hover::before {
-  @apply opacity-100;
-}
 
 .engage-card-discord::before {
   background: linear-gradient(90deg, transparent, rgba(var(--discord-rgb), .25), transparent);
@@ -5321,9 +5214,6 @@ body::after {
   background-position: 150% 0;
 }
 
-.engage-card:hover::after {
-  background-position: -50% 0;
-}
 
 /* ── Grid-dot pattern (Discord card) ── */
 .engage-dots {
@@ -5332,9 +5222,6 @@ body::after {
   background-size: 20px 20px;
 }
 
-.engage-card-discord:hover .engage-dots {
-  @apply opacity-8;
-}
 
 /* ── HUD corner brackets (Newsletter card) ── */
 .engage-hud-corners {
@@ -5354,18 +5241,12 @@ body::after {
   @apply bottom-0 right-0 border-b border-solid border-(--teal) border-r;
 }
 
-.engage-card-news:hover .engage-hud-corners {
-  @apply opacity-35;
-}
 
 /* ── Large icon container ── */
 .engage-ico-lg {
   @apply w-18 h-18 flex items-center justify-center rounded-2xl mb-6 relative z-4 transition-all duration-400;
 }
 
-.engage-card:hover .engage-ico-lg {
-  @apply -translate-y-[4px];
-}
 
 .engage-ico-discord {
   @apply border border-solid text-(--discord);
@@ -5374,9 +5255,6 @@ body::after {
   box-shadow: 0 0 20px rgba(var(--discord-rgb), .1);
 }
 
-.engage-card-discord:hover .engage-ico-discord {
-  box-shadow: 0 0 32px rgba(var(--discord-rgb), .2), 0 0 12px rgba(var(--discord-rgb), .15);
-}
 
 .engage-ico-discord i,
 .engage-ico-mail i {
@@ -5403,11 +5281,6 @@ body::after {
   }
 }
 
-.engage-card-news:hover .engage-ico-mail {
-  box-shadow: 0 0 32px rgba(var(--teal-rgb), .15), 0 0 12px rgba(var(--teal-rgb), .1);
-  animation-play-state: paused;
-  @apply -translate-y-[4px];
-}
 
 /* ── Typography ── */
 .engage-title {
@@ -5525,9 +5398,6 @@ body::after {
     @apply animate-none;
   }
 
-  .engage-card:hover {
-    transform: none;
-  }
 
   .engage-card::after {
     @apply hidden;
