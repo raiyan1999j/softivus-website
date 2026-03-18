@@ -1,3 +1,6 @@
+import { gsap } from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
+
 export const workData = [
     {
         tag: "Fintech &middot; SaaS Platform",

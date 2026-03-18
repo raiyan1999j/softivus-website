@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1.0" />
@@ -15,14 +14,6 @@
 </head>
 
 <body>
-
-  <!-- FIX: Skip to main content — keyboard accessibility -->
-  <a href="#hero-main" class="skip-link">Skip to main content</a>
-
-  <!-- Cursor — shown only via CSS @media (pointer: fine) -->
-  <div class="cursor-dot" id="cD" aria-hidden="true"></div>
-  <div class="cursor-round" id="cR" aria-hidden="true"></div>
-
   <include-header />
 
   <div id="smooth-wrapper">
@@ -452,11 +443,6 @@
             </div>
           </div>
         </div>
-      </section>
-
-      <!-- process temporary -->
-      <section>
-
       </section>
 
       <!-- SERVICES -->
@@ -1061,70 +1047,21 @@
 
       <!-- CASE STUDIES -->
       <section class="cases-v3" id="work" aria-labelledby="cases-heading">
-        <!-- slide title -->
-        <div class="cases-marquee-strip reveal">
-          <div class="marquee-inner">
-            <div class="marquee-unit">
-              <span class="m-text-bold">WORKS</span>
-            </div>
-            <div class="marquee-unit">
-              <span class="m-text-bold">WORKS</span>
-            </div>
-            <div class="marquee-unit">
-              <span class="m-text-bold">WORKS</span>
-            </div>
-            <div class="marquee-unit">
-              <span class="m-text-bold">WORKS</span>
-            </div>
-            <div class="marquee-unit">
-              <span class="m-text-bold">WORKS</span>
-            </div>
-            <div class="marquee-unit">
-              <span class="m-text-bold">WORKS</span>
-            </div>
-            <div class="marquee-unit">
-              <span class="m-text-bold">WORKS</span>
-            </div>
-            <div class="marquee-unit">
-              <span class="m-text-bold">WORKS</span>
-            </div>
-            <div class="marquee-unit">
-              <span class="m-text-bold">WORKS</span>
-            </div>
-            <div class="marquee-unit">
-              <span class="m-text-bold">WORKS</span>
-            </div>
-            <!-- Duplicated for a seamless endless loop -->
-            <div class="marquee-unit">
-              <span class="m-text-bold">WORKS</span>
-            </div>
-            <div class="marquee-unit">
-              <span class="m-text-bold">WORKS</span>
-            </div>
-            <div class="marquee-unit">
-              <span class="m-text-bold">WORKS</span>
-            </div>
-            <div class="marquee-unit">
-              <span class="m-text-bold">WORKS</span>
-            </div>
-            <div class="marquee-unit">
-              <span class="m-text-bold">WORKS</span>
-            </div>
-            <div class="marquee-unit">
-              <span class="m-text-bold">WORKS</span>
-            </div>
-            <div class="marquee-unit">
-              <span class="m-text-bold">WORKS</span>
-            </div>
-            <div class="marquee-unit">
-              <span class="m-text-bold">WORKS</span>
-            </div>
-            <div class="marquee-unit">
-              <span class="m-text-bold">WORKS</span>
-            </div>
-            <div class="marquee-unit">
-              <span class="m-text-bold">WORKS</span>
-            </div>
+        <!-- Tier 2: Marquee Band -->
+        <div class="foot-marquee" aria-hidden="true">
+          <div class="foot-marquee-track">
+            <span>SOFTIVUS</span><span class="foot-marquee-dot"></span>
+            <span>DIGITAL EXCELLENCE</span><span class="foot-marquee-dot"></span>
+            <span>WEB APPS</span><span class="foot-marquee-dot"></span>
+            <span>PRODUCT DESIGN</span><span class="foot-marquee-dot"></span>
+            <span>CYBER SECURITY</span><span class="foot-marquee-dot"></span>
+            <span>MOBILE APPS</span><span class="foot-marquee-dot"></span>
+            <span>SOFTIVUS</span><span class="foot-marquee-dot"></span>
+            <span>DIGITAL EXCELLENCE</span><span class="foot-marquee-dot"></span>
+            <span>WEB APPS</span><span class="foot-marquee-dot"></span>
+            <span>PRODUCT DESIGN</span><span class="foot-marquee-dot"></span>
+            <span>CYBER SECURITY</span><span class="foot-marquee-dot"></span>
+            <span>MOBILE APPS</span><span class="foot-marquee-dot"></span>
           </div>
         </div>
 
@@ -1161,13 +1098,13 @@
 
         <!-- NEW 2-column setup: Stats+Text left, Rings Right -->
         <div class="abt-grid reveal reveal-d2">
-          
+
           <div class="abt-grid-left">
             <p class="abt-lead"><strong>Solid Strategy</strong> aligned with business needs and robust data analysis
               are fundamental ingredients to extract actionable insights.</p>
-            
+
             <p class="abt-stats-label-v2">Some Number About Us</p>
-            
+
             <div class="abt-stats-v2">
               <!-- Rendered dynamically from additional.js -->
             </div>
@@ -1809,10 +1746,8 @@
     </div>
   </div>
 
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollSmoother.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrambleTextPlugin.min.js"></script>
+
+  <!-- GSAP scripts are now bundled via npm -->
 
 </body>
 

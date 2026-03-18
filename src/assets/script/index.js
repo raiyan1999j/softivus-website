@@ -1,5 +1,8 @@
 
-'use strict';
+import { gsap } from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { ScrollSmoother } from 'gsap/ScrollSmoother';
+import { ScrambleTextPlugin } from 'gsap/ScrambleTextPlugin';
 
 import '../css/index.css';
 import { renderWorkCards, initAboutStats } from './additional.js';
@@ -28,27 +31,37 @@ if (window.matchMedia('(pointer: fine)').matches) {
 
   document.addEventListener('mousemove', e => {
     mx = e.clientX; my = e.clientY;
-    cD.style.left = mx + 'px'; cD.style.top = my + 'px';
+    if (cD) {
+      cD.style.left = mx + 'px'; cD.style.top = my + 'px';
+    }
   }, { passive: true });
 
   (function loop() {
     rx += (mx - rx) * .1;
     ry += (my - ry) * .1;
-    cR.style.left = rx + 'px'; cR.style.top = ry + 'px';
+    if (cR) { // Guard cR access
+      cR.style.left = rx + 'px'; cR.style.top = ry + 'px';
+    }
     rafCursor = requestAnimationFrame(loop);
   })();
 
-  document.querySelectorAll('a,button,.feature-column').forEach(el => {
-    el.addEventListener('mouseenter', () => { cD.classList.add('on'); cR.classList.add('on'); });
-    el.addEventListener('mouseleave', () => { cD.classList.remove('on'); cR.classList.remove('on'); });
-  });
+  if (cD && cR) { // Guard classList changes
+    document.querySelectorAll('a,button,.feature-column').forEach(el => {
+      el.addEventListener('mouseenter', () => { cD.classList.add('on'); cR.classList.add('on'); });
+      el.addEventListener('mouseleave', () => { cD.classList.remove('on'); cR.classList.remove('on'); });
+    });
+  }
 }
 
 /* ── 2. Video + HUD entrance state ── */
 if (!reducedMotion) {
-  document.getElementById('heroVideo').style.opacity = '0';
-  document.querySelector('.hero-video-overlay').style.opacity = '0';
-  document.querySelector('.hud').style.opacity = '0';
+  const heroVidInit = document.getElementById('heroVideo');
+  const heroOverlayInit = document.querySelector('.hero-video-overlay');
+  const hudInit = document.querySelector('.hud');
+  
+  if (heroVidInit) heroVidInit.style.opacity = '0';
+  if (heroOverlayInit) heroOverlayInit.style.opacity = '0';
+  if (hudInit) hudInit.style.opacity = '0';
 }
 
 /* ── 2b. Video performance — pause when tab hidden ── */
@@ -56,10 +69,10 @@ const heroVid = document.getElementById('heroVideo');
 document.addEventListener('visibilitychange', () => {
   const wVid = document.getElementById('viewVideo');
   if (document.hidden) {
-    heroVid.pause();
+    if (heroVid) heroVid.pause();
     if (wVid && !wVid.paused) wVid.pause();
   } else {
-    heroVid.play();
+    if (heroVid) heroVid.play();
   }
 });
 
@@ -171,37 +184,41 @@ const morphAnnounce = document.getElementById('morphAnnounce');
 let morphIdx = 0;
 
 /* Initial scramble-in */
-if (reducedMotion) {
-  morphEl.textContent = morphWords[0];
-  morphEl.classList.add('line-on');
-} else {
-  gsap.to(morphEl, {
-    delay: 1.8,
-    duration: 1.2,
-    scrambleText: { text: morphWords[0], chars: '01<>{}/#&$%', speed: 0.4, revealDelay: 0.3 },
-    onComplete: () => morphEl.classList.add('line-on')
-  });
+if (morphEl) {
+  if (reducedMotion) {
+    morphEl.textContent = morphWords[0];
+    morphEl.classList.add('line-on');
+  } else {
+    gsap.to(morphEl, {
+      delay: 1.8,
+      duration: 1.2,
+      scrambleText: { text: morphWords[0], chars: '01<>{}/#&$%', speed: 0.4, revealDelay: 0.3 },
+      onComplete: () => morphEl.classList.add('line-on')
+    });
+  }
 }
 
 /* Cycling interval */
-setInterval(() => {
-  morphEl.classList.remove('line-on');
-  morphIdx = (morphIdx + 1) % morphWords.length;
-  if (reducedMotion) {
-    morphEl.textContent = morphWords[morphIdx];
-    morphEl.classList.add('line-on');
-    if (morphAnnounce) morphAnnounce.textContent = morphWords[morphIdx];
-  } else {
-    gsap.to(morphEl, {
-      duration: 1.2,
-      scrambleText: { text: morphWords[morphIdx], chars: '01<>{}/#&$%', speed: 0.4, revealDelay: 0.3 },
-      onComplete: () => {
-        morphEl.classList.add('line-on');
-        if (morphAnnounce) morphAnnounce.textContent = morphWords[morphIdx];
-      }
-    });
-  }
-}, 3000);
+if (morphEl) {
+  setInterval(() => {
+    morphEl.classList.remove('line-on');
+    morphIdx = (morphIdx + 1) % morphWords.length;
+    if (reducedMotion) {
+      morphEl.textContent = morphWords[morphIdx];
+      morphEl.classList.add('line-on');
+      if (morphAnnounce) morphAnnounce.textContent = morphWords[morphIdx];
+    } else {
+      gsap.to(morphEl, {
+        duration: 1.2,
+        scrambleText: { text: morphWords[morphIdx], chars: '01<>{}/#&$%', speed: 0.4, revealDelay: 0.3 },
+        onComplete: () => {
+          morphEl.classList.add('line-on');
+          if (morphAnnounce) morphAnnounce.textContent = morphWords[morphIdx];
+        }
+      });
+    }
+  }, 3000);
+}
 
 /* ── 6. Counter utility (reused by other sections) ── */
 function cnt(el, target, suffix, duration, isFloat) {
@@ -309,10 +326,12 @@ if (!reducedMotion) {
 
 /* ── 8. HUD coordinate clock update ── */
 const coordTL = document.getElementById('coordTL');
-setInterval(() => {
-  const ts = new Date().toISOString().slice(11, 19);
-  coordTL.textContent = `SYS://SOFTIVUS.ENG.V8 [${ts}]`;
-}, 1000);
+if (coordTL) {
+  setInterval(() => {
+    const ts = new Date().toISOString().slice(11, 19);
+    coordTL.textContent = `SYS://SOFTIVUS.ENG.V8 [${ts}]`;
+  }, 1000);
+}
 
 /* ── 10. Scroll-reveal for new sections ── */
 const revealIO = new IntersectionObserver(entries => {
