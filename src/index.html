@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1.0" />
@@ -7,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&family=Lexend:wght@300;400;500;600;700&family=Fira+Code:wght@400;500;600&family=Satisfy&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&family=Lexend:wght@300;400;500;600;700&family=Fira+Code:wght@400;500;600&family=Satisfy&family=Teko:wght@300;400;500;600;700&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" type="text/css"
     href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
@@ -15,6 +16,42 @@
 
 <body>
   <include-header />
+
+  <!-- ═══ FLOATING VIDEO WIDGET ═══ -->
+  <div class="video-widget" id="videoWidget" aria-label="Introduction video">
+    <!-- Video Card (independent) -->
+    <div class="view-video-card" id="vwVidCard">
+      <div class="view-video-inner">
+        <video class="view-video view-preview" id="viewVideo" autoplay muted loop playsinline preload="metadata">
+          <source src="assets/resources/floating%20widget/widget.mp4" type="video/mp4">
+        </video>
+        <video class="view-video view-full" id="vwFullVideo" loop playsinline preload="none">
+          <source src="assets/resources/floating%20widget/scale%20and%20play%20video%20.mp4" type="video/mp4">
+        </video>
+
+        <div class="view-control">
+          <button class="view-mute" id="vwMute" aria-label="Toggle mute">
+            <i class="ph ph-speaker-high"></i>
+          </button>
+          <button class="view-close" id="vwClose" aria-label="Close video">
+            <i class="ph ph-x"></i>
+          </button>
+        </div>
+        <div class="view-caption" aria-hidden="true">
+          Building <span class="view-caption-headline">outstanding</span> digital products
+        </div>
+      </div>
+    </div>
+    <!-- Info Card (independent) -->
+    <div class="view-info-card">
+      <div class="view-role">Chief Technology Officer</div>
+      <div class="view-name">Shahidul</div>
+      <a href="#contact" class="view-link">
+        Let's talk
+        <span class="view-link-dot" aria-hidden="true"></span>
+      </a>
+    </div>
+  </div>
 
   <div id="smooth-wrapper">
     <div id="smooth-content">

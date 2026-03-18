@@ -53,6 +53,11 @@ module.exports = {
     watchFiles: ["./src/**/*"],
     hot: true,
     port: 5000,
+    client: {
+      overlay: {
+        runtimeErrors: false,
+      },
+    },
   },
   module: {
     rules: [

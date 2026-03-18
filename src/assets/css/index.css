@@ -17,6 +17,12 @@
   --breakpoint-1100: 1100px;
   --breakpoint-xl: 1200px;
   --breakpoint-2xl: 1920px;
+
+  --font-display: 'Chakra Petch', system-ui, sans-serif;
+  --font-body: 'Lexend', system-ui, sans-serif;
+  --font-mono: 'Fira Code', monospace;
+  --font-teko: "Teko", sans-serif;
+  --font-script: 'Satisfy', cursive;
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -65,11 +71,6 @@
   /* ~5.1:1 on --bg ✓ (was .20 = ~1.8:1 FAIL) */
   --text-dim: rgba(var(--text-rgb), .55);
   /* used for decorative-only chrome */
-
-  --f-display: 'Chakra Petch', system-ui, sans-serif;
-  --f-body: 'Lexend', system-ui, sans-serif;
-  --f-mono: 'Fira Code', monospace;
-  --f-script: 'Satisfy', cursive;
 
   --ease: cubic-bezier(.22, 1, .36, 1);
   --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
@@ -129,6 +130,10 @@
 
 .u-text-teal {
   @apply text-(--teal);
+}
+
+.container {
+  @apply w-full mx-auto px-4 max-w-[1230px];
 }
 
 /* ═══ RESET ═══ */
