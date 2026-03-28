@@ -67,6 +67,26 @@ ScrollTrigger.create({
   }
 });
 
+// Active Nav Link
+const currentPath = window.location.pathname;
+const currentPage = currentPath.split('/').pop() || 'index.html';
+const navLinks = document.querySelectorAll('.nav-links a, .mobile-nav a');
+
+navLinks.forEach(link => {
+  const href = link.getAttribute('href');
+  if (!href) return;
+  
+  // Clean href for comparison (remove ./ if present)
+  const cleanHref = href.replace('./', '');
+  
+  // Handle home page specifically
+  if ((currentPage === 'index.html' || currentPage === '') && (cleanHref === '/' || cleanHref === 'index.html')) {
+    link.classList.add('active');
+  } else if (cleanHref === currentPage) {
+    link.classList.add('active');
+  }
+});
+
 // Burger menu
 const bgBtn = document.getElementById('burger');
 const mo = document.getElementById('mobile-nav');
