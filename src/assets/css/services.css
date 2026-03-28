@@ -182,9 +182,12 @@
 }
 
 .tp-section-subtitle.pre::before {
-  @apply h-2 w-2 mr-3 rounded-full inline-block -translate-y-1 bg-(--teal);
+  @apply h-2.5 w-2.5 mr-3 rounded-full inline-block -translate-y-[2px] bg-(--teal);
+  box-shadow: 0 0 12px var(--teal-glow), 0 0 2px var(--teal);
   content: '';
+  transition: all 0.3s var(--ease);
 }
+
 
 .tp-service-area {
   @apply max-xs:pt-20;
@@ -495,10 +498,10 @@
 }
 
 .tp-section-title.fs-140 {
+  font-family: var(--font-besley);
   line-height: .89;
   font-size: 140px;
-  font-family: 'MangoGrotesque', 'Teko', sans-serif;
-  letter-spacing: -0.08em;
+  letter-spacing: 0;
   font-weight: 700;
 }
 
@@ -537,24 +540,13 @@
   color: #ffffff;
 }
 
-.tp-section-subtitle.pre::before {
-  content: '';
-  height: 8px;
-  width: 8px;
-  margin-right: 12px;
-  border-radius: 4px;
-  display: inline-block;
-  transform: translateY(-2px);
-  background-color: var(--signal);
-}
+
 
 .agntix-dark .tp-section-subtitle {
   color: #ffffff;
 }
 
-.agntix-dark .tp-section-subtitle.pre::before {
-  background-color: var(--signal);
-}
+
 
 .agntix-dark .tp-section-title {
   color: #ffffff;
@@ -852,14 +844,14 @@
 }
 
 .tp-career-title {
-  @apply text-[80px] font-bold leading-tight text-white font-teko;
+  font-family: var(--font-besley);
+  @apply text-[80px] font-bold leading-tight text-white;
   @apply max-xl:text-[70px] max-lg:text-[60px] max-md:text-[40px];
 }
 
 .tp-career-title.fs-140 {
-  @apply text-[140px] leading-[0.89] tracking-[-0.08em] uppercase;
-  font-family: 'MangoGrotesque', 'Teko', sans-serif;
-  @apply max-xl:text-[115px] max-lg:text-[100px] max-md:text-[75px] max-xs:text-[65px];
+  @apply text-[80px] leading-[0.89] tracking-[-0.08em] uppercase;
+  @apply max-xl:text-[70px] max-lg:text-[60px] max-md:text-[40px] max-xs:text-[30px];
 }
 
 .tp-career-title .shape-1 img {
@@ -944,7 +936,7 @@ only screen and (min-width: 992px) and (max-width: 1199px),
 .app-faq-wrap .ai-faq-accordion-wrap .accordion .accordion-items .accordion-header .accordion-buttons .accordion-icon::after {
   content: "";
   position: absolute;
-  background-color: rgba(0,0,0,0.1);
+  background-color: rgba(0, 0, 0, 0.1);
   -webkit-transition: all 0.3s ease-in-out;
   transition: all 0.3s ease-in-out;
 }
@@ -1040,7 +1032,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
 }
 
 .app-faq-wrap.faq-inner-style .ai-faq-accordion-wrap .accordion .accordion-items .accordion-body p {
-  color: #ffffff !important;
+  color: rgba(var(--white-rgb), 0.6) !important;
   font-size: 18px;
   line-height: 1.6;
   font-family: var(--font-body);
@@ -1095,4 +1087,4 @@ only screen and (min-width: 768px) and (max-width: 991px),
 /* FAQ Active state for animations */
 .accordion-items.faq-active {
   position: relative;
-}
+}
