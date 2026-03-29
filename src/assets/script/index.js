@@ -11,6 +11,7 @@ import { initServicesPage } from './services.js';
 import { initWorkPage } from './work.js';
 import { initResourcesPage } from './resources.js';
 import { initContactPage } from './contact.js';
+import { initDetailsPage } from './details.js';
 
 /* ── 0. GSAP Plugins ── */
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -150,16 +151,22 @@ if (footBtt) {
 }
 
 /* ── 3. Initialize Page-Specific Modules ── */
-if (currentPage === 'index.html' || currentPage === '') {
+if (currentPage.startsWith('index') || currentPage === '') {
   initMainPage(reducedMotion, smoother);
-} else if (currentPage === 'about.html') {
+} else if (currentPage.startsWith('about')) {
   initAboutPage(reducedMotion, smoother);
-} else if (currentPage === 'services.html') {
+} else if (currentPage.startsWith('services')) {
   initServicesPage(reducedMotion, smoother);
-} else if (currentPage === 'work.html') {
+} else if (currentPage.startsWith('work')) {
   initWorkPage(reducedMotion, smoother);
-} else if (currentPage === 'resources.html') {
+} else if (currentPage.startsWith('resources')) {
   initResourcesPage(reducedMotion, smoother);
-} else if (currentPage === 'contact.html') {
+} else if (currentPage.startsWith('contact')) {
   initContactPage(reducedMotion, smoother);
+} else if (currentPage.startsWith('details')) {
+  try {
+    initDetailsPage(reducedMotion, smoother);
+  } catch (err) {
+    console.warn("initDetailsPage failed:", err);
+  }
 }

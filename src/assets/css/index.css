@@ -2,6 +2,7 @@
 @import 'swiper/css';
 @import 'swiper/css/autoplay';
 @import 'swiper/css/free-mode';
+@import 'swiper/css/pagination';
 @import './additional.css';
 @import './mainpage.css';
 @import './about.css';
@@ -141,6 +142,12 @@
   @apply w-full mx-auto px-4 max-w-[1230px];
 }
 
+.container-fluid {
+  width: 100%;
+  padding-right: 0px;
+  padding-left: 0px;
+}
+
 
 
 html {
@@ -155,7 +162,7 @@ body {
 /* Custom cursor only on fine-pointer (mouse) devices */
 @media (pointer: fine) {
   body {
-    @apply cursor-[auto];
+    @apply cursor-auto;
   }
 }
 
