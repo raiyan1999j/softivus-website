@@ -12,17 +12,193 @@
         rel="stylesheet" />
     <link rel="stylesheet" type="text/css"
         href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+
+    <!-- External Dependencies for AI Hero Section -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
 </head>
 
 <body>
     <include-header />
     <div id="smooth-wrapper">
         <div id="smooth-content">
+            <!-- section:heroArea -->
+            <section class="ai-hero-area relative z-1 overflow-hidden">
+                <div class="w-full">
+                    <div class="ai-hero-video">
+                        <video loop="" muted="" autoplay="" playsinline="">
+                            <source src="https://html.aqlova.com/videos/agntix/agntix-video.mov" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="w-full px-4">
+                        <div class="flex flex-wrap items-center">
+                            <div class="xl:w-7/12 lg:w-1/2 md:w-1/2 w-full px-0">
+                                <div class="ai-hero-ptb">
+                                    <div class="ai-hero-title-box relative z-10">
+                                        <span class="ai-hero-subtitle" data-delay=".3">REDEFINING DIGITAL
+                                            PERFORMANCE</span>
+                                        <h4 class="ai-hero-title" data-delay=".5">
+                                            Building <br> <span class="hidden md:inline-block"><img
+                                                    src="assets/img/home-07/hero/hero-text-img.png" alt=""></span>
+                                            Products for Scale.
+                                        </h4>
+                                        <div class="" data-delay=".7">
+                                            <div class="animated-border-box">
+                                                <a class="tp-btn-gradient p-relative" href="portfolio-col-3.html">
+                                                    <span>
+                                                        <svg width="19" height="20" viewBox="0 0 19 20" fill="none"
+                                                            xmlns="http://www.w3.org/2000/svg">
+                                                            <path
+                                                                d="M15.5728 1.05275C15.4917 0.72789 15.1998 0.5 14.8649 0.5C14.5301 0.5 14.2382 0.72789 14.1569 1.05275C13.9343 1.94324 13.6187 2.53851 13.1935 2.96373C12.7683 3.38895 12.173 3.70456 11.2825 3.92719C10.9577 4.0084 10.7297 4.30029 10.7297 4.63514C10.7297 4.96998 10.9577 5.26187 11.2825 5.34308C12.173 5.56571 12.7683 5.88132 13.1935 6.30654C13.6187 6.73176 13.9343 7.32703 14.1569 8.21752C14.2382 8.5424 14.5301 8.77027 14.8649 8.77027C15.1998 8.77027 15.4917 8.5424 15.5728 8.21752C15.7955 7.32703 16.111 6.73176 16.5363 6.30654C16.9615 5.88132 17.5568 5.56571 18.4473 5.34308C18.7721 5.26187 19 4.96998 19 4.63514C19 4.30029 18.7721 4.0084 18.4473 3.92719C17.5568 3.70456 16.9615 3.38895 16.5363 2.96373C16.111 2.53851 15.7955 1.94324 15.5728 1.05275Z"
+                                                                fill="white" />
+                                                            <path
+                                                                d="M7.76195 5.94484C7.6808 5.61998 7.38891 5.39209 7.05402 5.39209C6.71921 5.39209 6.42732 5.61998 6.34611 5.94484C5.915 7.66931 5.28664 8.89006 4.3923 9.78438C3.49797 10.6787 2.27722 11.3071 0.552746 11.7382C0.22789 11.8195 0 12.1112 0 12.4461C0 12.781 0.22789 13.0728 0.552746 13.1541C2.27722 13.5852 3.49797 14.2135 4.3923 15.1079C5.28664 16.0023 5.915 17.223 6.34611 18.9475C6.42732 19.2723 6.71921 19.5002 7.05402 19.5002C7.38891 19.5002 7.6808 19.2723 7.76195 18.9475C8.19308 17.223 8.82142 16.0023 9.71578 15.1079C10.6101 14.2135 11.8309 13.5852 13.5553 13.1541C13.8802 13.0728 14.1081 12.781 14.1081 12.4461C14.1081 12.1112 13.8802 11.8195 13.5553 11.7382C11.8309 11.3071 10.6101 10.6787 9.71578 9.78438C8.82152 8.89006 8.19308 7.66931 7.76195 5.94484Z"
+                                                                fill="white" />
+                                                        </svg>
+                                                    </span>
+                                                    Explore our Work
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="xl:w-5/12 lg:w-1/2 md:w-1/2 w-full px-0">
+                                <div class="ai-hero-slider-main fix relative">
+                                    <div class="flex flex-wrap -mx-[6px]">
+                                        <div class="w-1/2 px-[6px]">
+                                            <div class="ai-hero-slider-wrap ai-hero-slider-1">
+                                                <!-- Dynamic Content -->
+                                            </div>
+                                        </div>
+                                        <div class="w-1/2 px-[6px]">
+                                            <div class="ai-hero-slider-wrap ai-hero-slider-2">
+                                                <!-- Dynamic Content -->
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
 
+            <!-- section:brandarea -->
+            <section class="ai-brand-area py-16 bg-[#08041D]">
+                <div class="ai-brand-slider-wrap">
+                    <div class="swiper ai-brand-slider-active overflow-hidden">
+                        <div class="swiper-wrapper slide-transtion">
+                            <!-- Dynamic Brand Content -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- section:projectArea -->
+            <section class="crp-project-area tp-panel-pin-area pt-44 pb-60 bg-[#08041D]">
+                <div class="container mx-auto px-4 max-w-[1330px] ">
+                    <div class="flex flex-wrap -mx-4">
+                        <div class="xl:w-5/12 w-full px-4 mb-20 xl:mb-0">
+                            <div class="crp-project-title-box tp-panel-pin">
+                                <h4 class="font-teko text-[100px] lg:text-[150px] leading-[0.73] tracking-[-0.01em] font-semibold mb-12 tp_fade_anim text-white"
+                                    data-delay=".3">Our <br> recent <br> <span class="text-[#00FFC8]">projects</span>
+                                </h4>
+                                <div class="tp_fade_anim" data-delay=".5" data-fade-from="top" data-ease="bounce">
+                                    <div class="animated-border-box">
+                                        <a class="tp-btn-gradient ptb-20" href="portfolio.html">
+                                            Explore All Projects
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="xl:w-7/12 w-full px-4">
+                            <div class="crp-project-right">
+                                <div class="crp-project-item tp-panel-pin mb-40">
+                                    <div class="crp-project-meta d-flex justify-content-between align-items-center">
+                                        <span>01</span>
+                                        <span>2025</span>
+                                    </div>
+                                    <div class="crp-project-thumb text-center">
+                                        <img src="assets/resources/work/work-1-gen.webp" alt="Project 1">
+                                    </div>
+                                    <div class="crp-project-content">
+                                        <h4 class="crp-project-title-sm mb-15"><a class="tp-line-white green"
+                                                href="portfolio-details-gallery.html">A clean and minimal website <br>
+                                                design template.</a></h4>
+                                        <div class="crp-project-category">
+                                            <a href="#">Website</a>
+                                            <a href="#">Business</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="crp-project-item tp-panel-pin mb-40">
+                                    <div class="crp-project-meta d-flex justify-content-between align-items-center">
+                                        <span>02</span>
+                                        <span>2025</span>
+                                    </div>
+                                    <div class="crp-project-thumb text-center">
+                                        <img src="assets/resources/work/work-2-gen.webp" alt="Project 2">
+                                    </div>
+                                    <div class="crp-project-content">
+                                        <h4 class="crp-project-title-sm mb-15"><a class="tp-line-white green"
+                                                href="portfolio-details-gallery.html">Sleek and Simple Website
+                                                <br>Template</a></h4>
+                                        <div class="crp-project-category">
+                                            <a href="#">Website</a>
+                                            <a href="#">Business</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="crp-project-item tp-panel-pin mb-40">
+                                    <div class="crp-project-meta d-flex justify-content-between align-items-center">
+                                        <span>03</span>
+                                        <span>2025</span>
+                                    </div>
+                                    <div class="crp-project-thumb text-center">
+                                        <img src="assets/resources/work/work-3-gen.webp" alt="Project 3">
+                                    </div>
+                                    <div class="crp-project-content">
+                                        <h4 class="crp-project-title-sm mb-15"><a class="tp-line-white green"
+                                                href="portfolio-details-gallery.html">Minimalist Web Design <br>
+                                                Framework</a></h4>
+                                        <div class="crp-project-category">
+                                            <a href="#">Website</a>
+                                            <a href="#">Business</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="crp-project-item tp-panel-pin mb-40">
+                                    <div class="crp-project-meta d-flex justify-content-between align-items-center">
+                                        <span>04</span>
+                                        <span>2025</span>
+                                    </div>
+                                    <div class="crp-project-thumb text-center">
+                                        <img src="assets/resources/work/work-4-gen.webp" alt="Project 4">
+                                    </div>
+                                    <div class="crp-project-content">
+                                        <h4 class="crp-project-title-sm mb-15"><a class="tp-line-white green"
+                                                href="portfolio-details-gallery.html">Modern Minimal Web <br> Design
+                                                Template</a></h4>
+                                        <div class="crp-project-category">
+                                            <a href="#">Website</a>
+                                            <a href="#">Business</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <include-footer />
         </div>
     </div>
 
-    <include-footer />
+
 
     <!-- GSAP scripts are now bundled via npm -->
 </body>

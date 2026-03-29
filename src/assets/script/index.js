@@ -33,7 +33,7 @@ const cR = document.getElementById('cR');
 
 if (window.matchMedia('(pointer: fine)').matches) {
   let mx = innerWidth / 2, my = innerHeight / 2, rx = mx, ry = my;
-  
+
   document.addEventListener('mousemove', e => {
     mx = e.clientX; my = e.clientY;
     if (cD) {
@@ -75,10 +75,10 @@ const navLinks = document.querySelectorAll('.nav-links a, .mobile-nav a');
 navLinks.forEach(link => {
   const href = link.getAttribute('href');
   if (!href) return;
-  
+
   // Clean href for comparison (remove ./ if present)
   const cleanHref = href.replace('./', '');
-  
+
   // Handle home page specifically
   if ((currentPage === 'index.html' || currentPage === '') && (cleanHref === '/' || cleanHref === 'index.html')) {
     link.classList.add('active');
@@ -149,9 +149,17 @@ if (footBtt) {
   });
 }
 
-initMainPage(reducedMotion, smoother);
-initAboutPage(reducedMotion, smoother);
-initServicesPage(reducedMotion, smoother);
-initWorkPage(reducedMotion, smoother);
-initResourcesPage(reducedMotion, smoother);
-initContactPage(reducedMotion, smoother);
+/* ── 3. Initialize Page-Specific Modules ── */
+if (currentPage === 'index.html' || currentPage === '') {
+  initMainPage(reducedMotion, smoother);
+} else if (currentPage === 'about.html') {
+  initAboutPage(reducedMotion, smoother);
+} else if (currentPage === 'services.html') {
+  initServicesPage(reducedMotion, smoother);
+} else if (currentPage === 'work.html') {
+  initWorkPage(reducedMotion, smoother);
+} else if (currentPage === 'resources.html') {
+  initResourcesPage(reducedMotion, smoother);
+} else if (currentPage === 'contact.html') {
+  initContactPage(reducedMotion, smoother);
+}
