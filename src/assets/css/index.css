@@ -142,6 +142,24 @@
   @apply w-full mx-auto px-4 max-w-[1230px];
 }
 
+/* ── Global Animation Utilities ── */
+.tp_fade_anim {
+    visibility: hidden;
+}
+
+/* ── Global Typography Helper ── */
+.fs-100 {
+    font-size: clamp(40px, 10vw, 100px);
+    line-height: 0.95;
+    font-family: var(--font-teko, 'Teko'), sans-serif;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.fs-30 {
+    font-size: clamp(20px, 3vw, 30px);
+}
+
 .container-fluid {
   width: 100%;
   padding-right: 0px;

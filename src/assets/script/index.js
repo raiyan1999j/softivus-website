@@ -5,6 +5,8 @@ import { ScrollSmoother } from 'gsap/ScrollSmoother';
 import { ScrambleTextPlugin } from 'gsap/ScrambleTextPlugin';
 
 import '../css/index.css';
+import '../css/allwork.css';
+
 import { initMainPage } from './mainpage.js';
 import { initAboutPage } from './about.js';
 import { initServicesPage } from './services.js';
@@ -12,6 +14,8 @@ import { initWorkPage } from './work.js';
 import { initResourcesPage } from './resources.js';
 import { initContactPage } from './contact.js';
 import { initDetailsPage } from './details.js';
+import { initAllWorkPage } from './allwork.js';
+
 
 /* ── 0. GSAP Plugins ── */
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -135,13 +139,49 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     const targetEl = document.querySelector(targetId);
     if (targetEl) {
       e.preventDefault();
-      if (mo && mo.classList.contains('open')) bgBtn.click();
+      if (mo &&mo.classList.contains('open')) bgBtn.click();
       smoother ? smoother.scrollTo(targetEl, true) : targetEl.scrollIntoView({ behavior: 'smooth' });
     }
   });
 });
 
-/* ── 3. Initialize Page-Specific Modules ── */
+/* ── 3. Global Reveal Animations (Entrance Effects) ── */
+export function initGlobalReveals() {
+    const reveals = gsap.utils.toArray(".tp_fade_anim");
+    if (reveals.length > 0) {
+        reveals.forEach((item) => {
+            const delay = parseFloat(item.getAttribute("data-delay")) || 0.1;
+            const direction = item.getAttribute("data-fade-from") || "bottom";
+            const offset = parseInt(item.getAttribute("data-fade-offset")) || 40;
+            
+            // Set initial state
+            gsap.set(item, { 
+                autoAlpha: 0, 
+                y: direction === "bottom" ? offset : (direction === "top" ? -offset : 0),
+                x: direction === "left" ? -offset : (direction === "right" ? offset : 0)
+            });
+
+            ScrollTrigger.create({
+                trigger: item,
+                start: 'top 92%',
+                once: true,
+                onEnter: () => {
+                    gsap.to(item, {
+                        autoAlpha: 1,
+                        y: 0,
+                        x: 0,
+                        duration: 1.25,
+                        delay: delay,
+                        ease: "power4.out"
+                    });
+                }
+            });
+        });
+    }
+}
+initGlobalReveals();
+
+/* ── 4. Initialize Page-Specific Modules ── */
 /* ── 4. Footer Back to Top ── */
 const footBtt = document.getElementById('footBtt');
 if (footBtt) {
@@ -168,5 +208,11 @@ if (currentPage.startsWith('index') || currentPage === '') {
     initDetailsPage(reducedMotion, smoother);
   } catch (err) {
     console.warn("initDetailsPage failed:", err);
+  }
+} else if (currentPage.startsWith('allwork')) {
+  try {
+    initAllWorkPage(reducedMotion, smoother);
+  } catch (err) {
+    console.warn("initAllWorkPage failed:", err);
   }
 }

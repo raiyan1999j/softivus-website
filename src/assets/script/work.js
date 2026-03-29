@@ -5,33 +5,7 @@ import '../css/work.css';
 
 export function initWorkPage(reducedMotion, smoother) {
   /* ── 1. Fade Animations (GSAP) ── */
-  const fadeItems = gsap.utils.toArray(".tp_fade_anim");
-  if (fadeItems.length > 0) {
-    fadeItems.forEach((item) => {
-      let tp_fade_offset = item.getAttribute("data-fade-offset") || 40,
-        tp_duration_value = item.getAttribute("data-duration") || 0.75,
-        tp_fade_direction = item.getAttribute("data-fade-from") || "bottom",
-        tp_onscroll_value = item.getAttribute("data-on-scroll") || 1,
-        tp_delay_value = item.getAttribute("data-delay") || 0.15,
-        tp_ease_value = item.getAttribute("data-ease") || "power2.out",
-        tp_anim_setting = {
-          opacity: 0,
-          ease: tp_ease_value,
-          duration: tp_duration_value,
-          delay: parseFloat(tp_delay_value),
-          x: (tp_fade_direction == "left" ? -tp_fade_offset : (tp_fade_direction == "right" ? tp_fade_offset : 0)),
-          y: (tp_fade_direction == "top" ? -tp_fade_offset : (tp_fade_direction == "bottom" ? tp_fade_offset : 0)),
-        };
-
-      if (tp_onscroll_value == 1) {
-        tp_anim_setting.scrollTrigger = {
-          trigger: item,
-          start: 'top 85%',
-        };
-      }
-      gsap.from(item, tp_anim_setting);
-    });
-  }
+  // Redundant - now handled globally by index.js
 
   /* ── 2. Sliders (Dynamic Render + Slick) ── */
   const heroSliderData = [
@@ -87,6 +61,61 @@ export function initWorkPage(reducedMotion, smoother) {
       <div class="swiper-slide w-auto">
         <div class="ai-brand-item">
           <img src="${img}" alt="Brand Logo">
+        </div>
+      </div>
+    `).join('');
+  }
+
+  /* ── 4. Project Items (Dynamic Render) ── */
+  const projectData = [
+    {
+      id: '01',
+      title: 'A clean and minimal website <br> design template.',
+      image: 'assets/resources/work/work-1-gen.webp',
+      link: 'details.html',
+      categories: ['Website', 'Business']
+    },
+    {
+      id: '02',
+      title: 'Sleek and Simple Website <br>Template',
+      image: 'assets/resources/work/work-2-gen.webp',
+      link: 'details.html',
+      categories: ['Website', 'Business']
+    },
+    {
+      id: '03',
+      title: 'Minimalist Web Design <br> Framework',
+      image: 'assets/resources/work/work-3-gen.webp',
+      link: 'details.html',
+      categories: ['Website', 'Business']
+    },
+    {
+      id: '04',
+      title: 'Modern Minimal Web <br> Design Template',
+      image: 'assets/resources/work/work-4-gen.webp',
+      link: 'details.html',
+      categories: ['Website', 'Business']
+    }
+  ];
+
+  function renderProjectItems() {
+    const container = document.querySelector('.crp-project-right');
+    if (!container) return;
+
+    container.innerHTML = projectData.map(item => `
+      <div class="crp-project-item tp-panel-pin mb-40">
+        <div class="crp-project-meta d-flex justify-content-between align-items-center">
+            <span>${item.id}</span>
+        </div>
+        <div class="crp-project-thumb text-center">
+            <img src="${item.image}" alt="${item.title.replace('<br>', '')}">
+        </div> 
+        <div class="crp-project-content">
+            <h4 class="crp-project-title-sm mb-15"><a class="tp-line-white green"
+                    href="${item.link}">${item.title}</a></h4>
+            <div class="crp-project-category">
+                ${item.categories.map(cat => `<a href="#">${cat}</a>`).join('\n                ')}
+            </div>
         </div>
       </div>
     `).join('');
@@ -148,6 +177,9 @@ export function initWorkPage(reducedMotion, smoother) {
       }
     });
   }
+
+  // Render Projects immediately to ensure GSAP can find them
+  renderProjectItems();
 
   /* ── 4. Project Pin Animation (GSAP) ── */
   let pr = gsap.matchMedia();
