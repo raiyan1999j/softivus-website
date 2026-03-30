@@ -121,6 +121,75 @@ export function initWorkPage(reducedMotion, smoother) {
     `).join('');
   }
 
+  /* ── 5. Featured Projects (Dynamic Render) ── */
+  const featuredProjects = [
+    {
+      title: 'Acme Studio',
+      image: 'assets/resources/work/work-1-gen.webp',
+      categories: ['Product Design', 'Branding', 'Creative'],
+      type: 'landscape'
+    },
+    {
+      title: 'Grace Clinic',
+      image: 'assets/resources/work/work-2-gen.webp',
+      categories: ['Creative', 'Branding', 'Development'],
+      type: 'landscape'
+    },
+    {
+      title: 'Smart Cities',
+      image: 'assets/resources/work/work-3-gen.webp',
+      categories: ['Product Design', 'Branding', 'Creative'],
+      type: 'landscape'
+    },
+    {
+      title: 'Digital Farming',
+      image: 'assets/resources/work/work-4-gen.webp',
+      categories: ['Product Design', 'Branding', 'Creative'],
+      type: 'portrait'
+    },
+    {
+      title: 'Virtual Reality',
+      image: 'assets/resources/work/work-5.webp',
+      categories: ['Product Design', 'Branding', 'Creative'],
+      type: 'portrait'
+    },
+    {
+      title: 'Cloud Computing',
+      image: 'assets/resources/work/work-6.webp',
+      categories: ['Product Design', 'Branding', 'Creative'],
+      type: 'portrait'
+    }
+  ];
+
+  function renderFeaturedProjects() {
+    const leftCol = document.querySelector('.featured-project-left');
+    const rightCol = document.querySelector('.featured-project-right');
+    if (!leftCol || !rightCol) return;
+
+    const renderItem = (item) => `
+      <div class="tp-project-item tp--hover-item">
+          <div class="tp-project-thumb mb-[20px]">
+              <a href="#" class="tp--hover-img" data-displacement="assets/img/webgl/1.jpg"
+                  data-intensity="0.6" data-speedin="1" data-speedout="1">
+                  <img src="${item.image}" alt="${item.title}">
+              </a>
+          </div>
+          <h4 class="text-[22px] font-extrabold uppercase tracking-[0.04em] mb-[14px] text-white">
+              <a href="#" class="tp-line-white text-inherit no-underline">${item.title}</a>
+          </h4>
+          <div class="flex flex-wrap gap-[8px]">
+              ${item.categories.map(cat => `
+              <span class="text-[11px] font-semibold uppercase tracking-[0.06em] border-[1.5px] border-[#444] rounded-[50px] px-[14px] py-[5px] text-[#ccc]">
+                  ${cat}
+              </span>`).join('')}
+          </div>
+      </div>
+    `;
+
+    leftCol.innerHTML = featuredProjects.filter(p => p.type === 'landscape').map(renderItem).join('');
+    rightCol.innerHTML = featuredProjects.filter(p => p.type === 'portrait').map(renderItem).join('');
+  }
+
   // Initializing Sliders
   const $ = window.jQuery;
   if ($) {
@@ -129,6 +198,7 @@ export function initWorkPage(reducedMotion, smoother) {
       renderHeroSlides('.ai-hero-slider-1');
       renderHeroSlides('.ai-hero-slider-2');
       renderBrandSlides();
+      renderFeaturedProjects();
 
       // 2. Init Slick for Hero
       const slickOptions = {
