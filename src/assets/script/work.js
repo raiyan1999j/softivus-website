@@ -344,4 +344,49 @@ export function initWorkPage(reducedMotion, smoother) {
       });
     });
   }
+
+  /* ── Awards Image Switcher ── */
+  const swAwardThumb = document.getElementById('sw-award-thumb');
+  const awardItems = document.querySelectorAll('.sw-award-item');
+
+  if (swAwardThumb && awardItems.length > 0) {
+    awardItems.forEach(item => {
+      item.addEventListener('mouseenter', () => {
+        let thumbClass = item.getAttribute('rel');
+
+        swAwardThumb.className = thumbClass;
+
+        awardItems.forEach(i => i.classList.remove('active'));
+        item.classList.add('active');
+
+        const shapes = document.querySelectorAll('.sw-award-thumb-shape');
+        shapes.forEach(shape => shape.classList.remove('current'));
+
+        let shapeNumber = thumbClass.split('-').pop();
+        const activeShape = document.querySelector('.sw-award-thumb-shape.shape-' + shapeNumber);
+        if (activeShape) activeShape.classList.add('current');
+      });
+    });
+  }
+  // 26. button bounce animation (from reference main.js) //
+  if (document.querySelector('.tp-bounce-trigger')) {
+    gsap.set(".tp-bounce", { y: -80, opacity: 0 });
+    let mybtn = gsap.utils.toArray(".tp-bounce");
+    mybtn.forEach((btn) => {
+      let tp_delay_value = btn.getAttribute("data-delay") || 1;
+      gsap.to(btn, {
+        scrollTrigger: {
+          trigger: btn.closest('.tp-bounce-trigger'),
+          start: "top center",
+          markers: false
+        },
+        duration: 1.5,
+        delay: tp_delay_value,
+        ease: "bounce.out",
+        y: 0,
+        opacity: 1,
+      });
+    });
+  }
 }
+
