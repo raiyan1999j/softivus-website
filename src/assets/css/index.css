@@ -253,3 +253,241 @@ body::after {
     border-color: rgba(var(--signal-rgb), 0.25);
   }
 }
+
+/* -----------------------------------
+   CREATIVE FOOTER STYLE (FROM AGNTIX)
+----------------------------------- */
+.creative-footer-style {
+  margin: 40px;
+  border-radius: 20px;
+  padding: 0 100px;
+  position: relative;
+  z-index: 1;
+  background-color: var(--bg-2, #06071A); 
+  /* Switched to dark background that fits the design */
+}
+@media only screen and (min-width: 1200px) and (max-width: 1399px) {
+  .creative-footer-style { padding: 0 70px; }
+}
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+  .creative-footer-style { padding: 0 30px; }
+}
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+  .creative-footer-style { margin: 0; padding: 0 30px; border-radius: 0; }
+}
+@media (max-width: 767px) {
+  .creative-footer-style { margin: 0; padding: 0 20px; border-radius: 0; }
+}
+
+.creative-footer-style .tp-footer-widget-title {
+  color: #fff;
+  font-family: var(--font-teko, 'Teko'), sans-serif;
+  font-size: 80px;
+  line-height: 0.95;
+  font-weight: 500;
+}
+@media only screen and (min-width: 1600px) and (max-width: 1700px) { .creative-footer-style .tp-footer-widget-title { font-size: 70px; } }
+@media only screen and (min-width: 1400px) and (max-width: 1599px) { .creative-footer-style .tp-footer-widget-title { font-size: 60px; } }
+@media only screen and (min-width: 1200px) and (max-width: 1399px) { .creative-footer-style .tp-footer-widget-title { font-size: 50px; } }
+@media only screen and (min-width: 768px) and (max-width: 991px) { .creative-footer-style .tp-footer-widget-title br { display: none; } }
+
+.creative-footer-style .tp-footer-widget-title-sm {
+  color: #fff;
+  font-size: 18px;
+  text-transform: none;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.creative-footer-style .tp-footer-widget-title-sm.pre::before { 
+  content: "";
+  display: block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--lime, #AEE90D);
+}
+
+.creative-footer-style .tp-footer-widget-menu ul { 
+  list-style: none; 
+  padding: 0; 
+  margin: 0; 
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.creative-footer-style .tp-footer-widget-menu ul li { margin: 0; }
+.creative-footer-style .tp-footer-widget-menu ul li a {
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: 40px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 0;
+  transition: all 0.3s ease;
+}
+.creative-footer-style .tp-footer-widget-menu ul li a:hover {
+  color: #000;
+  border-color: var(--lime, #AEE90D);
+  background-color: var(--lime, #AEE90D);
+}
+
+.creative-footer-style .tp-footer-widget-info a {
+  color: var(--text-2, rgba(230, 241, 255, 0.75));
+  font-size: 16px;
+  display: block;
+  margin-bottom: 8px;
+  transition: all 0.3s ease;
+}
+.creative-footer-style .tp-footer-widget-info a:hover { color: var(--lime, #AEE90D); }
+
+
+
+.creative-footer-style .tp-copyright-left span { color: var(--text-2); font-size: 14px; }
+.creative-footer-style .tp-copyright-right a { color: var(--text-2); font-size: 14px; transition: all 0.3s ease;}
+.creative-footer-style .tp-copyright-right a:hover { color: var(--lime, #AEE90D); }
+@media only screen and (min-width: 992px) { .creative-footer-style .tp-copyright-right a:not(:first-child) { margin-left: 50px; } }
+@media only screen and (min-width: 768px) and (max-width: 991px) { .creative-footer-style .tp-copyright-right a:not(:first-child) { margin-left: 30px; } }
+
+/* Left Top Social with Curves */
+.creative-footer-style .tp-footer-widget-social {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding-right: 15px;
+  padding-bottom: 25px;
+  background-color: var(--bg, #010108); /* Matches body background */
+  border-radius: 0 0 20px 0;
+  display: flex !important;
+  flex-direction: column;
+  gap: 12px;
+}
+@media (max-width: 991px) {
+  .creative-footer-style .tp-footer-widget-social {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    padding: 20px;
+    border-radius: 0;
+    background: transparent;
+  }
+}
+.creative-footer-style .tp-footer-widget-social::after, .creative-footer-style .tp-footer-widget-social::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  right: -20px;
+  height: 40px;
+  width: 20px;
+  z-index: -1;
+  border-top-left-radius: 20px;
+  background-color: transparent;
+  box-shadow: 0px -18px 0 0 var(--bg, #010108);
+}
+@media (max-width: 991px) {
+  .creative-footer-style .tp-footer-widget-social::after, .creative-footer-style .tp-footer-widget-social::before { display: none; }
+}
+.creative-footer-style .tp-footer-widget-social::before { top: auto; bottom: -39px; left: 0px; box-shadow: -18px 0px 0 0 var(--bg, #010108); border-top-left-radius: 0; border-bottom-right-radius: 0; border-top-right-radius: 20px; }
+/* Refined box shadow for inset curve on the social block */
+.creative-footer-style .tp-footer-widget-social::after { box-shadow: -18px -18px 0 0 var(--bg, #010108); border-top-left-radius: 20px; }
+.creative-footer-style .tp-footer-widget-social::before { height: 20px; width: 40px; box-shadow: -18px -18px 0 0 var(--bg, #010108); border-top-left-radius: 20px; }
+
+/* The wrapping div (.tp_fade_anim) should not interfere */
+.creative-footer-style .tp-footer-widget-social .tp_fade_anim {
+  display: block;
+}
+
+.creative-footer-style .tp-footer-widget-social a {
+  display: flex !important;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  align-items: center;
+  justify-content: center;
+  color: #000;
+  background-color: var(--lime, #AEE90D);
+  transition: all 0.3s ease;
+  margin: 0; /* Clear previous margin reliance */
+}
+@media (max-width: 991px) {
+  .creative-footer-style .tp-footer-widget-social a { margin-bottom: 0; }
+}
+.creative-footer-style .tp-footer-widget-social a:hover { background-color: #fff; }
+
+/* Right Vertical Text with Curves */
+.creative-footer-text {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 15px 22px;
+  padding-bottom: 20px;
+  background-color: var(--bg, #010108);
+  border-radius: 0 0 0 20px;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+.creative-footer-text::after, .creative-footer-text::before {
+  content: "";
+  position: absolute;
+  background-color: transparent;
+  bottom: -40px;
+  right: 0px;
+  height: 40px;
+  width: 20px;
+  border-top-right-radius: 20px;
+  box-shadow: 18px -18px 0 0 var(--bg, #010108);
+}
+.creative-footer-text::before { top: auto; bottom: 11px; left: -19px; height: 20px; width: 40px; box-shadow: 18px -18px 0 0 var(--bg, #010108); border-top-right-radius: 20px;}
+.creative-footer-text p {
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 1;
+  margin-bottom: 0;
+  color: var(--text, #E6F1FF);
+  transform: rotate(180deg);
+}
+
+.creative-footer-area { padding-top: 80px; padding-bottom: 35px; }
+@media (max-width: 991px) { .creative-footer-area { padding-top: 50px; } }
+
+.tp-copyright-area {
+    border-top: 1px solid rgba(255,255,255,0.05);
+    padding-top: 35px;
+    padding-bottom: 35px;
+    position: relative;
+    overflow: hidden;
+}
+
+.creative-footer-style .tp-copyright-content {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+}
+
+.creative-footer-style .tp-copyright-big-text {
+  font-size: 198px;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #fff;
+  opacity: 0.05;
+  line-height: .8;
+  letter-spacing: -0.04em;
+  text-align: center;
+  margin-bottom: 0px;
+  white-space: nowrap;
+  transition: all 0.4s ease;
+}
+.creative-footer-style .tp-copyright-big-text:hover {
+  opacity: 0.15;
+}
+@media (max-width: 1400px) { .creative-footer-style .tp-copyright-big-text { font-size: 160px; } }
+@media (max-width: 1200px) { .creative-footer-style .tp-copyright-big-text { font-size: 140px; margin-bottom: -40px; } }
+@media (max-width: 991px) { .creative-footer-style .tp-copyright-big-text { font-size: 100px; margin-bottom: -25px; } }
+@media (max-width: 767px) { .creative-footer-style .tp-copyright-big-text { font-size: 70px; margin-bottom: -15px; } }
+@media (max-width: 575px) { .creative-footer-style .tp-copyright-big-text { font-size: 40px; margin-bottom: -10px; } }
