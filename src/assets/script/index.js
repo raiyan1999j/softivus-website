@@ -139,7 +139,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     const targetEl = document.querySelector(targetId);
     if (targetEl) {
       e.preventDefault();
-      if (mo &&mo.classList.contains('open')) bgBtn.click();
+      if (mo && mo.classList.contains('open')) bgBtn.click();
       smoother ? smoother.scrollTo(targetEl, true) : targetEl.scrollIntoView({ behavior: 'smooth' });
     }
   });
@@ -147,37 +147,37 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
 /* ── 3. Global Reveal Animations (Entrance Effects) ── */
 export function initGlobalReveals() {
-    const reveals = gsap.utils.toArray(".tp_fade_anim");
-    if (reveals.length > 0) {
-        reveals.forEach((item) => {
-            const delay = parseFloat(item.getAttribute("data-delay")) || 0.1;
-            const direction = item.getAttribute("data-fade-from") || "bottom";
-            const offset = parseInt(item.getAttribute("data-fade-offset")) || 40;
-            
-            // Set initial state
-            gsap.set(item, { 
-                autoAlpha: 0, 
-                y: direction === "bottom" ? offset : (direction === "top" ? -offset : 0),
-                x: direction === "left" ? -offset : (direction === "right" ? offset : 0)
-            });
+  const reveals = gsap.utils.toArray(".tp_fade_anim");
+  if (reveals.length > 0) {
+    reveals.forEach((item) => {
+      const delay = parseFloat(item.getAttribute("data-delay")) || 0.1;
+      const direction = item.getAttribute("data-fade-from") || "bottom";
+      const offset = parseInt(item.getAttribute("data-fade-offset")) || 40;
 
-            ScrollTrigger.create({
-                trigger: item,
-                start: 'top 92%',
-                once: true,
-                onEnter: () => {
-                    gsap.to(item, {
-                        autoAlpha: 1,
-                        y: 0,
-                        x: 0,
-                        duration: 1.25,
-                        delay: delay,
-                        ease: "power4.out"
-                    });
-                }
-            });
-        });
-    }
+      // Set initial state
+      gsap.set(item, {
+        autoAlpha: 0,
+        y: direction === "bottom" ? offset : (direction === "top" ? -offset : 0),
+        x: direction === "left" ? -offset : (direction === "right" ? offset : 0)
+      });
+
+      ScrollTrigger.create({
+        trigger: item,
+        start: 'top 92%',
+        once: true,
+        onEnter: () => {
+          gsap.to(item, {
+            autoAlpha: 1,
+            y: 0,
+            x: 0,
+            duration: 1.25,
+            delay: delay,
+            ease: "power4.out"
+          });
+        }
+      });
+    });
+  }
 }
 initGlobalReveals();
 

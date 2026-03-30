@@ -1,0 +1,297 @@
+/* ═══════════════════════════════════════════════════════
+   ABOUT PAGE — Hero Section (ported from agntix)
+═══════════════════════════════════════════════════════ */
+
+/* ── Hero Padding ── */
+.crp-about-3-hero-ptb {
+  padding-top: 150px;
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1199px),
+only screen and (min-width: 768px) and (max-width: 991px),
+(max-width: 767px) {
+  .crp-about-3-hero-ptb {
+    padding-top: 120px;
+  }
+}
+
+/* ── Hero Background ── */
+.crp-hero-bg {
+  background-color: #0B2120; /* Dark green base to prevent black overlap */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* ── Hero Title (fs-100 variant) ── */
+.crp-hero-title {
+  color: var(--tp-common-cream-3, #f5f2e9);
+  font-family: var(--font-teko, 'Teko', sans-serif);
+}
+
+.crp-hero-title.fs-100 {
+  font-size: 100px;
+  font-weight: 600;
+  line-height: 0.8;
+  letter-spacing: -2px;
+}
+
+@media only screen and (min-width: 1200px) and (max-width: 1399px) {
+  .crp-hero-title.fs-100 {
+    font-size: 82px;
+  }
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+  .crp-hero-title.fs-100 {
+    font-size: 70px;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+  .crp-hero-title.fs-100 {
+    font-size: 65px;
+  }
+}
+
+@media (max-width: 767px) {
+  .crp-hero-title.fs-100 {
+    font-size: 70px;
+    letter-spacing: 0;
+  }
+
+  .crp-hero-title.fs-100 br {
+    display: none;
+  }
+}
+
+/* ── Funfact column offset ── */
+.crp-about-3-funfact {
+  padding-top: 65px;
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px),
+(max-width: 767px) {
+  .crp-about-3-funfact {
+    padding-top: 0;
+  }
+}
+
+/* ── Funfact wrap ── */
+.crp-hero-funfact-wrap {
+  margin-left: 20px;
+}
+
+@media only screen and (min-width: 1400px) and (max-width: 1599px) {
+  .crp-hero-funfact-wrap {
+    margin-left: -40px;
+  }
+}
+
+@media only screen and (min-width: 1200px) and (max-width: 1399px) {
+  .crp-hero-funfact-wrap {
+    margin-left: -60px;
+  }
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+  .crp-hero-funfact-wrap {
+    margin-left: -30px;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px),
+(max-width: 767px) {
+  .crp-hero-funfact-wrap {
+    margin-left: 0;
+    margin-bottom: 60px;
+  }
+}
+
+/* ── Funfact Statistics Card ── */
+.crp-about-3-funfact {
+  position: absolute;
+  top: 100px;
+  right: 5vw;
+  transform: translateY(280px);
+  z-index: 10;
+}
+
+@media only screen and (min-width: 1500px) {
+  .crp-about-3-funfact {
+    right: 10vw;
+  }
+}
+
+@media (max-width: 1400px) {
+  .crp-about-3-funfact {
+    position: relative;
+    right: auto;
+    top: auto;
+    transform: translateY(0);
+    margin-top: 50px;
+    margin-left: auto;
+    width: fit-content;
+  }
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1400px) {
+  .crp-about-3-funfact {
+    transform: translateY(180px);
+  }
+}
+
+@media (max-width: 991px) {
+  .crp-about-3-funfact {
+    transform: translateY(0);
+    margin-top: 50px;
+  }
+}
+
+/* ── Funfact card bg ── */
+.crp-hero-funfact-bg {
+  width: 340px;
+  padding: 40px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* ── Funfact top content ── */
+.crp-hero-funfact-top-content {
+  padding-right: 60px;
+  margin-bottom: 45px;
+}
+
+.crp-hero-funfact-top-content h4 {
+  font-weight: 600;
+  font-size: 28px;
+  color: #17312f;
+  margin-bottom: 7px;
+  font-family: var(--font-teko, 'Teko', sans-serif);
+}
+
+.crp-hero-funfact-top-content p {
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+  color: rgba(23, 49, 47, 0.8);
+}
+
+/* ── Funfact items ── */
+.crp-hero-funfact-wrap .crp-hero-funfact-item:not(:last-child) {
+  margin-bottom: 30px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid rgba(23, 49, 47, 0.1);
+}
+
+.crp-hero-funfact-item h4 {
+  font-weight: 500;
+  font-size: 70px;
+  color: #17312f;
+  margin-bottom: 8px;
+  line-height: 0.7;
+  font-family: var(--font-teko, 'Teko', sans-serif);
+}
+
+.crp-hero-funfact-more-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.crp-hero-funfact-more-details p {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 0;
+  letter-spacing: -0.01em;
+  color: rgba(23, 49, 47, 0.8);
+}
+
+/* ── Hero Statistics Connector ── */
+.softivus-hero-stats-connector {
+  position: absolute;
+  top: 90px;
+  right: 100%;
+  height: 2px;
+  width: 60px;
+  display: inline-block;
+  background-color: #E9FF48;
+}
+
+.softivus-hero-stats-connector::before {
+  content: "";
+  height: 15px;
+  width: 15px;
+  border-radius: 50%;
+  display: inline-block;
+  transform: translateY(-8px);
+  background-color: #E9FF48;
+}
+
+/* ── Funfact circle image ── */
+.crp-hero-funfact-img {
+  position: absolute;
+  top: 3px;
+  right: 3px;
+}
+
+/* ── Eye / box element in title ── */
+.box {
+  display: inline-flex;
+  vertical-align: middle;
+  transform: translateY(-5px);
+  margin: 0 10px;
+}
+
+.eye {
+  position: relative;
+  width: 74px;
+  height: 74px;
+  display: block;
+  background: #E9FF48;
+  margin: 0 5px;
+  border-radius: 50%;
+  transition: transform 0.1s linear;
+}
+
+.eye:before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 22px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #17312f;
+  transform: translate(-50%, -50%);
+}
+
+@media only screen and (min-width: 1200px) and (max-width: 1399px) {
+  .eye {
+    width: 64px;
+    height: 64px;
+  }
+
+  .eye:before {
+    width: 25px;
+    height: 25px;
+    left: 18px;
+  }
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1199px),
+only screen and (min-width: 768px) and (max-width: 991px),
+(max-width: 767px) {
+  .eye {
+    width: 54px;
+    height: 54px;
+  }
+
+  .eye:before {
+    width: 22px;
+    height: 22px;
+    left: 15px;
+  }
+}
