@@ -175,6 +175,59 @@ export function initWorkPage(reducedMotion, smoother) {
           },
         });
       }
+
+      // 4. Init WebGL Hover Effects
+      if ($('.tp--hover-item').length) {
+        window.gsap = gsap;
+        window.TweenMax = gsap; // hover-effect needs TweenMax
+
+        const loadScript = (src) => new Promise((resolve, reject) => {
+          const s = document.createElement('script');
+          s.src = src;
+          s.onload = resolve;
+          s.onerror = reject;
+          document.body.appendChild(s);
+        });
+
+        loadScript('assets/script/three.js').then(() => {
+          return loadScript('assets/script/hover-effect.umd.js');
+        }).then(() => {
+          if (window.hoverEffect) {
+            let hoverAnimation__do = function (t, n) {
+              let a = new hoverEffect({
+                parent: t.get(0),
+                intensity: t.data("intensity") || void 0,
+                speedIn: t.data("speedin") || void 0,
+                speedOut: t.data("speedout") || void 0,
+                easing: t.data("easing") || void 0,
+                hover: t.data("hover") || void 0,
+                image1: n.eq(0).attr("src"),
+                image2: n.eq(0).attr("src"),
+                displacementImage: t.data("displacement"),
+                imagesRatio: n[0].height / n[0].width,
+                hover: !1
+              });
+              t.closest(".tp--hover-item").on("mouseenter", function () {
+                a.next();
+              }).on("mouseleave", function () {
+                a.previous();
+              });
+            };
+
+            let hoverAnimation = function () {
+              $(".tp--hover-img").each(function () {
+                let n = $(this);
+                let e = n.find("img");
+                let i = e.eq(0);
+                i[0].complete ? hoverAnimation__do(n, e) : i.on("load", function () {
+                  hoverAnimation__do(n, e)
+                });
+              });
+            };
+            hoverAnimation();
+          }
+        }).catch(err => console.error("Failed to load hover-effect scripts", err));
+      }
     });
   }
 

@@ -395,3 +395,41 @@ only screen and (min-width: 768px) and (max-width: 991px),
   will-change: transform;
   z-index: 10;
 }
+
+/* Hover effects for Featured Projects */
+.tp-line-white {
+  display: inline;
+  transition: all 0.3s linear;
+  background-repeat: no-repeat;
+  background-size: 0% 1px, 0 1px;
+  background-position: 100% 100%, 0 100%;
+  background-image: linear-gradient(currentcolor, currentcolor), linear-gradient(currentcolor, currentcolor);
+  text-decoration: none;
+}
+
+.tp-line-white:hover {
+  background-size: 0% 1px, 100% 1px;
+}
+
+/* WebGL canvas constraint */
+.tp--hover-img {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 8px; /* Optional slight rounding to match premium look */
+}
+
+.tp--hover-img img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.tp--hover-img canvas {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  pointer-events: none;
+}
