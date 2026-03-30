@@ -39,9 +39,8 @@ export function initAboutPage(reducedMotion, smoother) {
   function eyeball(event) {
     const eyes = document.querySelectorAll('.eye');
     eyes.forEach(eye => {
-      // clientX/Y to get mouse pos, getBoundingClientRect for element pos
-      let x = eye.getBoundingClientRect().left + eye.clientWidth / 2;
-      let y = eye.getBoundingClientRect().top + eye.clientHeight / 2;
+      let x = eye.getBoundingClientRect().left + eye.clientWidth / 3;
+      let y = eye.getBoundingClientRect().top + eye.clientHeight / 3;
       let radian = Math.atan2(event.clientX - x, event.clientY - y);
       let rotation = (radian * (180 / Math.PI) * -1) + 270;
       eye.style.transform = `rotate(${rotation}deg)`;

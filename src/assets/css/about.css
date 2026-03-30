@@ -1,3 +1,28 @@
+/* ── FONTS ── */
+@font-face {
+  font-family: 'MangoGrotesque';
+  src: url('../fonts/MangoGrotesque-Bold.woff2') format('woff2'),
+       url('../fonts/MangoGrotesque-Bold.woff') format('woff');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'MangoGrotesque';
+  src: url('../fonts/MangoGrotesque-SemiBold.woff2') format('woff2'),
+       url('../fonts/MangoGrotesque-SemiBold.woff') format('woff');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'MangoGrotesque';
+  src: url('../fonts/MangoGrotesque-Regular.woff2') format('woff2'),
+       url('../fonts/MangoGrotesque-Regular.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
 /* ═══════════════════════════════════════════════════════
    ABOUT PAGE — Hero Section (ported from agntix)
 ═══════════════════════════════════════════════════════ */
@@ -5,6 +30,7 @@
 /* ── Hero Padding ── */
 .crp-about-3-hero-ptb {
   padding-top: 150px;
+  padding-bottom: 280px;
 }
 
 @media only screen and (min-width: 992px) and (max-width: 1199px),
@@ -12,12 +38,14 @@ only screen and (min-width: 768px) and (max-width: 991px),
 (max-width: 767px) {
   .crp-about-3-hero-ptb {
     padding-top: 120px;
+    padding-bottom: 100px;
   }
 }
 
 /* ── Hero Background ── */
 .crp-hero-bg {
-  background-color: #0B2120; /* Dark green base to prevent black overlap */
+  background-color: #0B2120;
+  /* Dark green base to prevent black overlap */
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
@@ -253,7 +281,6 @@ only screen and (min-width: 768px) and (max-width: 991px),
   background: #E9FF48;
   margin: 0 5px;
   border-radius: 50%;
-  transition: transform 0.1s linear;
 }
 
 .eye:before {
@@ -293,5 +320,269 @@ only screen and (min-width: 768px) and (max-width: 991px),
     width: 22px;
     height: 22px;
     left: 15px;
+  }
+}
+
+/* ── Banner Section ── */
+.crp-banner-wrap {
+  margin-top: -115px;
+  height: 860px;
+  overflow: hidden;
+}
+
+@media only screen and (min-width: 1600px) and (max-width: 1700px),
+only screen and (min-width: 1400px) and (max-width: 1599px) {
+  .crp-banner-wrap {
+    height: 700px;
+  }
+}
+
+@media only screen and (min-width: 1200px) and (max-width: 1399px) {
+  .crp-banner-wrap {
+    height: 600px;
+  }
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+  .crp-banner-wrap {
+    height: 500px;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+  .crp-banner-wrap {
+    height: 400px;
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .crp-banner-wrap {
+    height: 300px;
+    margin-top: 0;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════
+/* ═══════════════════════════════════════════════════════
+   ABOUT PAGE — Story / About Area Section (1:1 Reference Port)
+   Source: agntix main.css lines 16027-16140
+ ═══════════════════════════════════════════════════════ */
+
+/* ── Utility classes from Reference ── */
+.pt-140 { padding-top: 140px; }
+.pb-160 { padding-bottom: 160px; }
+.z-index-1 { z-index: 1; position: relative; }
+.mb-120 { margin-bottom: 120px; }
+.mb-55 { margin-bottom: 55px; }
+
+@media (max-width: 767px) {
+  .pt-140 { padding-top: 80px; }
+  .pb-160 { padding-bottom: 80px; }
+  .mb-120 { margin-bottom: 40px; }
+}
+
+/* ── Section styles ── */
+.crp-about-area {
+  background-color: #2a4c3a; /* Exact background from reference body/section */
+  position: relative;
+}
+
+.crp-about-wrapper {
+  position: relative;
+}
+
+.crp-about-shape {
+  position: absolute;
+  top: -16%;
+  left: 13%;
+  z-index: -1;
+}
+
+@media (max-width: 767px) {
+  .crp-about-shape {
+    display: none;
+  }
+}
+
+/* ── Left column ── */
+.crp-about-left {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Subtitle label */
+.tp-section-subtitle-teko {
+  font-family: 'MangoGrotesque', serif;
+  font-weight: 500;
+  font-size: 40px; /* Increased to match user's visual reference */
+  line-height: .8; /* Tight stack as seen in image */
+  display: inline-block;
+  color: #f5f2e9;
+  text-transform: lowercase;
+}
+
+@media (max-width: 767px) {
+  .tp-section-subtitle-teko {
+    font-size: 30px;
+  }
+}
+
+.tp-section-subtitle-teko i {
+  font-style: normal;
+  color: #E9FF48;
+}
+
+/* Experience counter badge wrapper */
+.crp-about-exp {
+  height: 250px;
+  width: 250px;
+  border-radius: 50%;
+  background-color: #FFEB53;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end; /* Label at the bottom */
+  text-align: center;
+  overflow: hidden;
+  padding-bottom: 40px; /* Space for the label */
+  position: relative;
+  border: none !important; /* Explicitly removed as per request */
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px), (max-width: 767px) {
+  .crp-about-exp {
+    height: 155px;
+    width: 155px;
+    display: grid;
+    margin-bottom: 20px;
+    place-content: center;
+    padding-bottom: 0;
+  }
+}
+
+.crp-about-exp-item span {
+  font-weight: bold;
+  font-size: 260px; /* Original agntix size restored for impact */
+  line-height: 0.8;
+  color: #2A4C3A;
+  display: block;
+  letter-spacing: -0.05em;
+  font-family: 'MangoGrotesque', serif;
+  position: absolute;
+  top: -35px; /* Moved further up as requested */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px), (max-width: 767px) {
+  .crp-about-exp-item span {
+    font-size: 110px;
+    position: relative;
+    top: 0;
+    left: 0;
+    transform: none;
+    line-height: 1;
+    margin-top: -10px;
+  }
+}
+
+.crp-about-exp-item i {
+  display: block;
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 1;
+  color: #17312f;
+  font-style: normal;
+  font-family: 'MangoGrotesque', serif;
+  position: relative;
+  z-index: 2;
+}
+
+/* ── Right column ── */
+.crp-about-right {
+  padding-left: 80px;
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1199px), 
+       only screen and (min-width: 768px) and (max-width: 991px), 
+       (max-width: 767px) {
+  .crp-about-right {
+    padding-left: 0;
+  }
+}
+
+/* Main section title */
+.tp-section-title-teko {
+  font-family: 'MangoGrotesque', serif;
+  font-weight: bold;
+  font-size: 64px; /* Reduced from 72px */
+  line-height: 0.95;
+  letter-spacing: -0.01em;
+  color: #EBFFF4;
+}
+
+@media (max-width: 767px) {
+  .tp-section-title-teko {
+    font-size: 40px; /* Reduced from 44px */
+    margin-bottom: 20px;
+  }
+}
+
+.tp-section-title-teko span {
+  color: #E9FF48;
+}
+
+.crp-about-bottom-wrap {
+  display: flex;
+}
+
+@media (max-width: 767px) {
+  .crp-about-bottom-wrap {
+    flex-wrap: wrap;
+  }
+}
+
+.crp-about-btn-box {
+  flex: 0 0 auto;
+  margin-right: 80px;
+  margin-top: 7px;
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+  .crp-about-btn-box {
+    margin-right: 40px;
+  }
+}
+
+@media (max-width: 767px) {
+  .crp-about-btn-box {
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+}
+
+.crp-about-text p {
+  max-width: 345px;
+  font-weight: 500;
+  font-size: 17px; /* Reduced from 18px */
+  line-height: 1.56;
+  color: rgba(255, 255, 230, 0.8);
+}
+
+@media only screen and (min-width: 1200px) and (max-width: 1399px) {
+  .crp-about-text p {
+    max-width: 100%;
+    font-size: 16px;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px), (max-width: 767px) {
+  .crp-about-text p {
+    max-width: 100%;
+    font-size: 16px;
   }
 }
