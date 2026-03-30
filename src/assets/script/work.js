@@ -127,37 +127,37 @@ export function initWorkPage(reducedMotion, smoother) {
       title: 'Acme Studio',
       image: 'assets/resources/work/work-1-gen.webp',
       categories: ['Product Design', 'Branding', 'Creative'],
-      type: 'landscape'
+      column: 'left'
     },
     {
       title: 'Grace Clinic',
       image: 'assets/resources/work/work-2-gen.webp',
       categories: ['Creative', 'Branding', 'Development'],
-      type: 'landscape'
+      column: 'left'
     },
     {
       title: 'Smart Cities',
       image: 'assets/resources/work/work-3-gen.webp',
       categories: ['Product Design', 'Branding', 'Creative'],
-      type: 'landscape'
+      column: 'left'
     },
     {
       title: 'Digital Farming',
       image: 'assets/resources/work/work-4-gen.webp',
       categories: ['Product Design', 'Branding', 'Creative'],
-      type: 'portrait'
+      column: 'right'
     },
     {
       title: 'Virtual Reality',
       image: 'assets/resources/work/work-5.webp',
       categories: ['Product Design', 'Branding', 'Creative'],
-      type: 'portrait'
+      column: 'right'
     },
     {
       title: 'Cloud Computing',
       image: 'assets/resources/work/work-6.webp',
       categories: ['Product Design', 'Branding', 'Creative'],
-      type: 'portrait'
+      column: 'right'
     }
   ];
 
@@ -186,8 +186,8 @@ export function initWorkPage(reducedMotion, smoother) {
       </div>
     `;
 
-    leftCol.innerHTML = featuredProjects.filter(p => p.type === 'landscape').map(renderItem).join('');
-    rightCol.innerHTML = featuredProjects.filter(p => p.type === 'portrait').map(renderItem).join('');
+    leftCol.innerHTML = featuredProjects.filter(p => p.column === 'left').map(renderItem).join('');
+    rightCol.innerHTML = featuredProjects.filter(p => p.column === 'right').map(renderItem).join('');
   }
 
   // Initializing Sliders
