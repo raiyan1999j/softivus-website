@@ -713,9 +713,9 @@
   position: absolute;
   top: 0;
   left: 0;
-  height: calc(100% - 10px);
-  width: 57.5%; /* Reduced to create gap */
-  z-index: -1;
+  height: 100%;
+  width: 57.5%;
+  z-index: 1;
 }
 @media only screen and (min-width: 1200px) and (max-width: 1399px) {
   .crp-success-big-img {
@@ -753,6 +753,8 @@
   padding: 50px;
   display: flex;
   flex-direction: column;
+  position: relative;
+  z-index: 2;
 }
 @media only screen and (max-width: 1599px) {
   .crp-success-content-wrap {

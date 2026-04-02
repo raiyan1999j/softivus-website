@@ -34,7 +34,8 @@ export function initResourcesPage(reducedMotion, smoother) {
     parallaxEls.forEach(el => {
       let config = { x: 0, y: 0, smoothness: 30 };
       try {
-        config = JSON.parse(el.getAttribute('data-parallax') || '{}');
+        const attr = el.getAttribute('data-parallax');
+        if (attr) config = JSON.parse(attr);
       } catch (e) {
         console.warn('Invalid parallax config on', el);
       }
@@ -50,11 +51,6 @@ export function initResourcesPage(reducedMotion, smoother) {
         }
       });
     });
-
-    // Handle data-speed elements (if smoother effects are needed for ported imgs)
-    if (smoother) {
-       // ScrollSmoother handles data-speed automatically, but we can fine-tune here if needed
-    }
   }
 
   // 4. Split Text Animations (Exactly as agntix)
@@ -82,7 +78,7 @@ export function initResourcesPage(reducedMotion, smoother) {
           ...animationProps,
           duration: 0.4,
           stagger: 0.02,
-          opacity: 1, // Ensure visibility after animation
+          opacity: 1, 
           x: 0,
           y: 0,
           ease: "back.out(1.7)"
@@ -111,7 +107,7 @@ export function initResourcesPage(reducedMotion, smoother) {
     });
   });
 
-  // 6. Fade In with Bounce Support
+  // 6. Fade In
   const fadeEls = document.querySelectorAll('.tp_fade_anim');
   fadeEls.forEach(el => {
       const delay = parseFloat(el.getAttribute("data-delay")) || 0.1;
@@ -143,28 +139,28 @@ export function initResourcesPage(reducedMotion, smoother) {
     }
   });
 
-  // 8. Zoom In Animation (anim-zoomin) - Refactored to Native JS
+  // 8. Zoom In Animation (anim-zoomin)
   document.querySelectorAll(".anim-zoomin").forEach(el => {
-    if (!el.parentElement.classList.contains("anim-zoomin-wrap")) {
-      const wrapper = document.createElement("div");
-      wrapper.className = "anim-zoomin-wrap";
-      wrapper.style.overflow = "hidden";
-      el.parentNode.insertBefore(wrapper, el);
-      wrapper.appendChild(el);
-    }
+    // If and only if it's not already handled, create the wrap
+    const asiWrap = el.closest(".anim-zoomin-wrap") || el.parentElement;
 
-    const asiWrap = el.closest(".anim-zoomin-wrap");
-
-    gsap.from(el, {
-      scale: 1.2,
-      autoAlpha: 0,
-      duration: 2,
-      ease: "power2.out",
-      scrollTrigger: {
-        trigger: asiWrap,
-        start: "top 100%",
+    gsap.fromTo(el, 
+      {
+        scale: 1.15,
+        autoAlpha: 0,
+      },
+      {
+        scale: 1,
+        autoAlpha: 1,
+        duration: 1.5,
+        ease: "power2.out",
+        scrollTrigger: {
+          trigger: asiWrap,
+          start: "top bottom", // Trigger when the wrapper enters the bottom of the viewport
+          once: true
+        }
       }
-    });
+    );
   });
 
   // 10. PureCounter Initialization
@@ -172,7 +168,3 @@ export function initResourcesPage(reducedMotion, smoother) {
       new PureCounter();
   }
 }
-
-document.addEventListener('DOMContentLoaded', () => {
-  initResourcesPage();
-});
