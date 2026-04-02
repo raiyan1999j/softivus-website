@@ -143,30 +143,28 @@ export function initResourcesPage(reducedMotion, smoother) {
     }
   });
 
-  // 8. Data BG Color Implementation
-  $("[data-bg-color]").each(function() {
-      $(this).css("background-color", $(this).attr("data-bg-color"));
-  });
+  // 8. Zoom In Animation (anim-zoomin) - Refactored to Native JS
+  document.querySelectorAll(".anim-zoomin").forEach(el => {
+    if (!el.parentElement.classList.contains("anim-zoomin-wrap")) {
+      const wrapper = document.createElement("div");
+      wrapper.className = "anim-zoomin-wrap";
+      wrapper.style.overflow = "hidden";
+      el.parentNode.insertBefore(wrapper, el);
+      wrapper.appendChild(el);
+    }
 
-  // 9. Zoom In Animation (anim-zoomin)
-  $(".anim-zoomin").each(function() {
-      if (!$(this).parent().hasClass("anim-zoomin-wrap")) {
-          $(this).wrap('<div class="anim-zoomin-wrap" style="overflow: hidden;"></div>');
+    const asiWrap = el.closest(".anim-zoomin-wrap");
+
+    gsap.from(el, {
+      scale: 1.2,
+      autoAlpha: 0,
+      duration: 2,
+      ease: "power2.out",
+      scrollTrigger: {
+        trigger: asiWrap,
+        start: "top 100%",
       }
-      
-      let $this = $(this);
-      let $asiWrap = $this.parents(".anim-zoomin-wrap");
-
-      gsap.from($this, {
-          scale: 1.2,
-          autoAlpha: 0,
-          duration: 2,
-          ease: "power2.out",
-          scrollTrigger: {
-              trigger: $asiWrap,
-              start: "top 100%",
-          }
-      });
+    });
   });
 
   // 10. PureCounter Initialization

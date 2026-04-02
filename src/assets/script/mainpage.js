@@ -217,7 +217,7 @@ export function initMainPage(reducedMotion, smoother) {
 
     if (!stackContainer || !cards.length) return;
 
-    gsap.set(cards, { position: 'absolute', top: 0, left: 0, width: '100%',侵willChange: 'transform, opacity' });
+    gsap.set(cards, { position: 'absolute', top: 0, left: 0, width: '100%', willChange: 'transform, opacity' });
     gsap.set(cardInners.slice(1), { autoAlpha: 0 });
     gsap.set([cardContents[0], cardVisuals[0]], { autoAlpha: 1, y: 0 });
 
@@ -526,4 +526,73 @@ export function initMainPage(reducedMotion, smoother) {
       btn.disabled = true;
     });
   }
+
+  /* ── 17. Service Panel Pinning ── */
+  if (!reducedMotion) {
+    gsap.matchMedia().add("(min-width: 1199px)", () => {
+      const servicePanels = document.querySelectorAll('.tp-service-panel');
+      if (servicePanels.length === 0) return;
+
+      const tl = gsap.timeline();
+      const baseOffset = 130;
+      const offsetIncrement = 110;
+
+      servicePanels.forEach((section, index) => {
+        const topOffset = baseOffset + (index * offsetIncrement);
+        tl.to(section, {
+          scrollTrigger: {
+            trigger: section,
+            pin: section,
+            scrub: 1,
+            start: `top ${topOffset}px`,
+            end: "bottom 120%",
+            endTrigger: '.tp-service-pin',
+            pinSpacing: false,
+          },
+        });
+      });
+    });
+  }
+
+  /* ── 18. Text Invert Animation ── */
+  const invertEls = gsap.utils.toArray(".tp_text_invert");
+  const SplitTextPlugin = window.SplitText || null;
+
+  invertEls.forEach((el) => {
+    if (SplitTextPlugin && el.textContent.length > 30) {
+      const split = new SplitTextPlugin(el, { type: "lines" });
+      split.lines.forEach((line) => {
+        el.style.background = 'none';
+        el.style.webkitTextFillColor = 'inherit';
+        line.classList.add('tp_text_invert_active');
+        gsap.fromTo(line,
+          { backgroundPositionX: "100%" },
+          {
+            backgroundPositionX: "0%",
+            ease: "none",
+            scrollTrigger: {
+              trigger: line,
+              scrub: 1,
+              start: 'top 85%',
+              end: "bottom center"
+            }
+          }
+        );
+      });
+    } else {
+      gsap.fromTo(el,
+        { backgroundPositionX: "100%" },
+        {
+          backgroundPositionX: "0%",
+          ease: "none",
+          scrollTrigger: {
+            trigger: el,
+            scrub: 1,
+            start: 'top 85%',
+            end: "bottom center"
+          }
+        }
+      );
+    }
+  });
 }
