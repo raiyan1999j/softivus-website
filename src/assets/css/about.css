@@ -51,13 +51,13 @@ only screen and (min-width: 768px) and (max-width: 991px),
   background-position: center;
 }
 
-/* ── Hero Title (fs-100 variant) ── */
+/* ── Hero Title (ab-fs-100 variant) ── */
 .crp-hero-title {
   color: var(--tp-common-cream-3, #f5f2e9);
   font-family: var(--font-teko, 'Teko', sans-serif);
 }
 
-.crp-hero-title.fs-100 {
+.crp-hero-title.ab-fs-100 {
   font-size: 100px;
   font-weight: 600;
   line-height: 0.8;
@@ -65,30 +65,31 @@ only screen and (min-width: 768px) and (max-width: 991px),
 }
 
 @media only screen and (min-width: 1200px) and (max-width: 1399px) {
-  .crp-hero-title.fs-100 {
+  .crp-hero-title.ab-fs-100 {
     font-size: 82px;
   }
 }
 
 @media only screen and (min-width: 992px) and (max-width: 1199px) {
-  .crp-hero-title.fs-100 {
+  .crp-hero-title.ab-fs-100 {
     font-size: 70px;
   }
 }
 
 @media only screen and (min-width: 768px) and (max-width: 991px) {
-  .crp-hero-title.fs-100 {
+  .crp-hero-title.ab-fs-100 {
     font-size: 65px;
   }
 }
 
 @media (max-width: 767px) {
-  .crp-hero-title.fs-100 {
-    font-size: 70px;
-    letter-spacing: 0;
+  .crp-hero-title.ab-fs-100 {
+    font-size: 48px;
+    letter-spacing: -1px;
+    line-height: 0.9;
   }
 
-  .crp-hero-title.fs-100 br {
+  .crp-hero-title.ab-fs-100 br {
     display: none;
   }
 }
@@ -159,7 +160,10 @@ only screen and (min-width: 768px) and (max-width: 991px),
     transform: translateY(0);
     margin-top: 50px;
     margin-left: auto;
+    margin-right: auto;
     width: fit-content;
+    display: flex;
+    justify-content: center;
   }
 }
 
@@ -177,11 +181,19 @@ only screen and (min-width: 768px) and (max-width: 991px),
 }
 
 /* ── Funfact card bg ── */
-.crp-hero-funfact-bg {
+.ab-hero-funfact-bg {
   width: 340px;
+  max-width: 100%;
   padding: 40px;
   background-repeat: no-repeat;
   background-size: cover;
+}
+
+@media (max-width: 480px) {
+  .ab-hero-funfact-bg {
+    width: calc(100vw - 60px);
+    padding: 30px 20px;
+  }
 }
 
 /* ── Funfact top content ── */
@@ -199,6 +211,15 @@ only screen and (min-width: 768px) and (max-width: 991px),
   color: #17312f;
   margin-bottom: 7px;
   font-family: var(--font-teko, 'Teko', sans-serif);
+}
+
+@media (max-width: 767px) {
+  .crp-hero-funfact-top-content h1,
+  .crp-hero-funfact-top-content h2,
+  .crp-hero-funfact-top-content h3,
+  .crp-hero-funfact-top-content h4 {
+    font-size: 22px;
+  }
 }
 
 .crp-hero-funfact-top-content p {
@@ -228,6 +249,15 @@ only screen and (min-width: 768px) and (max-width: 991px),
   font-family: var(--font-teko, 'Teko', sans-serif);
 }
 
+@media (max-width: 767px) {
+  .crp-hero-funfact-item h1,
+  .crp-hero-funfact-item h2,
+  .crp-hero-funfact-item h3,
+  .crp-hero-funfact-item h4 {
+    font-size: 48px;
+  }
+}
+
 .crp-hero-funfact-more-details {
   display: flex;
   justify-content: space-between;
@@ -254,6 +284,12 @@ only screen and (min-width: 768px) and (max-width: 991px),
   background-color: #E9FF48;
 }
 
+@media (max-width: 767px) {
+  .softivus-hero-stats-connector {
+    display: none;
+  }
+}
+
 .softivus-hero-stats-connector::before {
   content: "";
   height: 15px;
@@ -265,10 +301,16 @@ only screen and (min-width: 768px) and (max-width: 991px),
 }
 
 /* ── Funfact circle image ── */
-.crp-hero-funfact-img {
+.ab-hero-funfact-img {
   position: absolute;
-  top: 3px;
-  right: 3px;
+  top: 10px;
+  right: -1px;
+}
+
+@media (max-width: 767px) {
+  .ab-hero-funfact-img {
+    display: none;
+  }
 }
 
 /* ── Eye / box element in title ── */
@@ -417,6 +459,14 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   flex-direction: column;
 }
 
+@media (max-width: 767px) {
+  .crp-about-left {
+    align-items: center;
+    text-align: center;
+    margin-bottom: 50px;
+  }
+}
+
 /* Subtitle label */
 .tp-section-subtitle-teko {
   font-family: 'MangoGrotesque', serif;
@@ -456,6 +506,13 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   border: none !important; /* Explicitly removed as per request */
   outline: none !important;
   box-shadow: none !important;
+}
+
+@media (max-width: 767px) {
+  .crp-about-exp {
+    margin-left: auto;
+    margin-right: auto;
+  }
 }
 
 @media only screen and (min-width: 768px) and (max-width: 991px), (max-width: 767px) {
@@ -783,24 +840,38 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 }
 
 @media (max-width: 767px) {
+  .dgm-service-bg img {
+    opacity: 0.2;
+    visibility: visible;
+  }
+  .dgm-service-link {
+    background-color: var(--tp-common-green-regular);
+    color: #141414;
+    border-color: transparent;
+  }
   .dgm-service-content-left {
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
+    margin-bottom: 30px;
   }
   .dgm-service-content-left span {
-    min-width: 100%;
-    margin-bottom: 20px;
+    min-width: 60px;
+    font-size: 16px;
+  }
+  .dgm-service-title-sm {
+    font-size: 24px;
+    margin-bottom: 15px;
   }
   .dgm-service-content-right {
     flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 20px;
   }
   .dgm-service-content-right p {
-    margin-bottom: 30px;
+    margin-bottom: 0;
+    max-width: 100%;
   }
   .dgm-service-content-right p br {
     display: none;
-  }
-  .dgm-service-title-sm {
-    margin-bottom: 15px;
   }
   .dgm-service-item {
     padding: 38px 15px;
@@ -822,13 +893,20 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 }
 
 .studio-award-area .studio-award-content p {
-  font-size: 48px;
+  font-size: 52px;
   line-height: 0.95;
   text-transform: uppercase;
   color: #ffffff !important;
   font-family: 'MangoGrotesque', serif;
   font-weight: 700;
   letter-spacing: -0.01em;
+}
+
+@media (max-width: 767px) {
+  .studio-award-area .studio-award-content p {
+    font-size: 34px;
+    line-height: 1.1;
+  }
 }
 
 @media only screen and (min-width: 992px) and (max-width: 1199px) {
@@ -844,7 +922,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 }
 
 .studio-award-item span {
-  font-size: 24px;
+  font-size: 32px;
   display: block;
   line-height: 1;
   text-transform: uppercase;
@@ -856,7 +934,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 
 @media (max-width: 767px) {
   .studio-award-item span {
-    font-size: 20px;
+    font-size: 26px;
   }
 }
 
@@ -913,6 +991,15 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   display: block;
   margin-top: 10px;
   color: #FF4851;
+}
+
+@media (max-width: 767px) {
+  .studio-award-subtitle-box {
+    margin-bottom: 40px;
+  }
+  .studio-award-title-box {
+    margin-bottom: 40px;
+  }
 }
 
 @media only screen and (min-width: 768px) and (max-width: 991px), (max-width: 767px) {
