@@ -15,9 +15,8 @@
     <include-header />
     <div id="smooth-wrapper">
       <div id="smooth-content">
-        <!-- section:heroArea -->
+        <!-- hero area start -->
         <section>
-          <!-- hero area start -->
           <div class="tp-contact-main-ptb p-relative include-bg" data-background="assets/img/blog/blog-masonry/blog-bradcum-bg.png">
             <div class="container container-1230 p-relative">
               <div class="row justify-content-center">
@@ -70,7 +69,7 @@
                   <div class="col-xl-9 col-lg-8"></div>
                   <div class="col-xl-3 col-lg-4">
                     <div class="tp-contact-main-funfact-wrap">
-                      <div class="crp-hero-funfact-wrap crp-hero-funfact-bg z-index-1 p-relative tp_fade_anim ar-about-funfact-color" data-delay=".5" data-background="assets/img/home-09/hero/funfact-bg-shape-2.png">
+                      <div class="crp-hero-funfact-wrap crp-hero-funfact-bg z-index-1 p-relative tp_fade_anim ar-about-funfact-color" data-delay=".5" data-y-end="114" data-background="assets/img/home-09/hero/funfact-bg-shape-2.png">
                         <div class="crp-hero-funfact-line d-none d-xl-inline-block"></div>
                         <div class="crp-hero-funfact-img">
                           <img src="assets/img/home-09/hero/funfact-circle-shape-2.png" alt="" />
@@ -158,12 +157,13 @@
               </div>
             </div>
           </div>
-          <!-- hero area end -->
+        </section>
 
-          <!-- inner map area start -->
+        <!-- inner map area start -->
+        <section>
           <div class="tp-contact-map-ptb p-relative">
-            <div class="tp-contact-map-wrapper" style="position: relative">
-              <div class="tp-contact-map-icon-box" style="z-index: 99">
+            <div class="tp-contact-map-wrapper">
+              <div class="tp-contact-map-icon-box">
                 <div class="tp-contact-map-icon">
                   <span>
                     <i class="ph-fill ph-map-pin text-4xl"></i>
@@ -174,21 +174,21 @@
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193596.26002818075!2d-74.1443121872927!3d40.69728463485858!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2sbd!4v1745055504744!5m2!1sen!2sbd"
                 width="600"
                 height="450"
-                style="border: 0"
                 allowfullscreen=""
                 loading="lazy"
                 referrerpolicy="no-referrer-when-downgrade"
               ></iframe>
             </div>
           </div>
-          <!-- inner map area end -->
+        </section>
 
-          <!-- contact form area start -->
-          <div class="tp-contact-form-ptb pb-140">
+        <!-- contact form area start -->
+        <section>
+          <div class="tp-contact-form-ptb pb-140 max-md:pb-10 max-xs:pb-10">
             <div class="container container-1230">
-              <div class="grid grid-cols-2 gap-10">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
                 <div>
-                  <div class="tp-contact-form-heading tp_fade_anim mb-50">
+                  <div class="tp-contact-form-heading tp_fade_anim mb-15">
                     <div class="flex flex-wrap">
                       <div class="w-full">
                         <div class="tp-service-title-box px-0!">
@@ -206,7 +206,7 @@
                 <div>
                   <div class="tp-contact-form-wrap">
                     <form class="flex flex-wrap gap-5" id="contact-form" action="assets/mail.php" method="POST">
-                      <div class="flex flex-row gap-5 w-full">
+                      <div class="flex flex-col md:flex-row gap-5 w-full">
                         <div class="w-full">
                           <div class="tp-contact-form-input">
                             <label>Full name*</label>
@@ -250,10 +250,7 @@
               </div>
             </div>
           </div>
-          <!-- contact form area end -->
         </section>
-
-        <!-- section:mapArea -->
 
         <include-footer />
       </div>

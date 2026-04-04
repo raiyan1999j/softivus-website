@@ -385,19 +385,24 @@
   gap: 12px;
 }
 
-@media (max-width: 1200px) {
+@media (max-width: 767px) {
+  .it-about-thumb-inner {
+    width: 100%;
+    height: 350px;
+  }
+  .it-about-thumb img.img-3 {
+    width: 100%;
+    height: 400px;
+    margin-top: 20px;
+  }
   .it-about-info-wrap {
     position: relative;
     top: 0;
     right: 0;
-    margin-top: 20px;
+    margin-top: 30px;
     display: flex;
-  }
-}
-
-@media (max-width: 767px) {
-  .it-about-info-wrap {
-    display: none;
+    flex-direction: column;
+    gap: 15px;
   }
 }
 
@@ -645,7 +650,7 @@
     font-family: var(--tp-ff-clash-semibold);
 }
 
-.ar-about-exp-box h4 {
+.ar-about-exp-box h3 {
     font-size: 160px;
     line-height: 0.8;
     margin-top: auto;
@@ -653,6 +658,26 @@
     color: var(--tp-common-red-2);
     font-family: var(--tp-ff-clash-semibold);
     font-weight: 800;
+}
+
+@media (max-width: 991px) {
+    .ar-about-area {
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+    .ar-about-exp-box {
+        width: 100%;
+        height: auto;
+        padding: 30px;
+        margin-top: 40px;
+    }
+    .ar-about-exp-box h3 {
+        font-size: 100px;
+        margin-top: 20px;
+    }
+    .ar-about-title-sm {
+        font-size: 26px;
+    }
 }
 
 /* CTA Button - White variant to match 1:1 image */

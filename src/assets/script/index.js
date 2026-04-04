@@ -171,12 +171,14 @@ export function initGlobalReveals() {
       const delay = parseFloat(item.getAttribute('data-delay')) || 0.1;
       const direction = item.getAttribute('data-fade-from') || 'bottom';
       const offset = parseInt(item.getAttribute('data-fade-offset')) || 40;
+      const yEnd = parseInt(item.getAttribute('data-y-end')) || 0;
+      const xEnd = parseInt(item.getAttribute('data-x-end')) || 0;
 
       // Set initial state
       gsap.set(item, {
         autoAlpha: 0,
-        y: direction === 'bottom' ? offset : direction === 'top' ? -offset : 0,
-        x: direction === 'left' ? -offset : direction === 'right' ? offset : 0,
+        y: direction === 'bottom' ? offset + yEnd : direction === 'top' ? -offset + yEnd : yEnd,
+        x: direction === 'left' ? -offset + xEnd : direction === 'right' ? offset + xEnd : xEnd,
       });
 
       ScrollTrigger.create({
@@ -186,8 +188,8 @@ export function initGlobalReveals() {
         onEnter: () => {
           gsap.to(item, {
             autoAlpha: 1,
-            y: 0,
-            x: 0,
+            y: yEnd,
+            x: xEnd,
             duration: 1.25,
             delay: delay,
             ease: 'power4.out',

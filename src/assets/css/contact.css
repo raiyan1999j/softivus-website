@@ -33,11 +33,11 @@
 
 /* ── tp-career-title override ── */
 .tp-career-title {
-    font-size: 120px;
+    font-size: 84px;
     font-weight: 800;
     line-height: 0.95;
     color: #fff !important;
-    letter-spacing: -4px;
+    letter-spacing: -2px;
 }
 
 @media (max-width: 1199px) {
@@ -69,11 +69,18 @@
     transform: translateY(120px);
 }
 
+
 /* ── crp-hero-funfact-img — badge circle image (absolute top-right) ── */
 .crp-hero-funfact-img {
     position: absolute;
-    top: 14px;
-    right: -50px;
+    top: 8px;
+    right: 8px;
+}
+
+@media (max-width: 767px) {
+    .crp-hero-funfact-img {
+        display: none;
+    }
 }
 
 /* ── tp-line-white — animated underline on links (from agntix L704) ── */
@@ -101,6 +108,13 @@
     color: #fff;
 }
 
+@media (max-width: 767px) {
+    .ar-about-funfact-top-content h4 {
+        font-size: 24px;
+        margin-bottom: 25px;
+    }
+}
+
 /* ── Contact Items ── */
 .ar-about-funfact-item:not(:last-of-type) {
     margin-bottom: 20px;
@@ -126,6 +140,14 @@
     font-size: 20px;
 }
 
+@media (max-width: 767px) {
+    .ar-about-funfact-item-icon span {
+        height: 44px;
+        width: 44px;
+        font-size: 16px;
+    }
+}
+
 .ar-about-funfact-item-content p {
     margin: 0 0 3px 0;
     font-size: 13px;
@@ -147,10 +169,16 @@
 .ar-about-funfact-item-bottom p {
     font-size: 13px;
     font-weight: 500;
-    line-height: 1;
+    line-height: 1.4;
     color: rgba(255, 255, 255, 0.7);
     margin-top: 30px;
     margin-bottom: 0;
+}
+
+@media (max-width: 767px) {
+    .ar-about-funfact-item-bottom p {
+        margin-top: 20px;
+    }
 }
 
 .ar-about-funfact-item-bottom p span {
@@ -168,6 +196,13 @@
     background-color: #ff5722;
     display: inline-block;
 }
+
+@media (max-width: 1199px) {
+    .crp-hero-funfact-line {
+        display: none !important;
+    }
+}
+
 
 .crp-hero-funfact-line::before {
     content: "";
@@ -197,6 +232,13 @@
 @media (max-width: 1199px) {
     .tp-contact-main-ptb {
         padding-top: 150px;
+    }
+}
+
+@media (max-width: 767px) {
+    .tp-contact-main-ptb {
+        padding-top: 100px;
+        padding-bottom: 20px;
     }
 }
 
@@ -234,7 +276,7 @@
 }
 
 .fs-100 {
-    font-size: 100px;
+    font-size: 75px;
 }
 
 @media (max-width: 1199px) {
@@ -283,11 +325,12 @@
 }
 
 .tp-contact-form-heading .tp-section-title {
-    font-size: 84px;
+    font-size: 72px;
     font-weight: 800;
     line-height: 0.95;
     color: #fff;
-    letter-spacing: -2px;
+    letter-spacing: -1.5px;
+    margin-bottom: 0;
 }
 
 @media (max-width: 1399px) {
@@ -353,6 +396,7 @@
 }
 
 
+
 @media only screen and (min-width: 768px) and (max-width: 991px),
 (max-width: 767px) {
     .tp-contact-main-bottom {
@@ -381,6 +425,7 @@
 .tp-contact-map-wrapper {
     width: 100%;
     height: 760px;
+    position: relative;
 }
 
 @media only screen and (min-width: 992px) and (max-width: 1199px) {
@@ -404,6 +449,7 @@
 .tp-contact-map-wrapper iframe {
     width: 100%;
     height: 100%;
+    border: none;
 }
 
 .tp-contact-map-icon {
@@ -446,6 +492,7 @@
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
+    z-index: 99;
 }
 
 /* tp-contact-form */
@@ -1218,11 +1265,17 @@ only screen and (min-width: 768px) and (max-width: 991px) {
     background-color: #FFF669;
 }
 
-.tp-contact-me-heading .pp-service-details-title img {
-    margin-right: 15px;
-    border-radius: 50px;
-    transform: translateY(7px);
+.pp-service-details-title {
+    font-size: 80px !important;
+    letter-spacing: -0.02em;
 }
+
+@media (max-width: 767px) {
+    .pp-service-details-title {
+        font-size: 40px !important;
+    }
+}
+
 
 @media only screen and (min-width: 992px) and (max-width: 1199px) {
     .tp-contact-me-heading .pp-service-details-title img {
