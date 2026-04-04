@@ -301,37 +301,33 @@ export function initWorkPage(reducedMotion, smoother) {
   renderProjectItems();
 
   /* ── 4. Project Pin Animation (GSAP) ── */
-  let pr = gsap.matchMedia();
+  const panels = document.querySelectorAll('.tp-panel-pin');
 
-  pr.add('(min-width: 1199px)', () => {
-    let tl = gsap.timeline();
-    let panels = document.querySelectorAll('.tp-panel-pin');
+  if (panels.length > 0 && !reducedMotion) {
+    const tl = gsap.timeline();
+    panels.forEach((section) => {
+      // default value
+      const defaultStart = 'top 10%';
+      const defaultEnd = 'bottom 99%';
 
-    if (panels.length > 0 && !reducedMotion) {
-      panels.forEach((section) => {
-        // default value
-        let defaultStart = 'top 10%';
-        let defaultEnd = 'bottom 99%';
+      // if attribute exists → override
+      const startVal = section.dataset.start || defaultStart;
+      const endVal = section.dataset.end || defaultEnd;
 
-        // if attribute exists → override
-        let startVal = section.dataset.start || defaultStart;
-        let endVal = section.dataset.end || defaultEnd;
-
-        tl.to(section, {
-          scrollTrigger: {
-            trigger: section,
-            pin: section,
-            scrub: 1,
-            start: startVal,
-            end: endVal,
-            endTrigger: '.tp-panel-pin-area',
-            pinSpacing: false,
-            markers: false,
-          },
-        });
+      tl.to(section, {
+        scrollTrigger: {
+          trigger: section,
+          pin: section,
+          scrub: 1,
+          start: startVal,
+          end: endVal,
+          endTrigger: '.tp-panel-pin-area',
+          pinSpacing: false,
+          markers: false,
+        },
       });
-    }
-  });
+    });
+  }
 
   if ($) {
     $(document).ready(function () {

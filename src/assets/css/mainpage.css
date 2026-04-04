@@ -275,7 +275,9 @@
 
 /* ═══ NAV ═══ */
 .nav {
-  @apply fixed top-0 left-0 right-0 flex items-center px-(--pad) rounded-none border border-transparent h-(--nav-h) z-200;
+  @apply fixed top-0 left-0 right-0 flex items-center px-(--pad) rounded-none border-b border-white/5 h-(--nav-h) z-200;
+  background-color: rgba(1, 1, 8, 0.65); /* Visible base background */
+  @apply backdrop-blur-[12px];
   transition:
     top .5s cubic-bezier(.22, 1, .36, 1),
     left .5s cubic-bezier(.22, 1, .36, 1),
@@ -290,16 +292,16 @@
 }
 
 .nav.scrolled {
-  @apply backdrop-blur-[32px] backdrop-saturate-[1.2];
-  left: clamp(60px, 15vw, 260px);
-  right: clamp(60px, 15vw, 260px);
-  @apply top-[12px] h-[50px] pl-[24px] pr-[24px] rounded-[60px];
-  background-color: rgba(1, 1, 8, 0.75);
-  border-color: rgba(255, 255, 255, 0.08);
+  @apply backdrop-blur-[40px] backdrop-saturate-[1.8];
+  left: clamp(30px, 10vw, 200px);
+  right: clamp(30px, 10vw, 200px);
+  @apply top-[15px] h-[54px] pl-[30px] pr-[30px] rounded-[100px];
+  background-color: rgba(1, 1, 8, 0.95); /* Maximum visibility */
+  border-color: rgba(0, 255, 200, 0.25); /* Cyan-tinted border for technical look */
   box-shadow:
-    0 0 0 1px rgba(var(--white-rgb), .06),
-    0 8px 32px rgba(0, 0, 0, .45),
-    0 1px 0 rgba(0, 255, 200, .06);
+    0 0 0 1px rgba(var(--white-rgb), .1),
+    0 15px 45px rgba(0, 0, 0, .6),
+    0 2px 0 rgba(0, 255, 200, .15);
 }
 
 .nav-logo {
