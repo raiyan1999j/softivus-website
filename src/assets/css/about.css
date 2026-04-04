@@ -190,6 +190,9 @@ only screen and (min-width: 768px) and (max-width: 991px),
   margin-bottom: 45px;
 }
 
+.crp-hero-funfact-top-content h1,
+.crp-hero-funfact-top-content h2,
+.crp-hero-funfact-top-content h3,
 .crp-hero-funfact-top-content h4 {
   font-weight: 600;
   font-size: 28px;
@@ -213,6 +216,9 @@ only screen and (min-width: 768px) and (max-width: 991px),
   border-bottom: 1px solid rgba(23, 49, 47, 0.1);
 }
 
+.crp-hero-funfact-item h1,
+.crp-hero-funfact-item h2,
+.crp-hero-funfact-item h3,
 .crp-hero-funfact-item h4 {
   font-weight: 500;
   font-size: 70px;
@@ -935,17 +941,17 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   padding: 0 40px; /* Increased horizontal space inside items */
 }
 
-.ar-funfact-item h4 {
+.ar-funfact-h3 {
   line-height: 0.8;
-  font-size: 120px; /* Scaled up number size */
-  letter-spacing: 0.05em; /* Added space between characters */
+  font-size: 140px; /* Reduced to a more balanced size */
+  letter-spacing: 0.05em;
   color: #ffffff !important;
   font-family: 'MangoGrotesque', serif;
   font-weight: 700;
-  margin-bottom: 15px; /* More vertical space */
+  margin-bottom: 20px;
 }
 
-.ar-funfact-item h4 i {
+.ar-funfact-h3 i {
   font-style: normal;
   margin-right: 5px; /* Added space specific to the counter value */
 }
@@ -961,8 +967,8 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 }
 
 @media only screen and (min-width: 1200px) and (max-width: 1399px) {
-  .ar-funfact-item h4 {
-    font-size: 100px;
+  .ar-funfact-h3 {
+    font-size: 120px;
   }
   .ar-funfact-item span {
     font-size: 22px;
@@ -970,8 +976,8 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 }
 
 @media only screen and (min-width: 992px) and (max-width: 1199px) {
-  .ar-funfact-item h4 {
-    font-size: 90px;
+  .ar-funfact-h3 {
+    font-size: 110px;
   }
   .ar-funfact-item span {
     font-size: 20px;
@@ -982,7 +988,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   .ar-funfact-item {
     padding: 0 15px; /* Standard on mobile */
   }
-  .ar-funfact-item h4 {
+  .ar-funfact-h3 {
     font-size: 80px;
   }
   .ar-funfact-item span {
@@ -1037,7 +1043,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 }
 
 .proof-track {
-  @apply flex items-center w-max will-change-transform gap-[12px];
+  @apply flex items-center w-max will-change-transform gap-[24px];
 }
 
 .proof-track--ltr {
@@ -1075,7 +1081,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 }
 
 .proof-sep {
-  display: none !important;
+  height: 5px;
 }
 
 .proof-logo {
@@ -1508,6 +1514,108 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 
 @media (max-width: 767px) {
   .dgm-step-space-4 {
-    margin-left: 0;
+  margin-left: 0;
   }
+}
+
+/* ═══════════════════════════════════════════════════════
+   NEW UTILITY CLASSES (Refactored from inline/arbitrary)
+═══════════════════════════════════════════════════════ */
+
+/* Section Utility */
+.section-dark-bg {
+  background-color: #141414;
+}
+
+.section-spacing-120 {
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+.funfact-hero-bg {
+  background-image: url('../img/home-08/hero/hero-bg-shape.png');
+  background-size: cover;
+  background-position: center;
+}
+
+/* SVG Text Styles */
+.svg-text-pampers {
+  font-family: Georgia, serif;
+  font-weight: 700;
+  font-style: italic;
+  font-size: 22px;
+}
+
+.svg-text-mit {
+  font-family: 'Arial Black', Arial, sans-serif;
+  font-weight: 900;
+  font-size: 28px;
+  letter-spacing: -1px;
+}
+
+.svg-text-hp {
+  font-family: Arial, sans-serif;
+  font-weight: 300;
+  font-size: 22px;
+  letter-spacing: -1px;
+}
+
+.svg-text-lexus {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  font-size: 24px;
+  letter-spacing: 4px;
+}
+
+.svg-text-toyota {
+  font-family: Arial, sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+.svg-text-near {
+  font-family: Arial, sans-serif;
+  font-weight: 400;
+  font-size: 22px;
+}
+
+.svg-text-california {
+  font-family: Arial, sans-serif;
+  font-weight: 400;
+  font-size: 9px;
+}
+
+.svg-text-lenovo {
+  font-family: 'Arial Black', Arial, sans-serif;
+  font-weight: 900;
+  font-size: 24px;
+  letter-spacing: -0.5px;
+}
+
+.svg-text-youtube {
+  font-family: Arial, sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.svg-text-nba {
+  font-family: 'Arial Black', Arial, sans-serif;
+  font-weight: 900;
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+
+.svg-text-aud {
+  font-family: 'Arial Black', Arial, sans-serif;
+  font-weight: 900;
+  font-size: 26px;
+  letter-spacing: 2px;
+}
+
+.svg-text-aud-sm {
+  font-family: Arial, sans-serif;
+  font-weight: 400;
+  font-size: 7.5px;
+  letter-spacing: 0.5px;
 }

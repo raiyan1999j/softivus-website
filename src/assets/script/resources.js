@@ -11,9 +11,9 @@ export function initResourcesPage(reducedMotion, smoother) {
   // 1. Category Filter Interaction
   const filterBtns = document.querySelectorAll('.filter-btn');
   if (filterBtns.length > 0) {
-    filterBtns.forEach(btn => {
+    filterBtns.forEach((btn) => {
       btn.addEventListener('click', () => {
-        filterBtns.forEach(b => b.classList.remove('active'));
+        filterBtns.forEach((b) => b.classList.remove('active'));
         btn.classList.add('active');
         const category = btn.textContent.trim();
         console.log(`[Resources] Filtering view for: ${category}`);
@@ -23,7 +23,7 @@ export function initResourcesPage(reducedMotion, smoother) {
 
   // 2. Data Attribute Handlers (Ported from agntix pattern)
   const dataBgColors = document.querySelectorAll('[data-bg-color]');
-  dataBgColors.forEach(el => {
+  dataBgColors.forEach((el) => {
     el.style.backgroundColor = el.getAttribute('data-bg-color');
   });
 
@@ -31,7 +31,7 @@ export function initResourcesPage(reducedMotion, smoother) {
   if (!reducedMotion) {
     // Handle data-parallax elements
     const parallaxEls = document.querySelectorAll('[data-parallax]');
-    parallaxEls.forEach(el => {
+    parallaxEls.forEach((el) => {
       let config = { x: 0, y: 0, smoothness: 30 };
       try {
         const attr = el.getAttribute('data-parallax');
@@ -39,7 +39,7 @@ export function initResourcesPage(reducedMotion, smoother) {
       } catch (e) {
         console.warn('Invalid parallax config on', el);
       }
-      
+
       gsap.to(el, {
         x: config.x || 0,
         y: config.y || 0,
@@ -47,8 +47,8 @@ export function initResourcesPage(reducedMotion, smoother) {
           trigger: el,
           scrub: (config.smoothness || 30) / 10,
           start: 'top bottom',
-          end: 'bottom top'
-        }
+          end: 'bottom top',
+        },
       });
     });
   }
@@ -57,31 +57,31 @@ export function initResourcesPage(reducedMotion, smoother) {
   const splitTextEls = document.querySelectorAll('.tp-split-text');
   if (splitTextEls.length > 0) {
     const splitPlugin = window.SplitText || null;
-    
-    splitTextEls.forEach(el => {
+
+    splitTextEls.forEach((el) => {
       if (splitPlugin) {
         const split = new splitPlugin(el, {
-          type: "lines,words,chars",
-          linesClass: "tp-split-line"
+          type: 'lines,words,chars',
+          linesClass: 'tp-split-line',
         });
 
         gsap.set(el, { perspective: 400 });
         let animationProps = { opacity: 0, x: 0, y: 0 };
 
-        if (el.classList.contains('tp-split-right')) animationProps.x = "50";
-        if (el.classList.contains('tp-split-left')) animationProps.x = "-50";
-        if (el.classList.contains('tp-split-up')) animationProps.y = "80";
-        if (el.classList.contains('tp-split-down')) animationProps.y = "-80";
+        if (el.classList.contains('tp-split-right')) animationProps.x = '50';
+        if (el.classList.contains('tp-split-left')) animationProps.x = '-50';
+        if (el.classList.contains('tp-split-up')) animationProps.y = '80';
+        if (el.classList.contains('tp-split-down')) animationProps.y = '-80';
 
         gsap.from(split.chars, {
-          scrollTrigger: { trigger: el, start: "top 90%" },
+          scrollTrigger: { trigger: el, start: 'top 90%' },
           ...animationProps,
           duration: 0.4,
           stagger: 0.02,
-          opacity: 1, 
+          opacity: 1,
           x: 0,
           y: 0,
-          ease: "back.out(1.7)"
+          ease: 'back.out(1.7)',
         });
       } else {
         // Fallback for no SplitText
@@ -89,7 +89,7 @@ export function initResourcesPage(reducedMotion, smoother) {
           opacity: 0,
           y: 20,
           duration: 1,
-          scrollTrigger: { trigger: el, start: "top 90%" }
+          scrollTrigger: { trigger: el, start: 'top 90%' },
         });
       }
     });
@@ -97,42 +97,42 @@ export function initResourcesPage(reducedMotion, smoother) {
 
   // 5. Text Reveal Animation (tp_text_anim)
   const textAnimEls = document.querySelectorAll('.tp_text_anim p');
-  textAnimEls.forEach(el => {
+  textAnimEls.forEach((el) => {
     gsap.from(el, {
       opacity: 0,
       y: 20,
       duration: 1,
-      ease: "power2.out",
-      scrollTrigger: { trigger: el, start: "top 95%" }
+      ease: 'power2.out',
+      scrollTrigger: { trigger: el, start: 'top 95%' },
     });
   });
 
   // 6. Fade In
   const fadeEls = document.querySelectorAll('.tp_fade_anim');
-  fadeEls.forEach(el => {
-      const delay = parseFloat(el.getAttribute("data-delay")) || 0.1;
-      const direction = el.getAttribute("data-fade-from") || "bottom";
-      const easeAttr = el.getAttribute("data-ease") || "power4.out";
-      const offset = 40;
+  fadeEls.forEach((el) => {
+    const delay = parseFloat(el.getAttribute('data-delay')) || 0.1;
+    const direction = el.getAttribute('data-fade-from') || 'bottom';
+    const easeAttr = el.getAttribute('data-ease') || 'power4.out';
+    const offset = 40;
 
-      gsap.from(el, {
-        opacity: 0,
-        y: direction === "top" ? -offset : (direction === "bottom" ? offset : 0),
-        x: direction === "left" ? -offset : (direction === "right" ? offset : 0),
-        duration: 1.25,
-        delay: delay,
-        ease: easeAttr,
-        scrollTrigger: {
-          trigger: el,
-          start: 'top 92%',
-          once: true
-        }
-      });
+    gsap.from(el, {
+      opacity: 0,
+      y: direction === 'top' ? -offset : direction === 'bottom' ? offset : 0,
+      x: direction === 'left' ? -offset : direction === 'right' ? offset : 0,
+      duration: 1.25,
+      delay: delay,
+      ease: easeAttr,
+      scrollTrigger: {
+        trigger: el,
+        start: 'top 92%',
+        once: true,
+      },
+    });
   });
 
   // 7. Data Background Implementation
   const dataBackgrounds = document.querySelectorAll('[data-background]');
-  dataBackgrounds.forEach(el => {
+  dataBackgrounds.forEach((el) => {
     const bg = el.getAttribute('data-background');
     if (bg) {
       el.style.backgroundImage = `url(${bg})`;
@@ -140,11 +140,12 @@ export function initResourcesPage(reducedMotion, smoother) {
   });
 
   // 8. Zoom In Animation (anim-zoomin)
-  document.querySelectorAll(".anim-zoomin").forEach(el => {
+  document.querySelectorAll('.anim-zoomin').forEach((el) => {
     // If and only if it's not already handled, create the wrap
-    const asiWrap = el.closest(".anim-zoomin-wrap") || el.parentElement;
+    const asiWrap = el.closest('.anim-zoomin-wrap') || el.parentElement;
 
-    gsap.fromTo(el, 
+    gsap.fromTo(
+      el,
       {
         scale: 1.15,
         autoAlpha: 0,
@@ -153,18 +154,18 @@ export function initResourcesPage(reducedMotion, smoother) {
         scale: 1,
         autoAlpha: 1,
         duration: 1.5,
-        ease: "power2.out",
+        ease: 'power2.out',
         scrollTrigger: {
           trigger: asiWrap,
-          start: "top bottom", // Trigger when the wrapper enters the bottom of the viewport
-          once: true
-        }
+          start: 'top bottom', // Trigger when the wrapper enters the bottom of the viewport
+          once: true,
+        },
       }
     );
   });
 
   // 10. PureCounter Initialization
   if (typeof PureCounter !== 'undefined') {
-      new PureCounter();
+    new PureCounter();
   }
 }

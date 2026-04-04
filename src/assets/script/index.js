@@ -16,7 +16,6 @@ import { initContactPage } from './contact.js';
 import { initDetailsPage } from './details.js';
 import { initAllWorkPage } from './allwork.js';
 
-
 /* ── 0. GSAP Plugins ── */
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 gsap.registerPlugin(ScrollTrigger, ScrollSmoother, ScrambleTextPlugin);
@@ -37,28 +36,44 @@ const cD = document.getElementById('cD');
 const cR = document.getElementById('cR');
 
 if (window.matchMedia('(pointer: fine)').matches) {
-  let mx = innerWidth / 2, my = innerHeight / 2, rx = mx, ry = my;
+  let mx = innerWidth / 2,
+    my = innerHeight / 2,
+    rx = mx,
+    ry = my;
 
-  document.addEventListener('mousemove', e => {
-    mx = e.clientX; my = e.clientY;
-    if (cD) {
-      cD.style.left = mx + 'px'; cD.style.top = my + 'px';
-    }
-  }, { passive: true });
+  document.addEventListener(
+    'mousemove',
+    (e) => {
+      mx = e.clientX;
+      my = e.clientY;
+      if (cD) {
+        cD.style.left = mx + 'px';
+        cD.style.top = my + 'px';
+      }
+    },
+    { passive: true }
+  );
 
   (function loop() {
-    rx += (mx - rx) * .1;
-    ry += (my - ry) * .1;
+    rx += (mx - rx) * 0.1;
+    ry += (my - ry) * 0.1;
     if (cR) {
-      cR.style.left = rx + 'px'; cR.style.top = ry + 'px';
+      cR.style.left = rx + 'px';
+      cR.style.top = ry + 'px';
     }
     requestAnimationFrame(loop);
   })();
 
   if (cD && cR) {
-    document.querySelectorAll('a,button,.feature-column,.svc-card,.svc-toggle,.foot-links a').forEach(el => {
-      el.addEventListener('mouseenter', () => { cD.classList.add('on'); cR.classList.add('on'); });
-      el.addEventListener('mouseleave', () => { cD.classList.remove('on'); cR.classList.remove('on'); });
+    document.querySelectorAll('a,button,.feature-column,.svc-card,.svc-toggle,.foot-links a').forEach((el) => {
+      el.addEventListener('mouseenter', () => {
+        cD.classList.add('on');
+        cR.classList.add('on');
+      });
+      el.addEventListener('mouseleave', () => {
+        cD.classList.remove('on');
+        cR.classList.remove('on');
+      });
     });
   }
 }
@@ -66,10 +81,10 @@ if (window.matchMedia('(pointer: fine)').matches) {
 // Nav scroll
 ScrollTrigger.create({
   start: 40,
-  onToggle: self => {
+  onToggle: (self) => {
     const nav = document.getElementById('mainNav');
     if (nav) nav.classList.toggle('scrolled', self.isActive);
-  }
+  },
 });
 
 // Active Nav Link
@@ -77,7 +92,7 @@ const currentPath = window.location.pathname;
 const currentPage = currentPath.split('/').pop() || 'index.html';
 const navLinks = document.querySelectorAll('.nav-links a, .mobile-nav a');
 
-navLinks.forEach(link => {
+navLinks.forEach((link) => {
   const href = link.getAttribute('href');
   if (!href) return;
 
@@ -104,7 +119,7 @@ if (bgBtn && mo) {
       gsap.fromTo(mo.querySelectorAll('a'), { opacity: 0, y: 30 }, { opacity: 0.7, y: 0, duration: 0.4, stagger: 0.06 });
     }
   });
-  document.addEventListener('keydown', e => {
+  document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && mo.classList.contains('open')) {
       bgBtn.click();
     }
@@ -121,18 +136,21 @@ if (coordTL) {
 }
 
 // Reveal Observer
-const revealIO = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('in');
-      revealIO.unobserve(entry.target);
-    }
-  });
-}, { threshold: .08, rootMargin: '0px 0px -40px 0px' });
-document.querySelectorAll('.reveal').forEach(el => revealIO.observe(el));
+const revealIO = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        revealIO.unobserve(entry.target);
+      }
+    });
+  },
+  { threshold: 0.08, rootMargin: '0px 0px -40px 0px' }
+);
+document.querySelectorAll('.reveal').forEach((el) => revealIO.observe(el));
 
 /* ── 2. Global Anchor Smooth Scroll ── */
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
   anchor.addEventListener('click', function (e) {
     const targetId = this.getAttribute('href');
     if (targetId === '#') return;
@@ -147,18 +165,18 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
 /* ── 3. Global Reveal Animations (Entrance Effects) ── */
 export function initGlobalReveals() {
-  const reveals = gsap.utils.toArray(".tp_fade_anim");
+  const reveals = gsap.utils.toArray('.tp_fade_anim');
   if (reveals.length > 0) {
     reveals.forEach((item) => {
-      const delay = parseFloat(item.getAttribute("data-delay")) || 0.1;
-      const direction = item.getAttribute("data-fade-from") || "bottom";
-      const offset = parseInt(item.getAttribute("data-fade-offset")) || 40;
+      const delay = parseFloat(item.getAttribute('data-delay')) || 0.1;
+      const direction = item.getAttribute('data-fade-from') || 'bottom';
+      const offset = parseInt(item.getAttribute('data-fade-offset')) || 40;
 
       // Set initial state
       gsap.set(item, {
         autoAlpha: 0,
-        y: direction === "bottom" ? offset : (direction === "top" ? -offset : 0),
-        x: direction === "left" ? -offset : (direction === "right" ? offset : 0)
+        y: direction === 'bottom' ? offset : direction === 'top' ? -offset : 0,
+        x: direction === 'left' ? -offset : direction === 'right' ? offset : 0,
       });
 
       ScrollTrigger.create({
@@ -172,9 +190,9 @@ export function initGlobalReveals() {
             x: 0,
             duration: 1.25,
             delay: delay,
-            ease: "power4.out"
+            ease: 'power4.out',
           });
-        }
+        },
       });
     });
   }
@@ -207,12 +225,12 @@ if (currentPage.startsWith('index') || currentPage === '') {
   try {
     initDetailsPage(reducedMotion, smoother);
   } catch (err) {
-    console.warn("initDetailsPage failed:", err);
+    console.warn('initDetailsPage failed:', err);
   }
 } else if (currentPage.startsWith('allwork')) {
   try {
     initAllWorkPage(reducedMotion, smoother);
   } catch (err) {
-    console.warn("initAllWorkPage failed:", err);
+    console.warn('initAllWorkPage failed:', err);
   }
 }

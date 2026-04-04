@@ -1,6 +1,5 @@
 import { gsap } from 'gsap';
-import Swiper from 'swiper';
-import { Autoplay, FreeMode } from 'swiper/modules';
+// Slider modules removed in favor of CSS marquee and Slick
 import '../css/work.css';
 
 export function initWorkPage(reducedMotion, smoother) {
@@ -8,28 +7,21 @@ export function initWorkPage(reducedMotion, smoother) {
   // Redundant - now handled globally by index.js
 
   /* ── 2. Sliders (Dynamic Render + Slick) ── */
-  const heroSliderData = [
-    'assets/resources/work/work-1.webp',
-    'assets/resources/work/work-2.webp',
-    'assets/resources/work/work-3.webp',
-    'assets/resources/work/work-4.webp',
-    'assets/resources/work/work-5.webp',
-    'assets/resources/work/work-6.webp',
-    'assets/resources/work/work-7.webp',
-    'assets/resources/work/work-3.webp',
-    'assets/resources/work/work-4.webp',
-    'assets/resources/work/work-5.webp',
-  ];
+  const heroSliderData = ['assets/resources/work/work-1.webp', 'assets/resources/work/work-2.webp', 'assets/resources/work/work-3.webp', 'assets/resources/work/work-4.webp', 'assets/resources/work/work-5.webp', 'assets/resources/work/work-6.webp', 'assets/resources/work/work-7.webp', 'assets/resources/work/work-3.webp', 'assets/resources/work/work-4.webp', 'assets/resources/work/work-5.webp'];
 
   function renderHeroSlides(containerSelector) {
     const container = document.querySelector(containerSelector);
     if (!container) return;
 
-    const html = heroSliderData.map(img => `
+    const html = heroSliderData
+      .map(
+        (img) => `
       <div class="ai-hero-slider-item">
         <img class="w-full" src="${img}" alt="">
       </div>
-    `).join('');
+    `
+      )
+      .join('');
 
     container.innerHTML = html;
   }
@@ -51,74 +43,81 @@ export function initWorkPage(reducedMotion, smoother) {
   ];
 
   function renderBrandSlides() {
-    const wrapper = document.querySelector('.ai-brand-slider-active .swiper-wrapper');
-    if (!wrapper) return;
+    const track = document.getElementById('brandMarqueeTrack');
+    if (!track) return;
 
-    // Use two sets of images to ensure smooth infinite loop
-    const fullBrandData = [...brandData, ...brandData];
-
-    wrapper.innerHTML = fullBrandData.map(img => `
-      <div class="swiper-slide w-auto">
-        <div class="ai-brand-item">
-          <img src="${img}" alt="Brand Logo">
-        </div>
+    // Direct render + manual clone for CSS animation loop
+    const html = brandData
+      .map(
+        (img) => `
+      <div class="ai-brand-item">
+        <img src="${img}" alt="Brand Logo">
       </div>
-    `).join('');
+    `
+      )
+      .join('');
+
+    // Set content and then duplicate it for seamless CSS scroll
+    track.innerHTML = html + html;
   }
 
   /* ── 4. Project Items (Dynamic Render) ── */
   const projectData = [
     {
       id: '01',
-      title: 'A clean and minimal website <br> design template.',
+      title: 'A clean and minimal website design for your business',
       image: 'assets/resources/work/work-1-gen.webp',
       link: 'details.html',
-      categories: ['Website', 'Business']
+      categories: ['Website', 'Business'],
     },
     {
       id: '02',
-      title: 'Sleek and Simple Website <br>Template',
+      title: 'Sleek and simple modern website design template for modern business',
       image: 'assets/resources/work/work-2-gen.webp',
       link: 'details.html',
-      categories: ['Website', 'Business']
+      categories: ['Website', 'Business'],
     },
     {
       id: '03',
-      title: 'Minimalist Web Design <br> Framework',
+      title: 'Minimalist and bold web design creative framework for agencies',
       image: 'assets/resources/work/work-3-gen.webp',
       link: 'details.html',
-      categories: ['Website', 'Business']
+      categories: ['Website', 'Business'],
     },
     {
       id: '04',
-      title: 'Modern Minimal Web <br> Design Template',
+      title: 'Modern and minimal design concept for your digital agency projects',
       image: 'assets/resources/work/work-4-gen.webp',
       link: 'details.html',
-      categories: ['Website', 'Business']
-    }
+      categories: ['Website', 'Business'],
+    },
   ];
 
   function renderProjectItems() {
     const container = document.querySelector('.crp-project-right');
     if (!container) return;
 
-    container.innerHTML = projectData.map(item => `
+    container.innerHTML = projectData
+      .map(
+        (item) => `
       <div class="crp-project-item tp-panel-pin mb-40">
         <div class="crp-project-meta d-flex justify-content-between align-items-center">
             <span>${item.id}</span>
         </div>
         <div class="crp-project-thumb text-center">
-            <img src="${item.image}" alt="${item.title.replace('<br>', '')}">
+            <img src="${item.image}" alt="${item.title}">
         </div> 
         <div class="crp-project-content">
             <h4 class="crp-project-title-sm mb-15"><a class="tp-line-white green"
                     href="${item.link}">${item.title}</a></h4>
             <div class="crp-project-category">
-                ${item.categories.map(cat => `<a href="#">${cat}</a>`).join('\n                ')}
+                ${item.categories.map((cat) => `<a href="#">${cat}</a>`).join('\n                ')}
             </div>
         </div>
       </div>
-    `).join('');
+    `
+      )
+      .join('');
   }
 
   /* ── 5. Featured Projects (Dynamic Render) ── */
@@ -127,38 +126,38 @@ export function initWorkPage(reducedMotion, smoother) {
       title: 'Acme Studio',
       image: 'assets/resources/work/work-1-gen.webp',
       categories: ['Product Design', 'Branding', 'Creative'],
-      column: 'left'
+      column: 'left',
     },
     {
       title: 'Grace Clinic',
       image: 'assets/resources/work/work-2-gen.webp',
       categories: ['Creative', 'Branding', 'Development'],
-      column: 'left'
+      column: 'left',
     },
     {
       title: 'Smart Cities',
       image: 'assets/resources/work/work-3-gen.webp',
       categories: ['Product Design', 'Branding', 'Creative'],
-      column: 'left'
+      column: 'left',
     },
     {
       title: 'Digital Farming',
       image: 'assets/resources/work/work-4-gen.webp',
       categories: ['Product Design', 'Branding', 'Creative'],
-      column: 'right'
+      column: 'right',
     },
     {
       title: 'Virtual Reality',
       image: 'assets/resources/work/work-5.webp',
       categories: ['Product Design', 'Branding', 'Creative'],
-      column: 'right'
+      column: 'right',
     },
     {
       title: 'Cloud Computing',
       image: 'assets/resources/work/work-6.webp',
       categories: ['Product Design', 'Branding', 'Creative'],
-      column: 'right'
-    }
+      column: 'right',
+    },
   ];
 
   function renderFeaturedProjects() {
@@ -178,16 +177,26 @@ export function initWorkPage(reducedMotion, smoother) {
               <a href="#" class="tp-line-white text-inherit no-underline">${item.title}</a>
           </h4>
           <div class="flex flex-wrap gap-[8px]">
-              ${item.categories.map(cat => `
+              ${item.categories
+                .map(
+                  (cat) => `
               <span class="text-[11px] font-semibold uppercase tracking-[0.06em] border-[1.5px] border-[#444] rounded-[50px] px-[14px] py-[5px] text-[#ccc]">
                   ${cat}
-              </span>`).join('')}
+              </span>`
+                )
+                .join('')}
           </div>
       </div>
     `;
 
-    leftCol.innerHTML = featuredProjects.filter(p => p.column === 'left').map(renderItem).join('');
-    rightCol.innerHTML = featuredProjects.filter(p => p.column === 'right').map(renderItem).join('');
+    leftCol.innerHTML = featuredProjects
+      .filter((p) => p.column === 'left')
+      .map(renderItem)
+      .join('');
+    rightCol.innerHTML = featuredProjects
+      .filter((p) => p.column === 'right')
+      .map(renderItem)
+      .join('');
   }
 
   // Initializing Sliders
@@ -214,8 +223,8 @@ export function initWorkPage(reducedMotion, smoother) {
         verticalSwiping: true,
         responsive: [
           { breakpoint: 768, settings: { slidesToShow: 3 } },
-          { breakpoint: 480, settings: { slidesToShow: 3 } }
-        ]
+          { breakpoint: 480, settings: { slidesToShow: 3 } },
+        ],
       };
 
       if ($('.ai-hero-slider-1').length > 0) {
@@ -223,80 +232,67 @@ export function initWorkPage(reducedMotion, smoother) {
         $('.ai-hero-slider-2').slick(slickOptions);
       }
 
-      // 3. Init Swiper for Brand (Marquee Effect)
-      const brandSlider = document.querySelector('.ai-brand-slider-active');
-      if (brandSlider) {
-        new Swiper(brandSlider, {
-          modules: [Autoplay, FreeMode],
-          loop: true,
-          speed: 4000,
-          allowTouchMove: false,
-          slidesPerView: 'auto',
-          spaceBetween: 30,
-          centeredSlides: false,
-          freeMode: {
-            enabled: true,
-            momentum: false,
-          },
-          autoplay: {
-            delay: 0,
-            disableOnInteraction: false,
-            pauseOnMouseEnter: false,
-          },
-        });
-      }
+      // 3. Brand Area Marquee handled by CSS
 
       // 4. Init WebGL Hover Effects
       if ($('.tp--hover-item').length) {
         window.gsap = gsap;
         window.TweenMax = gsap; // hover-effect needs TweenMax
 
-        const loadScript = (src) => new Promise((resolve, reject) => {
-          const s = document.createElement('script');
-          s.src = src;
-          s.onload = resolve;
-          s.onerror = reject;
-          document.body.appendChild(s);
-        });
+        const loadScript = (src) =>
+          new Promise((resolve, reject) => {
+            const s = document.createElement('script');
+            s.src = src;
+            s.onload = resolve;
+            s.onerror = reject;
+            document.body.appendChild(s);
+          });
 
-        loadScript('assets/script/three.js').then(() => {
-          return loadScript('assets/script/hover-effect.umd.js');
-        }).then(() => {
-          if (window.hoverEffect) {
-            let hoverAnimation__do = function (t, n) {
-              let a = new hoverEffect({
-                parent: t.get(0),
-                intensity: t.data("intensity") || void 0,
-                speedIn: t.data("speedin") || void 0,
-                speedOut: t.data("speedout") || void 0,
-                easing: t.data("easing") || void 0,
-                hover: t.data("hover") || void 0,
-                image1: n.eq(0).attr("src"),
-                image2: n.eq(0).attr("src"),
-                displacementImage: t.data("displacement"),
-                imagesRatio: n[0].height / n[0].width,
-                hover: !1
-              });
-              t.closest(".tp--hover-item").on("mouseenter", function () {
-                a.next();
-              }).on("mouseleave", function () {
-                a.previous();
-              });
-            };
-
-            let hoverAnimation = function () {
-              $(".tp--hover-img").each(function () {
-                let n = $(this);
-                let e = n.find("img");
-                let i = e.eq(0);
-                i[0].complete ? hoverAnimation__do(n, e) : i.on("load", function () {
-                  hoverAnimation__do(n, e)
+        loadScript('assets/script/three.js')
+          .then(() => {
+            return loadScript('assets/script/hover-effect.umd.js');
+          })
+          .then(() => {
+            if (window.hoverEffect) {
+              let hoverAnimation__do = function (t, n) {
+                let a = new hoverEffect({
+                  parent: t.get(0),
+                  intensity: t.data('intensity') || void 0,
+                  speedIn: t.data('speedin') || void 0,
+                  speedOut: t.data('speedout') || void 0,
+                  easing: t.data('easing') || void 0,
+                  hover: t.data('hover') || void 0,
+                  image1: n.eq(0).attr('src'),
+                  image2: n.eq(0).attr('src'),
+                  displacementImage: t.data('displacement'),
+                  imagesRatio: n[0].height / n[0].width,
+                  hover: !1,
                 });
-              });
-            };
-            hoverAnimation();
-          }
-        }).catch(err => console.error("Failed to load hover-effect scripts", err));
+                t.closest('.tp--hover-item')
+                  .on('mouseenter', function () {
+                    a.next();
+                  })
+                  .on('mouseleave', function () {
+                    a.previous();
+                  });
+              };
+
+              let hoverAnimation = function () {
+                $('.tp--hover-img').each(function () {
+                  let n = $(this);
+                  let e = n.find('img');
+                  let i = e.eq(0);
+                  i[0].complete
+                    ? hoverAnimation__do(n, e)
+                    : i.on('load', function () {
+                        hoverAnimation__do(n, e);
+                      });
+                });
+              };
+              hoverAnimation();
+            }
+          })
+          .catch((err) => console.error('Failed to load hover-effect scripts', err));
       }
     });
   }
@@ -307,15 +303,15 @@ export function initWorkPage(reducedMotion, smoother) {
   /* ── 4. Project Pin Animation (GSAP) ── */
   let pr = gsap.matchMedia();
 
-  pr.add("(min-width: 1199px)", () => {
+  pr.add('(min-width: 1199px)', () => {
     let tl = gsap.timeline();
     let panels = document.querySelectorAll('.tp-panel-pin');
 
     if (panels.length > 0 && !reducedMotion) {
       panels.forEach((section) => {
         // default value
-        let defaultStart = "top 10%";
-        let defaultEnd = "bottom 99%";
+        let defaultStart = 'top 10%';
+        let defaultEnd = 'bottom 99%';
 
         // if attribute exists → override
         let startVal = section.dataset.start || defaultStart;
@@ -331,7 +327,7 @@ export function initWorkPage(reducedMotion, smoother) {
             endTrigger: '.tp-panel-pin-area',
             pinSpacing: false,
             markers: false,
-          }
+          },
         });
       });
     }
@@ -339,8 +335,8 @@ export function initWorkPage(reducedMotion, smoother) {
 
   if ($) {
     $(document).ready(function () {
-      $("[data-background]").each(function () {
-        $(this).css("background-image", "url( " + $(this).attr("data-background") + "  )");
+      $('[data-background]').each(function () {
+        $(this).css('background-image', 'url( ' + $(this).attr('data-background') + '  )');
       });
     });
   }
@@ -350,17 +346,17 @@ export function initWorkPage(reducedMotion, smoother) {
   const awardItems = document.querySelectorAll('.sw-award-item');
 
   if (swAwardThumb && awardItems.length > 0) {
-    awardItems.forEach(item => {
+    awardItems.forEach((item) => {
       item.addEventListener('mouseenter', () => {
         let thumbClass = item.getAttribute('rel');
 
         swAwardThumb.className = thumbClass;
 
-        awardItems.forEach(i => i.classList.remove('active'));
+        awardItems.forEach((i) => i.classList.remove('active'));
         item.classList.add('active');
 
         const shapes = document.querySelectorAll('.sw-award-thumb-shape');
-        shapes.forEach(shape => shape.classList.remove('current'));
+        shapes.forEach((shape) => shape.classList.remove('current'));
 
         let shapeNumber = thumbClass.split('-').pop();
         const activeShape = document.querySelector('.sw-award-thumb-shape.shape-' + shapeNumber);
@@ -370,23 +366,22 @@ export function initWorkPage(reducedMotion, smoother) {
   }
   // 26. button bounce animation (from reference main.js) //
   if (document.querySelector('.tp-bounce-trigger')) {
-    gsap.set(".tp-bounce", { y: -80, opacity: 0 });
-    let mybtn = gsap.utils.toArray(".tp-bounce");
+    gsap.set('.tp-bounce', { y: -80, opacity: 0 });
+    let mybtn = gsap.utils.toArray('.tp-bounce');
     mybtn.forEach((btn) => {
-      let tp_delay_value = btn.getAttribute("data-delay") || 1;
+      let tp_delay_value = btn.getAttribute('data-delay') || 1;
       gsap.to(btn, {
         scrollTrigger: {
           trigger: btn.closest('.tp-bounce-trigger'),
-          start: "top center",
-          markers: false
+          start: 'top center',
+          markers: false,
         },
         duration: 1.5,
         delay: tp_delay_value,
-        ease: "bounce.out",
+        ease: 'bounce.out',
         y: 0,
         opacity: 1,
       });
     });
   }
 }
-

@@ -1,472 +1,434 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <title>Softivus — Engineering Digital Excellence</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&family=Lexend:wght@300;400;500;600;700&family=Fira+Code:wght@400;500;600&family=Satisfy&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
-        rel="stylesheet" />
-    <link rel="stylesheet" type="text/css"
-        href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/index.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&family=Lexend:wght@300;400;500;600;700&family=Fira+Code:wght@400;500;600&family=Satisfy&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/index.css" />
 
-    <link rel="stylesheet" type="text/css"
-        href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/bold/style.css" />
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/bold/style.css" />
 
     <!-- External Dependencies for AI Hero Section -->
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
-</head>
+  </head>
 
-<body>
+  <body>
     <include-header />
     <div id="smooth-wrapper">
-        <div id="smooth-content">
-            <!-- section:heroArea -->
-            <section class="ai-hero-area relative z-1 overflow-hidden">
-                <div class="w-full">
-                    <div class="ai-hero-video">
-                        <video loop="" muted="" autoplay="" playsinline="">
-                            <source src="https://html.aqlova.com/videos/agntix/agntix-video.mov" type="video/mp4">
-                        </video>
-                    </div>
-                    <div class="w-full px-4">
-                        <div class="flex flex-wrap items-center">
-                            <div class="xl:w-7/12 lg:w-1/2 md:w-1/2 w-full px-0">
-                                <div class="ai-hero-ptb">
-                                    <div class="ai-hero-title-box relative z-10">
-                                        <span class="ai-hero-subtitle" data-delay=".3">REDEFINING DIGITAL
-                                            PERFORMANCE</span>
-                                        <h4 class="ai-hero-title" data-delay=".5">
-                                            Building <br> <span class="hidden md:inline-block"><img
-                                                    src="assets/img/home-07/hero/hero-text-img.png" alt=""></span>
-                                            Products for Scale.
-                                        </h4>
-                                        <div class="" data-delay=".7">
-                                            <div class="animated-border-box">
-                                                <a class="tp-btn-gradient p-relative" href="portfolio-col-3.html">
-                                                    <span>
-                                                        <svg width="19" height="20" viewBox="0 0 19 20" fill="none"
-                                                            xmlns="http://www.w3.org/2000/svg">
-                                                            <path
-                                                                d="M15.5728 1.05275C15.4917 0.72789 15.1998 0.5 14.8649 0.5C14.5301 0.5 14.2382 0.72789 14.1569 1.05275C13.9343 1.94324 13.6187 2.53851 13.1935 2.96373C12.7683 3.38895 12.173 3.70456 11.2825 3.92719C10.9577 4.0084 10.7297 4.30029 10.7297 4.63514C10.7297 4.96998 10.9577 5.26187 11.2825 5.34308C12.173 5.56571 12.7683 5.88132 13.1935 6.30654C13.6187 6.73176 13.9343 7.32703 14.1569 8.21752C14.2382 8.5424 14.5301 8.77027 14.8649 8.77027C15.1998 8.77027 15.4917 8.5424 15.5728 8.21752C15.7955 7.32703 16.111 6.73176 16.5363 6.30654C16.9615 5.88132 17.5568 5.56571 18.4473 5.34308C18.7721 5.26187 19 4.96998 19 4.63514C19 4.30029 18.7721 4.0084 18.4473 3.92719C17.5568 3.70456 16.9615 3.38895 16.5363 2.96373C16.111 2.53851 15.7955 1.94324 15.5728 1.05275Z"
-                                                                fill="white" />
-                                                            <path
-                                                                d="M7.76195 5.94484C7.6808 5.61998 7.38891 5.39209 7.05402 5.39209C6.71921 5.39209 6.42732 5.61998 6.34611 5.94484C5.915 7.66931 5.28664 8.89006 4.3923 9.78438C3.49797 10.6787 2.27722 11.3071 0.552746 11.7382C0.22789 11.8195 0 12.1112 0 12.4461C0 12.781 0.22789 13.0728 0.552746 13.1541C2.27722 13.5852 3.49797 14.2135 4.3923 15.1079C5.28664 16.0023 5.915 17.223 6.34611 18.9475C6.42732 19.2723 6.71921 19.5002 7.05402 19.5002C7.38891 19.5002 7.6808 19.2723 7.76195 18.9475C8.19308 17.223 8.82142 16.0023 9.71578 15.1079C10.6101 14.2135 11.8309 13.5852 13.5553 13.1541C13.8802 13.0728 14.1081 12.781 14.1081 12.4461C14.1081 12.1112 13.8802 11.8195 13.5553 11.7382C11.8309 11.3071 10.6101 10.6787 9.71578 9.78438C8.82152 8.89006 8.19308 7.66931 7.76195 5.94484Z"
-                                                                fill="white" />
-                                                        </svg>
-                                                    </span>
-                                                    Explore our Work
-                                                </a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="xl:w-5/12 lg:w-1/2 md:w-1/2 w-full px-0">
-                                <div class="ai-hero-slider-main fix relative">
-                                    <div class="flex flex-wrap -mx-[6px]">
-                                        <div class="w-1/2 px-[6px]">
-                                            <div class="ai-hero-slider-wrap ai-hero-slider-1">
-                                                <!-- Dynamic Content -->
-                                            </div>
-                                        </div>
-                                        <div class="w-1/2 px-[6px]">
-                                            <div class="ai-hero-slider-wrap ai-hero-slider-2">
-                                                <!-- Dynamic Content -->
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
+      <div id="smooth-content">
+        <!-- section:heroArea -->
+        <section class="ai-hero-area relative z-1 overflow-hidden">
+          <div class="w-full">
+            <div class="ai-hero-video">
+              <video loop="" muted="" autoplay="" playsinline="">
+                <source src="https://html.aqlova.com/videos/agntix/agntix-video.mov" type="video/mp4" />
+              </video>
+            </div>
+            <div class="w-full px-4">
+              <div class="flex flex-wrap items-center">
+                <div class="xl:w-7/12 lg:w-1/2 md:w-1/2 w-full px-0">
+                  <div class="ai-hero-ptb">
+                    <div class="ai-hero-title-box relative z-10">
+                      <h3 class="ai-hero-subtitle" data-delay=".3">REDEFINING DIGITAL PERFORMANCE</h3>
+                      <h1 class="ai-hero-title" data-delay=".5">
+                        Building <br />
+                        <span class="hidden md:inline-block"><img src="assets/img/home-07/hero/hero-text-img.png" alt="" /></span>
+                        Products for Scale.
+                      </h1>
+                      <div class="" data-delay=".7">
+                        <div class="animated-border-box">
+                          <a class="tp-btn-gradient p-relative" href="portfolio-col-3.html">
+                            <span>
+                              <svg width="19" height="20" viewBox="0 0 19 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                  d="M15.5728 1.05275C15.4917 0.72789 15.1998 0.5 14.8649 0.5C14.5301 0.5 14.2382 0.72789 14.1569 1.05275C13.9343 1.94324 13.6187 2.53851 13.1935 2.96373C12.7683 3.38895 12.173 3.70456 11.2825 3.92719C10.9577 4.0084 10.7297 4.30029 10.7297 4.63514C10.7297 4.96998 10.9577 5.26187 11.2825 5.34308C12.173 5.56571 12.7683 5.88132 13.1935 6.30654C13.6187 6.73176 13.9343 7.32703 14.1569 8.21752C14.2382 8.5424 14.5301 8.77027 14.8649 8.77027C15.1998 8.77027 15.4917 8.5424 15.5728 8.21752C15.7955 7.32703 16.111 6.73176 16.5363 6.30654C16.9615 5.88132 17.5568 5.56571 18.4473 5.34308C18.7721 5.26187 19 4.96998 19 4.63514C19 4.30029 18.7721 4.0084 18.4473 3.92719C17.5568 3.70456 16.9615 3.38895 16.5363 2.96373C16.111 2.53851 15.7955 1.94324 15.5728 1.05275Z"
+                                  fill="white"
+                                />
+                                <path
+                                  d="M7.76195 5.94484C7.6808 5.61998 7.38891 5.39209 7.05402 5.39209C6.71921 5.39209 6.42732 5.61998 6.34611 5.94484C5.915 7.66931 5.28664 8.89006 4.3923 9.78438C3.49797 10.6787 2.27722 11.3071 0.552746 11.7382C0.22789 11.8195 0 12.1112 0 12.4461C0 12.781 0.22789 13.0728 0.552746 13.1541C2.27722 13.5852 3.49797 14.2135 4.3923 15.1079C5.28664 16.0023 5.915 17.223 6.34611 18.9475C6.42732 19.2723 6.71921 19.5002 7.05402 19.5002C7.38891 19.5002 7.6808 19.2723 7.76195 18.9475C8.19308 17.223 8.82142 16.0023 9.71578 15.1079C10.6101 14.2135 11.8309 13.5852 13.5553 13.1541C13.8802 13.0728 14.1081 12.781 14.1081 12.4461C14.1081 12.1112 13.8802 11.8195 13.5553 11.7382C11.8309 11.3071 10.6101 10.6787 9.71578 9.78438C8.82152 8.89006 8.19308 7.66931 7.76195 5.94484Z"
+                                  fill="white"
+                                />
+                              </svg>
+                            </span>
+                            Explore our Work
+                          </a>
                         </div>
+                      </div>
                     </div>
+                  </div>
                 </div>
-            </section>
-
-            <!-- section:brandarea -->
-            <section class="ai-brand-area py-16 bg-[#08041D]">
-                <div class="ai-brand-slider-wrap">
-                    <div class="swiper ai-brand-slider-active overflow-hidden">
-                        <div class="swiper-wrapper slide-transtion">
-                            <!-- Dynamic Brand Content -->
+                <div class="xl:w-5/12 lg:w-1/2 md:w-1/2 w-full px-0">
+                  <div class="ai-hero-slider-main fix relative">
+                    <div class="flex flex-wrap -mx-[6px]">
+                      <div class="w-1/2 px-[6px]">
+                        <div class="ai-hero-slider-wrap ai-hero-slider-1">
+                          <!-- Dynamic Content -->
                         </div>
+                      </div>
+                      <div class="w-1/2 px-[6px]">
+                        <div class="ai-hero-slider-wrap ai-hero-slider-2">
+                          <!-- Dynamic Content -->
+                        </div>
+                      </div>
                     </div>
+                  </div>
                 </div>
-            </section>
+              </div>
+            </div>
+          </div>
+        </section>
 
-            <!-- section:projectArea -->
-            <section class="crp-project-area tp-panel-pin-area pt-44 pb-60 bg-[#08041D]">
-                <div class="container mx-auto px-4 max-w-[1330px] ">
-                    <div class="flex flex-wrap -mx-4">
-                        <div class="xl:w-5/12 w-full px-4 mb-20 xl:mb-0">
-                            <div class="crp-project-title-box tp-panel-pin">
-                                <h4 class="font-teko text-[100px] lg:text-[150px] leading-[0.73] tracking-[-0.01em] font-semibold mb-12 tp_fade_anim text-white"
-                                    data-delay=".3">Our <br> recent <br> <span class="text-[#00FFC8]">projects</span>
-                                </h4>
-                                <div class="tp_fade_anim" data-delay=".5" data-fade-from="top" data-ease="bounce">
-                                    <div class="animated-border-box">
-                                        <a class="tp-btn-gradient ptb-20" href="allwork.html">
-                                            Explore All Projects
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="xl:w-7/12 w-full px-4">
-                            <div class="crp-project-right">
-                                <!-- Dynamic Project Items -->
-                            </div>
-                        </div>
+        <!-- section:brandarea -->
+        <section class="ai-brand-area py-16 bg-[#08041D]">
+          <div class="brand-marquee-container">
+            <div class="brand-marquee-track" id="brandMarqueeTrack">
+              <!-- Dynamic Brand Content -->
+            </div>
+          </div>
+        </section>
+
+        <!-- section:projectArea -->
+        <section class="crp-project-area tp-panel-pin-area pt-44 pb-60 bg-[#08041D]">
+          <div class="container mx-auto px-4 max-w-[1330px]">
+            <div class="flex flex-wrap -mx-4">
+              <div class="xl:w-5/12 w-full px-4 mb-20 xl:mb-0">
+                <div class="crp-project-title-box tp-panel-pin">
+                  <h2 class="font-teko text-[100px] lg:text-[150px] leading-[0.73] tracking-[-0.01em] font-semibold mb-12 tp_fade_anim text-white" data-delay=".3">
+                    Our <br />
+                    recent <br />
+                    <span class="text-[#00FFC8]">projects</span>
+                  </h2>
+                  <div class="tp_fade_anim" data-delay=".5" data-fade-from="top" data-ease="bounce">
+                    <div class="animated-border-box">
+                      <a class="tp-btn-gradient ptb-20" href="allwork.html"> Explore All Projects </a>
                     </div>
+                  </div>
                 </div>
-            </section>
-
-            <!-- section: featured projects -->
-            <section style="padding: 120px 0 60px; background: #08041D;">
-                <div style="max-width: 1320px; margin: 0 auto; padding: 0 24px;">
-
-                    <!-- Header Row -->
-                    <div
-                        style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 60px;">
-                        <div style="display: flex; align-items: center; gap: 8px;">
-                            <span
-                                style="width: 8px; height: 8px; background: #e84334; border-radius: 50%; display: inline-block;"></span>
-                            <span
-                                style="font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #fff;">Featured
-                                Projects</span>
-                        </div>
-                        <a href="allwork.html"
-                            style="display: inline-flex; align-items: center; gap: 10px; background: #e84334; color: #fff; font-size: 14px; font-weight: 600; padding: 12px 22px; border-radius: 50px; text-decoration: none; letter-spacing: 0.02em;">
-                            View all Works
-                            <svg width="10" height="10" viewBox="0 0 10 10" fill="none"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <path d="M1 9L9 1M9 1H1M9 1V9" stroke="white" stroke-width="1.5" stroke-linecap="round"
-                                    stroke-linejoin="round" />
-                            </svg>
-                        </a>
-                    </div>
-
-                    <!-- Two Column Grid -->
-                    <div class="grid grid-cols-2 gap-[40px] items-start">
-                        <!-- Left Column: Mixed orientation -->
-                        <div class="featured-project-left flex flex-col gap-[60px]">
-                            <!-- Dynamic Content -->
-                        </div>
-
-                        <!-- Right Column: Mixed orientation, offset down -->
-                        <div class="featured-project-right flex flex-col gap-[60px] mt-[200px]">
-                            <!-- Dynamic Content -->
-                        </div>
-                    </div>
+              </div>
+              <div class="xl:w-7/12 w-full px-4">
+                <div class="crp-project-right">
+                  <!-- Dynamic Project Items -->
                 </div>
-            </section>
+              </div>
+            </div>
+          </div>
+        </section>
 
-            <!-- sectiono: tech stack -->
-            <section class="proof" style="background: #08041D;">
-                <div class="proof-marquee" aria-hidden="true">
-                    <div class="proof-track proof-track--ltr">
-                        <!-- Set 1 -->
-                        <div class="proof-logo flex items-center gap-[12px]">
-                            <i class="ph ph-bold ph-code text-[26px]"></i>
-                            <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">HTML5</span>
-                        </div>
-                        <div class="proof-logo flex items-center gap-[12px]">
-                            <i class="ph ph-bold ph-layout text-[26px]"></i>
-                            <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">CSS3</span>
-                        </div>
-                        <div class="proof-logo flex items-center gap-[12px]">
-                            <i class="ph ph-bold ph-file-js text-[26px]"></i>
-                            <span
-                                class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Javascript</span>
-                        </div>
-                        <div class="proof-logo flex items-center gap-[12px]">
-                            <i class="ph ph-bold ph-file-ts text-[26px]"></i>
-                            <span
-                                class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">TypeScript</span>
-                        </div>
-                        <div class="proof-logo flex items-center gap-[12px]">
-                            <i class="ph ph-bold ph-atom text-[26px]"></i>
-                            <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">React</span>
-                        </div>
-                        <div class="proof-logo flex items-center gap-[12px]">
-                            <i class="ph ph-bold ph-nut text-[26px]"></i>
-                            <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Node.js</span>
-                        </div>
+        <!-- section: featured projects -->
+        <section style="padding: 120px 0 60px; background: #08041d">
+          <div style="max-width: 1320px; margin: 0 auto; padding: 0 24px">
+            <!-- Header Row -->
+            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 60px">
+              <div style="display: flex; align-items: center; gap: 8px">
+                <span style="width: 8px; height: 8px; background: #e84334; border-radius: 50%; display: inline-block"></span>
+                <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #fff">Featured Projects</span>
+              </div>
+              <a href="allwork.html" style="display: inline-flex; align-items: center; gap: 10px; background: #e84334; color: #fff; font-size: 14px; font-weight: 600; padding: 12px 22px; border-radius: 50px; text-decoration: none; letter-spacing: 0.02em">
+                View all Works
+                <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M1 9L9 1M9 1H1M9 1V9" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
 
-                        <!-- Set 2 (duplicate for seamless loop) -->
-                        <div class="proof-logo flex items-center gap-[12px]" aria-hidden="true">
-                            <i class="ph ph-bold ph-code text-[26px]"></i>
-                            <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">HTML5</span>
-                        </div>
-                        <div class="proof-logo flex items-center gap-[12px]" aria-hidden="true">
-                            <i class="ph ph-bold ph-layout text-[26px]"></i>
-                            <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">CSS3</span>
-                        </div>
-                        <div class="proof-logo flex items-center gap-[12px]" aria-hidden="true">
-                            <i class="ph ph-bold ph-file-js text-[26px]"></i>
-                            <span
-                                class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Javascript</span>
-                        </div>
-                        <div class="proof-logo flex items-center gap-[12px]" aria-hidden="true">
-                            <i class="ph ph-bold ph-file-ts text-[26px]"></i>
-                            <span
-                                class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">TypeScript</span>
-                        </div>
-                        <div class="proof-logo flex items-center gap-[12px]" aria-hidden="true">
-                            <i class="ph ph-bold ph-atom text-[26px]"></i>
-                            <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">React</span>
-                        </div>
-                        <div class="proof-logo flex items-center gap-[12px]" aria-hidden="true">
-                            <i class="ph ph-bold ph-nut text-[26px]"></i>
-                            <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Node.js</span>
-                        </div>
-                    </div>
-                    <div class="proof-fade proof-fade--l"></div>
-                    <div class="proof-fade proof-fade--r"></div>
+            <!-- Two Column Grid -->
+            <div class="grid grid-cols-2 gap-[40px] items-start">
+              <!-- Left Column: Mixed orientation -->
+              <div class="featured-project-left flex flex-col gap-[60px]">
+                <!-- Dynamic Content -->
+              </div>
+
+              <!-- Right Column: Mixed orientation, offset down -->
+              <div class="featured-project-right flex flex-col gap-[60px] mt-[200px]">
+                <!-- Dynamic Content -->
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- sectiono: tech stack -->
+        <section class="proof" style="background: #08041d">
+          <div class="proof-marquee" aria-hidden="true">
+            <div class="proof-track proof-track--ltr">
+              <!-- Set 1 -->
+              <div class="proof-logo flex items-center gap-[12px]">
+                <i class="ph ph-bold ph-code text-[26px]"></i>
+                <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">HTML5</span>
+              </div>
+              <div class="proof-logo flex items-center gap-[12px]">
+                <i class="ph ph-bold ph-layout text-[26px]"></i>
+                <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">CSS3</span>
+              </div>
+              <div class="proof-logo flex items-center gap-[12px]">
+                <i class="ph ph-bold ph-file-js text-[26px]"></i>
+                <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Javascript</span>
+              </div>
+              <div class="proof-logo flex items-center gap-[12px]">
+                <i class="ph ph-bold ph-file-ts text-[26px]"></i>
+                <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">TypeScript</span>
+              </div>
+              <div class="proof-logo flex items-center gap-[12px]">
+                <i class="ph ph-bold ph-atom text-[26px]"></i>
+                <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">React</span>
+              </div>
+              <div class="proof-logo flex items-center gap-[12px]">
+                <i class="ph ph-bold ph-nut text-[26px]"></i>
+                <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Node.js</span>
+              </div>
+
+              <!-- Set 2 (duplicate for seamless loop) -->
+              <div class="proof-logo flex items-center gap-[12px]" aria-hidden="true">
+                <i class="ph ph-bold ph-code text-[26px]"></i>
+                <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">HTML5</span>
+              </div>
+              <div class="proof-logo flex items-center gap-[12px]" aria-hidden="true">
+                <i class="ph ph-bold ph-layout text-[26px]"></i>
+                <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">CSS3</span>
+              </div>
+              <div class="proof-logo flex items-center gap-[12px]" aria-hidden="true">
+                <i class="ph ph-bold ph-file-js text-[26px]"></i>
+                <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Javascript</span>
+              </div>
+              <div class="proof-logo flex items-center gap-[12px]" aria-hidden="true">
+                <i class="ph ph-bold ph-file-ts text-[26px]"></i>
+                <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">TypeScript</span>
+              </div>
+              <div class="proof-logo flex items-center gap-[12px]" aria-hidden="true">
+                <i class="ph ph-bold ph-atom text-[26px]"></i>
+                <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">React</span>
+              </div>
+              <div class="proof-logo flex items-center gap-[12px]" aria-hidden="true">
+                <i class="ph ph-bold ph-nut text-[26px]"></i>
+                <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Node.js</span>
+              </div>
+            </div>
+            <div class="proof-fade proof-fade--l"></div>
+            <div class="proof-fade proof-fade--r"></div>
+          </div>
+
+          <div class="proof-sep" aria-hidden="true"></div>
+
+          <div class="proof-marquee" aria-hidden="true">
+            <div class="proof-track proof-track--rtl">
+              <!-- Set 1 -->
+              <div class="proof-logo flex items-center gap-[12px]">
+                <i class="ph ph-bold ph-figma-logo text-[26px]"></i>
+                <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Figma</span>
+              </div>
+              <div class="proof-logo flex items-center gap-[12px]">
+                <i class="ph ph-bold ph-wind text-[26px]"></i>
+                <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Tailwind</span>
+              </div>
+              <div class="proof-logo flex items-center gap-[12px]">
+                <i class="ph ph-bold ph-git-branch text-[26px]"></i>
+                <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Git</span>
+              </div>
+              <div class="proof-logo flex items-center gap-[12px]">
+                <i class="ph ph-bold ph-github-logo text-[26px]"></i>
+                <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">GitHub</span>
+              </div>
+              <div class="proof-logo flex items-center gap-[12px]">
+                <i class="ph ph-bold ph-terminal-window text-[26px]"></i>
+                <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Terminal</span>
+              </div>
+              <div class="proof-logo flex items-center gap-[12px]">
+                <i class="ph ph-bold ph-lightning text-[26px]"></i>
+                <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Vite/V12</span>
+              </div>
+
+              <!-- Set 2 (duplicate for seamless loop) -->
+              <div class="proof-logo flex items-center gap-[12px]" aria-hidden="true">
+                <i class="ph ph-bold ph-figma-logo text-[26px]"></i>
+                <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Figma</span>
+              </div>
+              <div class="proof-logo flex items-center gap-[12px]" aria-hidden="true">
+                <i class="ph ph-bold ph-wind text-[26px]"></i>
+                <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Tailwind</span>
+              </div>
+              <div class="proof-logo flex items-center gap-[12px]" aria-hidden="true">
+                <i class="ph ph-bold ph-git-branch text-[26px]"></i>
+                <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Git</span>
+              </div>
+              <div class="proof-logo flex items-center gap-[12px]" aria-hidden="true">
+                <i class="ph ph-bold ph-github-logo text-[26px]"></i>
+                <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">GitHub</span>
+              </div>
+              <div class="proof-logo flex items-center gap-[12px]" aria-hidden="true">
+                <i class="ph ph-bold ph-terminal-window text-[26px]"></i>
+                <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Terminal</span>
+              </div>
+              <div class="proof-logo flex items-center gap-[12px]" aria-hidden="true">
+                <i class="ph ph-bold ph-lightning text-[26px]"></i>
+                <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Vite/V12</span>
+              </div>
+            </div>
+            <div class="proof-fade proof-fade--l"></div>
+            <div class="proof-fade proof-fade--r"></div>
+          </div>
+        </section>
+
+        <!-- section: cta area -->
+        <section class="sw-award-area" style="background: #08041d">
+          <div class="sw-award-inner">
+            <!-- Header -->
+            <div class="sw-award-header">
+              <div class="sw-award-header-left">
+                <span class="sw-section-sub">// AWARDS &amp; ACHIEVEMENT</span>
+              </div>
+              <div class="sw-award-header-right">
+                <h3 class="sw-award-title">We are excited for our work and how it positively impacts clients. With <span>over 12 years of experience.</span></h3>
+              </div>
+            </div>
+            <!-- Body -->
+            <div class="sw-award-body">
+              <!-- Left: image stack -->
+              <div class="sw-award-thumb-col">
+                <div class="sw-award-list-thumb-wrap tp_fade_anim" data-delay=".3">
+                  <div id="sw-award-thumb" class="show-1">
+                    <img class="sw-award-img sw-img-1" src="assets/img/work/award-1.png" alt="Award 1" />
+                    <img class="sw-award-img sw-img-2" src="assets/img/work/award-2.png" alt="Award 2" />
+                    <img class="sw-award-img sw-img-3" src="assets/img/work/award-3.png" alt="Award 3" />
+                    <img class="sw-award-img sw-img-4" src="assets/img/work/award-4.png" alt="Award 4" />
+                    <img class="sw-award-img sw-img-5" src="assets/img/work/award-5.png" alt="Award 5" />
+                    <div class="sw-award-thumb-shape shape-1 current"></div>
+                    <div class="sw-award-thumb-shape shape-2"></div>
+                    <div class="sw-award-thumb-shape shape-3"></div>
+                    <div class="sw-award-thumb-shape shape-4"></div>
+                    <div class="sw-award-thumb-shape shape-5"></div>
+                  </div>
                 </div>
-
-                <div class="proof-sep" aria-hidden="true"></div>
-
-                <div class="proof-marquee" aria-hidden="true">
-                    <div class="proof-track proof-track--rtl">
-                        <!-- Set 1 -->
-                        <div class="proof-logo flex items-center gap-[12px]">
-                            <i class="ph ph-bold ph-figma-logo text-[26px]"></i>
-                            <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Figma</span>
-                        </div>
-                        <div class="proof-logo flex items-center gap-[12px]">
-                            <i class="ph ph-bold ph-wind text-[26px]"></i>
-                            <span
-                                class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Tailwind</span>
-                        </div>
-                        <div class="proof-logo flex items-center gap-[12px]">
-                            <i class="ph ph-bold ph-git-branch text-[26px]"></i>
-                            <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Git</span>
-                        </div>
-                        <div class="proof-logo flex items-center gap-[12px]">
-                            <i class="ph ph-bold ph-github-logo text-[26px]"></i>
-                            <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">GitHub</span>
-                        </div>
-                        <div class="proof-logo flex items-center gap-[12px]">
-                            <i class="ph ph-bold ph-terminal-window text-[26px]"></i>
-                            <span
-                                class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Terminal</span>
-                        </div>
-                        <div class="proof-logo flex items-center gap-[12px]">
-                            <i class="ph ph-bold ph-lightning text-[26px]"></i>
-                            <span
-                                class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Vite/V12</span>
-                        </div>
-
-                        <!-- Set 2 (duplicate for seamless loop) -->
-                        <div class="proof-logo flex items-center gap-[12px]" aria-hidden="true">
-                            <i class="ph ph-bold ph-figma-logo text-[26px]"></i>
-                            <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Figma</span>
-                        </div>
-                        <div class="proof-logo flex items-center gap-[12px]" aria-hidden="true">
-                            <i class="ph ph-bold ph-wind text-[26px]"></i>
-                            <span
-                                class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Tailwind</span>
-                        </div>
-                        <div class="proof-logo flex items-center gap-[12px]" aria-hidden="true">
-                            <i class="ph ph-bold ph-git-branch text-[26px]"></i>
-                            <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Git</span>
-                        </div>
-                        <div class="proof-logo flex items-center gap-[12px]" aria-hidden="true">
-                            <i class="ph ph-bold ph-github-logo text-[26px]"></i>
-                            <span class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">GitHub</span>
-                        </div>
-                        <div class="proof-logo flex items-center gap-[12px]" aria-hidden="true">
-                            <i class="ph ph-bold ph-terminal-window text-[26px]"></i>
-                            <span
-                                class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Terminal</span>
-                        </div>
-                        <div class="proof-logo flex items-center gap-[12px]" aria-hidden="true">
-                            <i class="ph ph-bold ph-lightning text-[26px]"></i>
-                            <span
-                                class="font-mono text-[13px] tracking-[0.05em] font-semibold uppercase">Vite/V12</span>
-                        </div>
+              </div>
+              <!-- Right: award list -->
+              <div class="sw-award-list-col">
+                <div class="sw-award-wrapper">
+                  <div class="sw-award-item active sw_fade_anim" rel="show-1" data-delay=".3">
+                    <div class="sw-award-item-inner">
+                      <div class="sw-award-item-left">
+                        <span class="sw-award-num">01.</span>
+                        <span class="sw-award-name">BDM Design Awards</span>
+                      </div>
+                      <div class="sw-award-item-right">
+                        <span class="sw-award-date">Feb 15, 2025</span>
+                      </div>
                     </div>
-                    <div class="proof-fade proof-fade--l"></div>
-                    <div class="proof-fade proof-fade--r"></div>
+                  </div>
+                  <div class="sw-award-item sw_fade_anim" rel="show-2" data-delay=".3">
+                    <div class="sw-award-item-inner">
+                      <div class="sw-award-item-left">
+                        <span class="sw-award-num">02.</span>
+                        <span class="sw-award-name">Creative Mind Design Awards</span>
+                      </div>
+                      <div class="sw-award-item-right">
+                        <span class="sw-award-date">Mar 10, 2025</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="sw-award-item sw_fade_anim" rel="show-3" data-delay=".3">
+                    <div class="sw-award-item-inner">
+                      <div class="sw-award-item-left">
+                        <span class="sw-award-num">03.</span>
+                        <span class="sw-award-name">The New Creative UI Website Awards</span>
+                      </div>
+                      <div class="sw-award-item-right">
+                        <span class="sw-award-date">Apr 22, 2025</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="sw-award-item sw_fade_anim" rel="show-4" data-delay=".3">
+                    <div class="sw-award-item-inner">
+                      <div class="sw-award-item-left">
+                        <span class="sw-award-num">04.</span>
+                        <span class="sw-award-name">FDM Most Creative UI/UX</span>
+                      </div>
+                      <div class="sw-award-item-right">
+                        <span class="sw-award-date">Jun 05, 2025</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="sw-award-item sw_fade_anim" rel="show-5" data-delay=".3">
+                    <div class="sw-award-item-inner">
+                      <div class="sw-award-item-left">
+                        <span class="sw-award-num">05.</span>
+                        <span class="sw-award-name">UI/UX Design Awards</span>
+                      </div>
+                      <div class="sw-award-item-right">
+                        <span class="sw-award-date">Aug 18, 2025</span>
+                      </div>
+                    </div>
+                  </div>
                 </div>
-            </section>
+              </div>
+            </div>
+          </div>
+        </section>
 
-            <!-- section: cta area -->
-            <section class="sw-award-area" style="background: #08041D;">
-                <div class="sw-award-inner">
-                    <!-- Header -->
-                    <div class="sw-award-header">
-                        <div class="sw-award-header-left">
-                            <span class="sw-section-sub">// AWARDS &amp; ACHIEVEMENT</span>
-                        </div>
-                        <div class="sw-award-header-right">
-                            <h4 class="sw-award-title">We are excited for our work and how it
-                                positively impacts clients. With <span>over 12
-                                    years of experience.</span></h4>
-                        </div>
-                    </div>
-                    <!-- Body -->
-                    <div class="sw-award-body">
-                        <!-- Left: image stack -->
-                        <div class="sw-award-thumb-col">
-                            <div class="sw-award-list-thumb-wrap tp_fade_anim" data-delay=".3">
-                                <div id="sw-award-thumb" class="show-1">
-                                    <img class="sw-award-img sw-img-1" src="assets/img/work/award-1.png" alt="Award 1">
-                                    <img class="sw-award-img sw-img-2" src="assets/img/work/award-2.png" alt="Award 2">
-                                    <img class="sw-award-img sw-img-3" src="assets/img/work/award-3.png" alt="Award 3">
-                                    <img class="sw-award-img sw-img-4" src="assets/img/work/award-4.png" alt="Award 4">
-                                    <img class="sw-award-img sw-img-5" src="assets/img/work/award-5.png" alt="Award 5">
-                                    <div class="sw-award-thumb-shape shape-1 current"></div>
-                                    <div class="sw-award-thumb-shape shape-2"></div>
-                                    <div class="sw-award-thumb-shape shape-3"></div>
-                                    <div class="sw-award-thumb-shape shape-4"></div>
-                                    <div class="sw-award-thumb-shape shape-5"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- Right: award list -->
-                        <div class="sw-award-list-col">
-                            <div class="sw-award-wrapper">
-                                <div class="sw-award-item active sw_fade_anim" rel="show-1" data-delay=".3">
-                                    <div class="sw-award-item-inner">
-                                        <div class="sw-award-item-left">
-                                            <span class="sw-award-num">01.</span>
-                                            <span class="sw-award-name">BDM Design Awards</span>
-                                        </div>
-                                        <div class="sw-award-item-right">
-                                            <span class="sw-award-date">Feb 15, 2025</span>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="sw-award-item sw_fade_anim" rel="show-2" data-delay=".3">
-                                    <div class="sw-award-item-inner">
-                                        <div class="sw-award-item-left">
-                                            <span class="sw-award-num">02.</span>
-                                            <span class="sw-award-name">Creative Mind Design Awards</span>
-                                        </div>
-                                        <div class="sw-award-item-right">
-                                            <span class="sw-award-date">Mar 10, 2025</span>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="sw-award-item sw_fade_anim" rel="show-3" data-delay=".3">
-                                    <div class="sw-award-item-inner">
-                                        <div class="sw-award-item-left">
-                                            <span class="sw-award-num">03.</span>
-                                            <span class="sw-award-name">The New Creative UI Website Awards</span>
-                                        </div>
-                                        <div class="sw-award-item-right">
-                                            <span class="sw-award-date">Apr 22, 2025</span>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="sw-award-item sw_fade_anim" rel="show-4" data-delay=".3">
-                                    <div class="sw-award-item-inner">
-                                        <div class="sw-award-item-left">
-                                            <span class="sw-award-num">04.</span>
-                                            <span class="sw-award-name">FDM Most Creative UI/UX</span>
-                                        </div>
-                                        <div class="sw-award-item-right">
-                                            <span class="sw-award-date">Jun 05, 2025</span>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="sw-award-item sw_fade_anim" rel="show-5" data-delay=".3">
-                                    <div class="sw-award-item-inner">
-                                        <div class="sw-award-item-left">
-                                            <span class="sw-award-num">05.</span>
-                                            <span class="sw-award-name">UI/UX Design Awards</span>
-                                        </div>
-                                        <div class="sw-award-item-right">
-                                            <span class="sw-award-date">Aug 18, 2025</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+        <!-- section: why choose us -->
+        <section class="sw-choose-area p-relative tp-bounce-trigger st-choose-bg pb-160" style="background: #08041d">
+          <div class="sw-choose-inner container container-1320">
+            <div class="row">
+              <div class="col-lg-12">
+                <div class="sw-choose-heading mb-80">
+                  <span class="sw-section-sub tp_fade_anim" data-delay=".3">// WHY CHOOSE US</span>
+                  <h3 class="sw-choose-title tp_fade_anim" data-delay=".5">
+                    WHY SHOULD YOU <br />
+                    <span class="sw-choose-title-playfair">CHOOOSE US</span>
+                  </h3>
                 </div>
-            </section>
+              </div>
+            </div>
 
-            <!-- section: why choose us -->
-            <section class="sw-choose-area p-relative tp-bounce-trigger st-choose-bg pb-160"
-                style="background: #08041D;">
-                <div class="sw-choose-inner container container-1320">
-                    <div class="row">
-                        <div class="col-lg-12">
-                            <div class="sw-choose-heading mb-80">
-                                <span class="sw-section-sub tp_fade_anim" data-delay=".3">// WHY CHOOSE US</span>
-                                <h3 class="sw-choose-title tp_fade_anim" data-delay=".5">WHY SHOULD YOU <br>
-                                    <span class="sw-choose-title-playfair">CHOOOSE US</span>
-                                </h3>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Middle Row: 3 columns with custom-like grid -->
-                    <div class="sw-context-row mb-100">
-                        <div class="sw-context-btn">
-                            <div class="sw-choose-btn-wrap tp_fade_anim" data-delay=".3">
-                                <a class="sw-choose-btn" href="services.html">
-                                    KNOW MORE
-                                    <span>
-                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
-                                            viewBox="0 0 14 14" fill="none">
-                                            <path d="M1 7H13" stroke="currentColor" stroke-width="1.5"
-                                                stroke-linecap="round" stroke-linejoin="round" />
-                                            <path d="M7 1L13 7L7 13" stroke="currentColor" stroke-width="1.5"
-                                                stroke-linecap="round" stroke-linejoin="round" />
-                                        </svg>
-                                    </span>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="sw-context-list">
-                            <div class="sw-choose-list tp_fade_anim" data-delay=".5">
-                                <ul>
-                                    <li>+ Web interaction design</li>
-                                    <li>+ Seamless Integration</li>
-                                    <li>+ Generation Technology</li>
-                                    <li>+ Facility Approach</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="sw-context-desc">
-                            <div class="sw-choose-desc tp_fade_anim" data-delay=".7">
-                                <p>Choosing the right marketing agency can make a big
-                                    difference. With so many options available, it’s essential
-                                    to find an agency that understands the unique needs
-                                    of new businesses. This article highlights some of
-                                    the top startup marketing agencies that can help your
-                                    business grow and succeed.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Bottom Row: Image with shapes at both corners -->
-                    <div class="sw-choose-bottom p-relative">
-                        <div class="sw-choose-shape sw-choose-shape-left tp-bounce">
-                            <img src="assets/img/work/choose-shape.png" alt="">
-                        </div>
-                        <div class="sw-choose-thumb">
-                            <img data-speed=".8" src="assets/img/work/choose-thumb.jpg" alt="">
-                        </div>
-                    </div>
+            <!-- Middle Row: 3 columns with custom-like grid -->
+            <div class="sw-context-row mb-100">
+              <div class="sw-context-btn">
+                <div class="sw-choose-btn-wrap tp_fade_anim" data-delay=".3">
+                  <a class="sw-choose-btn" href="services.html">
+                    KNOW MORE
+                    <span>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14" fill="none">
+                        <path d="M1 7H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M7 1L13 7L7 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </span>
+                  </a>
                 </div>
-            </section>
-            <include-footer />
-        </div>
+              </div>
+              <div class="sw-context-list">
+                <div class="sw-choose-list tp_fade_anim" data-delay=".5">
+                  <ul>
+                    <li>+ Web interaction design</li>
+                    <li>+ Seamless Integration</li>
+                    <li>+ Generation Technology</li>
+                    <li>+ Facility Approach</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="sw-context-desc">
+                <div class="sw-choose-desc tp_fade_anim" data-delay=".7">
+                  <p>Choosing the right marketing agency can make a big difference. With so many options available, it’s essential to find an agency that understands the unique needs of new businesses. This article highlights some of the top startup marketing agencies that can help your business grow and succeed.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bottom Row: Image with shapes at both corners -->
+            <div class="sw-choose-bottom p-relative">
+              <div class="sw-choose-shape sw-choose-shape-left tp-bounce">
+                <img src="assets/img/work/choose-shape.png" alt="" />
+              </div>
+              <div class="sw-choose-thumb">
+                <img data-speed=".8" src="assets/img/work/choose-thumb.jpg" alt="" />
+              </div>
+            </div>
+          </div>
+        </section>
+        <include-footer />
+      </div>
     </div>
 
-
-
     <!-- GSAP scripts are now bundled via npm -->
-</body>
-
+  </body>
 </html>

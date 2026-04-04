@@ -105,6 +105,10 @@
 .ai-hero-slider-main {
   height: 950px;
   margin-left: 95px;
+  overflow: hidden;
+  /* Using mask-image for a perfect, hard-edged clip at the boundaries */
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 15%, black 85%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, black 15%, black 85%, transparent 100%);
 }
 
 @media only screen and (min-width: 1400px) and (max-width: 1599px) {
@@ -138,16 +142,6 @@
     height: 400px;
     margin-left: 0;
   }
-}
-
-.ai-hero-slider-main::after {
-  position: absolute;
-  content: "";
-  top: -3px;
-  left: 0;
-  width: 100%;
-  height: 101%;
-  background: linear-gradient(180deg, rgb(8, 4, 29) 1.05%, rgba(8, 4, 29, 0) 24.26%, rgba(8, 4, 29, 0) 68.54%, rgb(8, 4, 29) 98.06%);
 }
 
 .ai-hero-slider-item {
@@ -237,13 +231,36 @@
 .ai-brand-item {
   padding: 14px 20px;
   border-radius: 10px;
-  display: inline-block;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
   background-color: #201C35;
 }
 
-.ai-brand-slider-active .slide-transtion {
-  -webkit-transition-timing-function: linear !important;
-  transition-timing-function: linear !important;
+/* Brand Marquee Styles */
+.brand-marquee-container {
+  overflow: hidden;
+  padding: 20px 0;
+  position: relative;
+  width: 100%;
+}
+
+.brand-marquee-track {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  width: max-content;
+  animation: brand-marquee-scroll 30s linear infinite;
+  will-change: transform;
+}
+
+@keyframes brand-marquee-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.brand-marquee-track:hover {
+  animation-play-state: paused;
 }
 
 .ai-brand-slider-active .swiper-slide {
@@ -259,6 +276,10 @@
   position: relative;
   z-index: 10;
   will-change: transform;
+  height: 650px; /* Fixed height for consistent stacking */
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
 }
 
 .crp-project-meta {
@@ -335,10 +356,17 @@
 
 .crp-project-title-sm {
   font-weight: 500;
-  font-size: 54px;
-  line-height: 0.93;
+  font-size: 48px;
+  line-height: 1.1;
   color: var(--text, #E6F1FF);
   font-family: var(--font-teko, 'Teko');
+  /* 3-line clamping with ellipsis */
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: calc(48px * 1.1 * 3); /* Reserves space for exactly 3 lines */
 }
 
 @media only screen and (min-width: 1200px) and (max-width: 1399px) {
@@ -354,6 +382,12 @@
 
   .crp-project-title-sm br {
     display: none;
+  }
+}
+
+@media (max-width: 991px) {
+  .crp-project-item {
+    min-height: auto;
   }
 }
 

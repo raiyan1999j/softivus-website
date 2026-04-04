@@ -1,1382 +1,1295 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Softivus — Engineering Digital Excellence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&family=Lexend:wght@300;400;500;600;700&family=Fira+Code:wght@400;500;600&family=Satisfy&family=Teko:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  </head>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-  <title>Softivus — Engineering Digital Excellence</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&family=Lexend:wght@300;400;500;600;700&family=Fira+Code:wght@400;500;600&family=Satisfy&family=Teko:wght@300;400;500;600;700&display=swap"
-    rel="stylesheet" />
-  <link rel="stylesheet" type="text/css"
-    href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
-</head>
+  <body>
+    <include-header />
 
-<body>
-  <include-header />
+    <!-- ═══ FLOATING VIDEO WIDGET ═══ -->
+    <div class="video-widget" id="videoWidget" role="region" aria-label="Introduction video">
+      <!-- Video Card (independent) -->
+      <div class="view-video-card" id="vwVidCard">
+        <div class="view-video-inner">
+          <video class="view-video view-preview" id="viewVideo" autoplay muted loop playsinline preload="metadata">
+            <source src="assets/resources/floating%20widget/widget.mp4" type="video/mp4" />
+          </video>
+          <video class="view-video view-full" id="vwFullVideo" loop playsinline preload="none">
+            <source src="assets/resources/floating%20widget/scale%20and%20play%20video%20.mp4" type="video/mp4" />
+          </video>
 
-  <!-- ═══ FLOATING VIDEO WIDGET ═══ -->
-  <div class="video-widget" id="videoWidget" role="region" aria-label="Introduction video">
-    <!-- Video Card (independent) -->
-    <div class="view-video-card" id="vwVidCard">
-      <div class="view-video-inner">
-        <video class="view-video view-preview" id="viewVideo" autoplay muted loop playsinline preload="metadata">
-          <source src="assets/resources/floating%20widget/widget.mp4" type="video/mp4">
-        </video>
-        <video class="view-video view-full" id="vwFullVideo" loop playsinline preload="none">
-          <source src="assets/resources/floating%20widget/scale%20and%20play%20video%20.mp4" type="video/mp4">
-        </video>
-
-        <div class="view-control">
-          <button class="view-mute" id="vwMute" aria-label="Toggle mute">
-            <i class="ph ph-speaker-high"></i>
-          </button>
-          <button class="view-close" id="vwClose" aria-label="Close video">
-            <i class="ph ph-x"></i>
-          </button>
-        </div>
-        <div class="view-caption" aria-hidden="true">
-          Building <span class="view-caption-headline">outstanding</span> digital products
+          <div class="view-control">
+            <button class="view-mute" id="vwMute" aria-label="Toggle mute">
+              <i class="ph ph-speaker-high"></i>
+            </button>
+            <button class="view-close" id="vwClose" aria-label="Close video">
+              <i class="ph ph-x"></i>
+            </button>
+          </div>
+          <div class="view-caption" aria-hidden="true">Building <span class="view-caption-headline">outstanding</span> digital products</div>
         </div>
       </div>
+      <!-- Info Card (independent) -->
+      <div class="view-info-card">
+        <div class="view-role">Chief Technology Officer</div>
+        <div class="view-name">Shahidul</div>
+        <a href="#contact" class="view-link">
+          Let's talk
+          <span class="view-link-dot" aria-hidden="true"></span>
+        </a>
+      </div>
     </div>
-    <!-- Info Card (independent) -->
-    <div class="view-info-card">
-      <div class="view-role">Chief Technology Officer</div>
-      <div class="view-name">Shahidul</div>
-      <a href="#contact" class="view-link">
-        Let's talk
-        <span class="view-link-dot" aria-hidden="true"></span>
-      </a>
-    </div>
-  </div>
 
-  <div id="smooth-wrapper">
-    <div id="smooth-content">
+    <div id="smooth-wrapper">
+      <div id="smooth-content">
+        <!-- ═══ HERO ═══ -->
+        <section class="hero" aria-label="Softivus — Engineering Digital Excellence">
+          <!-- Hero Background Video -->
+          <video class="hero-video" id="heroVideo" autoplay muted loop playsinline aria-hidden="true">
+            <source src="assets/resources/herovideo.mp4" type="video/mp4" />
+          </video>
+          <div class="hero-video-overlay" aria-hidden="true"></div>
 
-      <!-- ═══ HERO ═══ -->
-      <section class="hero" aria-label="Softivus — Engineering Digital Excellence">
-        <!-- Hero Background Video -->
-        <video class="hero-video" id="heroVideo" autoplay muted loop playsinline aria-hidden="true">
-          <source src="assets/resources/herovideo.mp4" type="video/mp4">
-        </video>
-        <div class="hero-video-overlay" aria-hidden="true"></div>
+          <!-- Main Content -->
+          <div class="hero-main" id="hero-main">
+            <!-- Status badge -->
+            <div class="hero-badge" role="status" aria-label="System online">
+              <span class="hero-badge-dot" aria-hidden="true"></span>
+              System Online
+            </div>
 
-        <!-- Main Content -->
-        <div class="hero-main" id="hero-main">
-
-          <!-- Status badge -->
-          <div class="hero-badge" role="status" aria-label="System online">
-            <span class="hero-badge-dot" aria-hidden="true"></span>
-            System Online
-          </div>
-
-          <div class="hero-title-wrap" data-text="DIGITAL PRODUCTS THAT SCALE">
-            <h1 class="hero-title" aria-label="Digital Products That Scale">
-              <span aria-hidden="true">Digital Products</span><br aria-hidden="true" />
-              <span aria-hidden="true">That </span><span class="hero-morph-container" aria-hidden="true">
-                <span class="hero-morph" id="morphW" role="presentation">
-                  Scale
+            <div class="hero-title-wrap" data-text="DIGITAL PRODUCTS THAT SCALE">
+              <h1 class="hero-title" aria-label="Digital Products That Scale">
+                <span aria-hidden="true">Digital Products</span><br aria-hidden="true" />
+                <span aria-hidden="true">That </span
+                ><span class="hero-morph-container" aria-hidden="true">
+                  <span class="hero-morph" id="morphW" role="presentation"> Scale </span>
                 </span>
-              </span>
-            </h1>
-            <span class="sr-only" id="morphAnnounce" aria-live="polite">Scale</span>
-          </div>
-
-          <p class="hero-sub">
-            From enterprise web apps to high&#8209;converting platforms — we partner with <strong>ambitious
-              brands</strong> to build, launch, and scale with precision engineering.
-          </p>
-
-          <div class="hero-btn">
-            <a href="#contact" class="hb hb-main">
-              Book a Strategy Call
-              <i class="ph ph-arrow-right" aria-hidden="true"></i>
-            </a>
-            <a href="#work" class="hb hb-out">View Our Work</a>
-          </div>
-
-          <div class="hero-trust">
-            <div class="h-avatars" aria-hidden="true">
-              <img class="h-av" src="assets/resources/avatar/a1.webp" alt="" loading="eager" />
-              <img class="h-av" src="assets/resources/avatar/a2.webp" alt="" loading="eager" />
-              <img class="h-av" src="assets/resources/avatar/a3.webp" alt="" loading="eager" />
-              <img class="h-av" src="assets/resources/avatar/a4.webp" alt="" loading="eager" />
-              <span class="h-av h-av-count">+1K</span>
+              </h1>
+              <span class="sr-only" id="morphAnnounce" aria-live="polite">Scale</span>
             </div>
-            <div class="hero-trust-txt"><b>1,300+</b> clients across <b>40+</b> countries</div>
+
+            <p class="hero-sub">From enterprise web apps to high&#8209;converting platforms — we partner with <strong>ambitious brands</strong> to build, launch, and scale with precision engineering.</p>
+
+            <div class="hero-btn">
+              <a href="#contact" class="hb hb-main">
+                Book a Strategy Call
+                <i class="ph ph-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a href="#work" class="hb hb-out">View Our Work</a>
+            </div>
+
+            <div class="hero-trust">
+              <div class="h-avatars" aria-hidden="true">
+                <img class="h-av" src="assets/resources/avatar/a1.webp" alt="" loading="eager" />
+                <img class="h-av" src="assets/resources/avatar/a2.webp" alt="" loading="eager" />
+                <img class="h-av" src="assets/resources/avatar/a3.webp" alt="" loading="eager" />
+                <img class="h-av" src="assets/resources/avatar/a4.webp" alt="" loading="eager" />
+                <span class="h-av h-av-count">+1K</span>
+              </div>
+              <div class="hero-trust-txt"><b>1,300+</b> clients across <b>40+</b> countries</div>
+            </div>
+
+            <!-- FIX #7: Scroll indicator -->
+            <div class="scroll-cue" aria-hidden="true">
+              <div class="scroll-cue-line"></div>
+              <span class="scroll-cue-label">Scroll</span>
+            </div>
           </div>
 
-          <!-- FIX #7: Scroll indicator -->
-          <div class="scroll-cue" aria-hidden="true">
-            <div class="scroll-cue-line"></div>
-            <span class="scroll-cue-label">Scroll</span>
-          </div>
-
-        </div>
-
-        <!-- Bottom Bar -->
-        <div class="hero-bar">
-
-          <div class="bottom-grid" role="list" aria-label="Core services">
-            <!-- Service group -->
-            <div class="feature-column" role="listitem">
-              <span class="feature-icon" aria-hidden="true"><i class="ph ph-monitor"></i></span>
-              <div class="feature-info">
-                <div class="feature-heading">Web Apps</div>
-                <div class="feature-title">SaaS / Enterprise</div>
+          <!-- Bottom Bar -->
+          <div class="hero-bar">
+            <div class="bottom-grid" role="list" aria-label="Core services">
+              <!-- Service group -->
+              <div class="feature-column" role="listitem">
+                <span class="feature-icon" aria-hidden="true"><i class="ph ph-monitor"></i></span>
+                <div class="feature-info">
+                  <div class="feature-heading">Web Apps</div>
+                  <div class="feature-title">SaaS / Enterprise</div>
+                </div>
+              </div>
+              <div class="feature-column" role="listitem">
+                <span class="feature-icon" aria-hidden="true"><i class="ph ph-device-mobile"></i></span>
+                <div class="feature-info">
+                  <div class="feature-heading">Mobile</div>
+                  <div class="feature-title">Cross-platform</div>
+                </div>
+              </div>
+              <div class="feature-column" role="listitem">
+                <span class="feature-icon" aria-hidden="true"><i class="ph ph-palette"></i></span>
+                <div class="feature-info">
+                  <div class="feature-heading">UI / UX</div>
+                  <div class="feature-title">Design Systems</div>
+                </div>
+              </div>
+              <div class="feature-column" role="listitem">
+                <span class="feature-icon" aria-hidden="true"><i class="ph ph-shield-check"></i></span>
+                <div class="feature-info">
+                  <div class="feature-heading">Security</div>
+                  <div class="feature-title">Audits</div>
+                </div>
               </div>
             </div>
-            <div class="feature-column" role="listitem">
-              <span class="feature-icon" aria-hidden="true"><i class="ph ph-device-mobile"></i></span>
-              <div class="feature-info">
-                <div class="feature-heading">Mobile</div>
-                <div class="feature-title">Cross-platform</div>
-              </div>
-            </div>
-            <div class="feature-column" role="listitem">
-              <span class="feature-icon" aria-hidden="true"><i class="ph ph-palette"></i></span>
-              <div class="feature-info">
-                <div class="feature-heading">UI / UX</div>
-                <div class="feature-title">Design Systems</div>
-              </div>
-            </div>
-            <div class="feature-column" role="listitem">
-              <span class="feature-icon" aria-hidden="true"><i class="ph ph-shield-check"></i></span>
-              <div class="feature-info">
-                <div class="feature-heading">Security</div>
-                <div class="feature-title">Audits</div>
-              </div>
-            </div>
+          </div>
+        </section>
 
+        <!-- SOCIAL PROOF -->
+        <section class="proof" aria-labelledby="proof-heading">
+          <!-- Heading with divider lines -->
+          <div class="proof-rule" aria-hidden="true">
+            <div class="proof-rule-line"></div>
+            <span class="proof-label">Trusted by teams across 40+ countries</span>
+            <div class="proof-rule-line"></div>
+          </div>
+          <h2 id="proof-heading" class="sr-only">Trusted by teams across 40+ countries</h2>
+
+          <!-- Marquee Row 1 — scrolls left -->
+          <div class="proof-marquee" aria-hidden="true">
+            <div class="proof-track proof-track--ltr">
+              <!-- Set 1 -->
+              <div class="proof-logo">
+                <svg viewBox="0 0 120 28" fill="currentColor" aria-label="Lenovo"><text x="0" y="22" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="24" letter-spacing="-0.5">Lenovo</text></svg>
+              </div>
+              <div class="proof-logo">
+                <svg viewBox="0 0 150 28" fill="currentColor" aria-label="YouTube">
+                  <rect x="0" y="3" width="28" height="20" rx="5" />
+                  <polygon points="11,8 11,18 20,13" fill="var(--bg)" />
+                  <text x="34" y="21" font-family="Arial,sans-serif" font-weight="700" font-size="20">YouTube</text>
+                </svg>
+              </div>
+              <div class="proof-logo">
+                <svg viewBox="0 0 100 32" fill="currentColor" aria-label="NBA">
+                  <path d="M8 2h16c3.3 0 6 2.7 6 6v16c0 3.3-2.7 6-6 6H8c-3.3 0-6-2.7-6-6V8c0-3.3 2.7-6 6-6z" />
+                  <circle cx="16" cy="16" r="8" fill="none" stroke="var(--bg)" stroke-width="1.5" />
+                  <line x1="16" y1="8" x2="16" y2="24" stroke="var(--bg)" stroke-width="1" />
+                  <text x="38" y="24" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="26" letter-spacing="1">NBA</text>
+                </svg>
+              </div>
+              <div class="proof-logo">
+                <svg viewBox="0 0 170 32" fill="currentColor" aria-label="AUD">
+                  <text x="0" y="24" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="26" letter-spacing="2">AUD</text>
+                  <line x1="78" y1="4" x2="78" y2="28" stroke="currentColor" stroke-width="1.5" />
+                  <text x="86" y="12" font-family="Arial,sans-serif" font-weight="400" font-size="7.5" letter-spacing="0.5">AMERICAN</text>
+                  <text x="86" y="20" font-family="Arial,sans-serif" font-weight="400" font-size="7.5" letter-spacing="0.5">UNIVERSITY</text>
+                  <text x="86" y="28" font-family="Arial,sans-serif" font-weight="400" font-size="7.5" letter-spacing="0.5">IN DUBAI</text>
+                </svg>
+              </div>
+              <div class="proof-logo">
+                <svg viewBox="0 0 140 28" fill="currentColor" aria-label="Dribbble">
+                  <circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2.5" />
+                  <path d="M4 20c6-2 12-8 14-18" fill="none" stroke="currentColor" stroke-width="2" />
+                  <path d="M10 2c2 8 2 16-2 24" fill="none" stroke="currentColor" stroke-width="2" />
+                  <path d="M2 14c8 0 16-2 24-6" fill="none" stroke="currentColor" stroke-width="2" />
+                  <text x="32" y="21" font-family="Arial,sans-serif" font-weight="700" font-size="20">Dribbble</text>
+                </svg>
+              </div>
+              <div class="proof-logo">
+                <svg viewBox="0 0 100 28" fill="currentColor" aria-label="Lexus"><text x="0" y="22" font-family="Georgia,serif" font-weight="400" font-size="24" letter-spacing="4">LEXUS</text></svg>
+              </div>
+              <!-- Set 2 (duplicate for seamless loop) -->
+              <div class="proof-logo" aria-hidden="true">
+                <svg viewBox="0 0 120 28" fill="currentColor"><text x="0" y="22" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="24" letter-spacing="-0.5">Lenovo</text></svg>
+              </div>
+              <div class="proof-logo" aria-hidden="true">
+                <svg viewBox="0 0 150 28" fill="currentColor">
+                  <rect x="0" y="3" width="28" height="20" rx="5" />
+                  <polygon points="11,8 11,18 20,13" fill="var(--bg)" />
+                  <text x="34" y="21" font-family="Arial,sans-serif" font-weight="700" font-size="20">YouTube</text>
+                </svg>
+              </div>
+              <div class="proof-logo" aria-hidden="true">
+                <svg viewBox="0 0 100 32" fill="currentColor">
+                  <path d="M8 2h16c3.3 0 6 2.7 6 6v16c0 3.3-2.7 6-6 6H8c-3.3 0-6-2.7-6-6V8c0-3.3 2.7-6 6-6z" />
+                  <circle cx="16" cy="16" r="8" fill="none" stroke="var(--bg)" stroke-width="1.5" />
+                  <line x1="16" y1="8" x2="16" y2="24" stroke="var(--bg)" stroke-width="1" />
+                  <text x="38" y="24" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="26" letter-spacing="1">NBA</text>
+                </svg>
+              </div>
+              <div class="proof-logo" aria-hidden="true">
+                <svg viewBox="0 0 170 32" fill="currentColor">
+                  <text x="0" y="24" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="26" letter-spacing="2">AUD</text>
+                  <line x1="78" y1="4" x2="78" y2="28" stroke="currentColor" stroke-width="1.5" />
+                  <text x="86" y="12" font-family="Arial,sans-serif" font-weight="400" font-size="7.5" letter-spacing="0.5">AMERICAN</text>
+                  <text x="86" y="20" font-family="Arial,sans-serif" font-weight="400" font-size="7.5" letter-spacing="0.5">UNIVERSITY</text>
+                  <text x="86" y="28" font-family="Arial,sans-serif" font-weight="400" font-size="7.5" letter-spacing="0.5">IN DUBAI</text>
+                </svg>
+              </div>
+              <div class="proof-logo" aria-hidden="true">
+                <svg viewBox="0 0 140 28" fill="currentColor">
+                  <circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2.5" />
+                  <path d="M4 20c6-2 12-8 14-18" fill="none" stroke="currentColor" stroke-width="2" />
+                  <path d="M10 2c2 8 2 16-2 24" fill="none" stroke="currentColor" stroke-width="2" />
+                  <path d="M2 14c8 0 16-2 24-6" fill="none" stroke="currentColor" stroke-width="2" />
+                  <text x="32" y="21" font-family="Arial,sans-serif" font-weight="700" font-size="20">Dribbble</text>
+                </svg>
+              </div>
+              <div class="proof-logo" aria-hidden="true">
+                <svg viewBox="0 0 100 28" fill="currentColor"><text x="0" y="22" font-family="Georgia,serif" font-weight="400" font-size="24" letter-spacing="4">LEXUS</text></svg>
+              </div>
+            </div>
+            <div class="proof-fade proof-fade--l"></div>
+            <div class="proof-fade proof-fade--r"></div>
           </div>
 
-        </div>
+          <!-- Separator -->
+          <div class="proof-sep" aria-hidden="true"></div>
 
-      </section>
-
-      <!-- SOCIAL PROOF -->
-      <section class="proof" aria-labelledby="proof-heading">
-
-        <!-- Heading with divider lines -->
-        <div class="proof-rule" aria-hidden="true">
-          <div class="proof-rule-line"></div>
-          <span class="proof-label">Trusted by teams across 40+ countries</span>
-          <div class="proof-rule-line"></div>
-        </div>
-        <h2 id="proof-heading" class="sr-only">Trusted by teams across 40+ countries</h2>
-
-        <!-- Marquee Row 1 — scrolls left -->
-        <div class="proof-marquee" aria-hidden="true">
-          <div class="proof-track proof-track--ltr">
-            <!-- Set 1 -->
-            <div class="proof-logo"><svg viewBox="0 0 120 28" fill="currentColor" aria-label="Lenovo"><text x="0" y="22"
-                  font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="24"
-                  letter-spacing="-0.5">Lenovo</text></svg></div>
-            <div class="proof-logo"><svg viewBox="0 0 150 28" fill="currentColor" aria-label="YouTube">
-                <rect x="0" y="3" width="28" height="20" rx="5" />
-                <polygon points="11,8 11,18 20,13" fill="var(--bg)" /><text x="34" y="21" font-family="Arial,sans-serif"
-                  font-weight="700" font-size="20">YouTube</text>
-              </svg></div>
-            <div class="proof-logo"><svg viewBox="0 0 100 32" fill="currentColor" aria-label="NBA">
-                <path d="M8 2h16c3.3 0 6 2.7 6 6v16c0 3.3-2.7 6-6 6H8c-3.3 0-6-2.7-6-6V8c0-3.3 2.7-6 6-6z" />
-                <circle cx="16" cy="16" r="8" fill="none" stroke="var(--bg)" stroke-width="1.5" />
-                <line x1="16" y1="8" x2="16" y2="24" stroke="var(--bg)" stroke-width="1" /><text x="38" y="24"
-                  font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="26"
-                  letter-spacing="1">NBA</text>
-              </svg></div>
-            <div class="proof-logo"><svg viewBox="0 0 170 32" fill="currentColor" aria-label="AUD"><text x="0" y="24"
-                  font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="26"
-                  letter-spacing="2">AUD</text>
-                <line x1="78" y1="4" x2="78" y2="28" stroke="currentColor" stroke-width="1.5" /><text x="86" y="12"
-                  font-family="Arial,sans-serif" font-weight="400" font-size="7.5"
-                  letter-spacing="0.5">AMERICAN</text><text x="86" y="20" font-family="Arial,sans-serif"
-                  font-weight="400" font-size="7.5" letter-spacing="0.5">UNIVERSITY</text><text x="86" y="28"
-                  font-family="Arial,sans-serif" font-weight="400" font-size="7.5" letter-spacing="0.5">IN DUBAI</text>
-              </svg></div>
-            <div class="proof-logo"><svg viewBox="0 0 140 28" fill="currentColor" aria-label="Dribbble">
-                <circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2.5" />
-                <path d="M4 20c6-2 12-8 14-18" fill="none" stroke="currentColor" stroke-width="2" />
-                <path d="M10 2c2 8 2 16-2 24" fill="none" stroke="currentColor" stroke-width="2" />
-                <path d="M2 14c8 0 16-2 24-6" fill="none" stroke="currentColor" stroke-width="2" /><text x="32" y="21"
-                  font-family="Arial,sans-serif" font-weight="700" font-size="20">Dribbble</text>
-              </svg></div>
-            <div class="proof-logo"><svg viewBox="0 0 100 28" fill="currentColor" aria-label="Lexus"><text x="0" y="22"
-                  font-family="Georgia,serif" font-weight="400" font-size="24" letter-spacing="4">LEXUS</text></svg>
-            </div>
-            <!-- Set 2 (duplicate for seamless loop) -->
-            <div class="proof-logo" aria-hidden="true"><svg viewBox="0 0 120 28" fill="currentColor"><text x="0" y="22"
-                  font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="24"
-                  letter-spacing="-0.5">Lenovo</text></svg></div>
-            <div class="proof-logo" aria-hidden="true"><svg viewBox="0 0 150 28" fill="currentColor">
-                <rect x="0" y="3" width="28" height="20" rx="5" />
-                <polygon points="11,8 11,18 20,13" fill="var(--bg)" /><text x="34" y="21" font-family="Arial,sans-serif"
-                  font-weight="700" font-size="20">YouTube</text>
-              </svg></div>
-            <div class="proof-logo" aria-hidden="true"><svg viewBox="0 0 100 32" fill="currentColor">
-                <path d="M8 2h16c3.3 0 6 2.7 6 6v16c0 3.3-2.7 6-6 6H8c-3.3 0-6-2.7-6-6V8c0-3.3 2.7-6 6-6z" />
-                <circle cx="16" cy="16" r="8" fill="none" stroke="var(--bg)" stroke-width="1.5" />
-                <line x1="16" y1="8" x2="16" y2="24" stroke="var(--bg)" stroke-width="1" /><text x="38" y="24"
-                  font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="26"
-                  letter-spacing="1">NBA</text>
-              </svg></div>
-            <div class="proof-logo" aria-hidden="true"><svg viewBox="0 0 170 32" fill="currentColor"><text x="0" y="24"
-                  font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="26"
-                  letter-spacing="2">AUD</text>
-                <line x1="78" y1="4" x2="78" y2="28" stroke="currentColor" stroke-width="1.5" /><text x="86" y="12"
-                  font-family="Arial,sans-serif" font-weight="400" font-size="7.5"
-                  letter-spacing="0.5">AMERICAN</text><text x="86" y="20" font-family="Arial,sans-serif"
-                  font-weight="400" font-size="7.5" letter-spacing="0.5">UNIVERSITY</text><text x="86" y="28"
-                  font-family="Arial,sans-serif" font-weight="400" font-size="7.5" letter-spacing="0.5">IN DUBAI</text>
-              </svg></div>
-            <div class="proof-logo" aria-hidden="true"><svg viewBox="0 0 140 28" fill="currentColor">
-                <circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2.5" />
-                <path d="M4 20c6-2 12-8 14-18" fill="none" stroke="currentColor" stroke-width="2" />
-                <path d="M10 2c2 8 2 16-2 24" fill="none" stroke="currentColor" stroke-width="2" />
-                <path d="M2 14c8 0 16-2 24-6" fill="none" stroke="currentColor" stroke-width="2" /><text x="32" y="21"
-                  font-family="Arial,sans-serif" font-weight="700" font-size="20">Dribbble</text>
-              </svg></div>
-            <div class="proof-logo" aria-hidden="true"><svg viewBox="0 0 100 28" fill="currentColor"><text x="0" y="22"
-                  font-family="Georgia,serif" font-weight="400" font-size="24" letter-spacing="4">LEXUS</text></svg>
-            </div>
-          </div>
-          <div class="proof-fade proof-fade--l"></div>
-          <div class="proof-fade proof-fade--r"></div>
-        </div>
-
-        <!-- Separator -->
-        <div class="proof-sep" aria-hidden="true"></div>
-
-        <!-- Marquee Row 2 — scrolls right -->
-        <div class="proof-marquee" aria-hidden="true">
-          <div class="proof-track proof-track--rtl">
-            <!-- Set 1 -->
-            <div class="proof-logo"><svg viewBox="0 0 140 36" fill="currentColor" aria-label="Toyota">
-                <ellipse cx="28" cy="14" rx="26" ry="13" fill="none" stroke="currentColor" stroke-width="2" />
-                <ellipse cx="28" cy="14" rx="16" ry="9" fill="none" stroke="currentColor" stroke-width="2" />
-                <ellipse cx="28" cy="14" rx="8" ry="13" fill="none" stroke="currentColor" stroke-width="2" /><text x="0"
-                  y="34" font-family="Arial,sans-serif" font-weight="700" font-size="12"
-                  letter-spacing="3">TOYOTA</text>
-              </svg></div>
-            <div class="proof-logo"><svg viewBox="0 0 100 28" fill="currentColor" aria-label="Near">
-                <path d="M4 22V6l6 8V6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
-                  stroke-linejoin="round" /><text x="22" y="22" font-family="Arial,sans-serif" font-weight="400"
-                  font-size="22">near</text>
-              </svg></div>
-            <div class="proof-logo"><svg viewBox="0 0 140 28" fill="currentColor" aria-label="Pampers">
-                <path
-                  d="M16 4c-3 0-7 4-7 10s4 10 7 10c2 0 3.5-1 4.5-3 1 2 2.5 3 4.5 3 3 0 7-4 7-10S28 4 25 4c-2 0-3.5 1-4.5 3C19.5 5 18 4 16 4z" />
-                <text x="36" y="21" font-family="Georgia,serif" font-weight="700" font-style="italic"
-                  font-size="22">Pampers</text>
-              </svg></div>
-            <div class="proof-logo"><svg viewBox="0 0 200 36" fill="currentColor"
-                aria-label="California Community Colleges">
-                <circle cx="16" cy="18" r="14" fill="none" stroke="currentColor" stroke-width="2" /><text x="16" y="22"
-                  font-family="Arial,sans-serif" font-weight="700" font-size="14" text-anchor="middle">C</text><text
-                  x="36" y="14" font-family="Arial,sans-serif" font-weight="400" font-size="9">California</text><text
-                  x="36" y="24" font-family="Arial,sans-serif" font-weight="400" font-size="9">Community</text><text
-                  x="36" y="34" font-family="Arial,sans-serif" font-weight="400" font-size="9">Colleges</text>
-              </svg></div>
-            <div class="proof-logo"><svg viewBox="0 0 60 28" fill="currentColor" aria-label="MIT"><text x="0" y="24"
-                  font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="28"
-                  letter-spacing="-1">MIT</text></svg></div>
-            <div class="proof-logo"><svg viewBox="0 0 40 40" fill="currentColor" aria-label="HP">
-                <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2.5" /><text x="20"
-                  y="27" font-family="Arial,sans-serif" font-weight="300" font-size="22" text-anchor="middle"
-                  letter-spacing="-1">hp</text>
-              </svg></div>
-            <!-- Set 2 (duplicate for seamless loop) -->
-            <div class="proof-logo" aria-hidden="true"><svg viewBox="0 0 140 36" fill="currentColor">
-                <ellipse cx="28" cy="14" rx="26" ry="13" fill="none" stroke="currentColor" stroke-width="2" />
-                <ellipse cx="28" cy="14" rx="16" ry="9" fill="none" stroke="currentColor" stroke-width="2" />
-                <ellipse cx="28" cy="14" rx="8" ry="13" fill="none" stroke="currentColor" stroke-width="2" /><text x="0"
-                  y="34" font-family="Arial,sans-serif" font-weight="700" font-size="12"
-                  letter-spacing="3">TOYOTA</text>
-              </svg></div>
-            <div class="proof-logo" aria-hidden="true"><svg viewBox="0 0 100 28" fill="currentColor">
-                <path d="M4 22V6l6 8V6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
-                  stroke-linejoin="round" /><text x="22" y="22" font-family="Arial,sans-serif" font-weight="400"
-                  font-size="22">near</text>
-              </svg></div>
-            <div class="proof-logo" aria-hidden="true"><svg viewBox="0 0 140 28" fill="currentColor">
-                <path
-                  d="M16 4c-3 0-7 4-7 10s4 10 7 10c2 0 3.5-1 4.5-3 1 2 2.5 3 4.5 3 3 0 7-4 7-10S28 4 25 4c-2 0-3.5 1-4.5 3C19.5 5 18 4 16 4z" />
-                <text x="36" y="21" font-family="Georgia,serif" font-weight="700" font-style="italic"
-                  font-size="22">Pampers</text>
-              </svg></div>
-            <div class="proof-logo" aria-hidden="true"><svg viewBox="0 0 200 36" fill="currentColor">
-                <circle cx="16" cy="18" r="14" fill="none" stroke="currentColor" stroke-width="2" /><text x="16" y="22"
-                  font-family="Arial,sans-serif" font-weight="700" font-size="14" text-anchor="middle">C</text><text
-                  x="36" y="14" font-family="Arial,sans-serif" font-weight="400" font-size="9">California</text><text
-                  x="36" y="24" font-family="Arial,sans-serif" font-weight="400" font-size="9">Community</text><text
-                  x="36" y="34" font-family="Arial,sans-serif" font-weight="400" font-size="9">Colleges</text>
-              </svg></div>
-            <div class="proof-logo" aria-hidden="true"><svg viewBox="0 0 60 28" fill="currentColor"><text x="0" y="24"
-                  font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="28"
-                  letter-spacing="-1">MIT</text></svg></div>
-            <div class="proof-logo" aria-hidden="true"><svg viewBox="0 0 40 40" fill="currentColor">
-                <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2.5" /><text x="20"
-                  y="27" font-family="Arial,sans-serif" font-weight="300" font-size="22" text-anchor="middle"
-                  letter-spacing="-1">hp</text>
-              </svg></div>
-          </div>
-          <div class="proof-fade proof-fade--l"></div>
-          <div class="proof-fade proof-fade--r"></div>
-        </div>
-      </section>
-
-      <!-- PROCESS -->
-      <section data-section-color="black" class="section is-cases-new" aria-labelledby="section-heading-momentum">
-        <div data-section-color="black" class="height-cases">
-          <div class="cases-sticky-wrap">
-
-            <div class="section-header section-header--center case--new-heading-wrap _2">
-              <div class="section-rule reveal" aria-hidden="true">
-                <div class="section-rule-line"></div>
-                <span class="section-label">// Momentum</span>
-                <div class="section-rule-line"></div>
+          <!-- Marquee Row 2 — scrolls right -->
+          <div class="proof-marquee" aria-hidden="true">
+            <div class="proof-track proof-track--rtl">
+              <!-- Set 1 -->
+              <div class="proof-logo">
+                <svg viewBox="0 0 140 36" fill="currentColor" aria-label="Toyota">
+                  <ellipse cx="28" cy="14" rx="26" ry="13" fill="none" stroke="currentColor" stroke-width="2" />
+                  <ellipse cx="28" cy="14" rx="16" ry="9" fill="none" stroke="currentColor" stroke-width="2" />
+                  <ellipse cx="28" cy="14" rx="8" ry="13" fill="none" stroke="currentColor" stroke-width="2" />
+                  <text x="0" y="34" font-family="Arial,sans-serif" font-weight="700" font-size="12" letter-spacing="3">TOYOTA</text>
+                </svg>
               </div>
-              <h2 id="section-heading-momentum" class="sr-only">Our Momentum</h2>
-
-              <div class="reveal reveal-d1">
-                <h3 class="section-heading"><span class="section-heading-dim">Stages of </span>startup development</h3>
-                <p class="section-description">Examples of our most common engagement models into early-stage start-ups
-                  on
-                  different
-                  stages of the lifecycle.</p>
+              <div class="proof-logo">
+                <svg viewBox="0 0 100 28" fill="currentColor" aria-label="Near">
+                  <path d="M4 22V6l6 8V6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                  <text x="22" y="22" font-family="Arial,sans-serif" font-weight="400" font-size="22">near</text>
+                </svg>
+              </div>
+              <div class="proof-logo">
+                <svg viewBox="0 0 140 28" fill="currentColor" aria-label="Pampers">
+                  <path d="M16 4c-3 0-7 4-7 10s4 10 7 10c2 0 3.5-1 4.5-3 1 2 2.5 3 4.5 3 3 0 7-4 7-10S28 4 25 4c-2 0-3.5 1-4.5 3C19.5 5 18 4 16 4z" />
+                  <text x="36" y="21" font-family="Georgia,serif" font-weight="700" font-style="italic" font-size="22">Pampers</text>
+                </svg>
+              </div>
+              <div class="proof-logo">
+                <svg viewBox="0 0 200 36" fill="currentColor" aria-label="California Community Colleges">
+                  <circle cx="16" cy="18" r="14" fill="none" stroke="currentColor" stroke-width="2" />
+                  <text x="16" y="22" font-family="Arial,sans-serif" font-weight="700" font-size="14" text-anchor="middle">C</text>
+                  <text x="36" y="14" font-family="Arial,sans-serif" font-weight="400" font-size="9">California</text>
+                  <text x="36" y="24" font-family="Arial,sans-serif" font-weight="400" font-size="9">Community</text>
+                  <text x="36" y="34" font-family="Arial,sans-serif" font-weight="400" font-size="9">Colleges</text>
+                </svg>
+              </div>
+              <div class="proof-logo">
+                <svg viewBox="0 0 60 28" fill="currentColor" aria-label="MIT"><text x="0" y="24" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="28" letter-spacing="-1">MIT</text></svg>
+              </div>
+              <div class="proof-logo">
+                <svg viewBox="0 0 40 40" fill="currentColor" aria-label="HP">
+                  <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2.5" />
+                  <text x="20" y="27" font-family="Arial,sans-serif" font-weight="300" font-size="22" text-anchor="middle" letter-spacing="-1">hp</text>
+                </svg>
+              </div>
+              <!-- Set 2 (duplicate for seamless loop) -->
+              <div class="proof-logo" aria-hidden="true">
+                <svg viewBox="0 0 140 36" fill="currentColor">
+                  <ellipse cx="28" cy="14" rx="26" ry="13" fill="none" stroke="currentColor" stroke-width="2" />
+                  <ellipse cx="28" cy="14" rx="16" ry="9" fill="none" stroke="currentColor" stroke-width="2" />
+                  <ellipse cx="28" cy="14" rx="8" ry="13" fill="none" stroke="currentColor" stroke-width="2" />
+                  <text x="0" y="34" font-family="Arial,sans-serif" font-weight="700" font-size="12" letter-spacing="3">TOYOTA</text>
+                </svg>
+              </div>
+              <div class="proof-logo" aria-hidden="true">
+                <svg viewBox="0 0 100 28" fill="currentColor">
+                  <path d="M4 22V6l6 8V6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                  <text x="22" y="22" font-family="Arial,sans-serif" font-weight="400" font-size="22">near</text>
+                </svg>
+              </div>
+              <div class="proof-logo" aria-hidden="true">
+                <svg viewBox="0 0 140 28" fill="currentColor">
+                  <path d="M16 4c-3 0-7 4-7 10s4 10 7 10c2 0 3.5-1 4.5-3 1 2 2.5 3 4.5 3 3 0 7-4 7-10S28 4 25 4c-2 0-3.5 1-4.5 3C19.5 5 18 4 16 4z" />
+                  <text x="36" y="21" font-family="Georgia,serif" font-weight="700" font-style="italic" font-size="22">Pampers</text>
+                </svg>
+              </div>
+              <div class="proof-logo" aria-hidden="true">
+                <svg viewBox="0 0 200 36" fill="currentColor">
+                  <circle cx="16" cy="18" r="14" fill="none" stroke="currentColor" stroke-width="2" />
+                  <text x="16" y="22" font-family="Arial,sans-serif" font-weight="700" font-size="14" text-anchor="middle">C</text>
+                  <text x="36" y="14" font-family="Arial,sans-serif" font-weight="400" font-size="9">California</text>
+                  <text x="36" y="24" font-family="Arial,sans-serif" font-weight="400" font-size="9">Community</text>
+                  <text x="36" y="34" font-family="Arial,sans-serif" font-weight="400" font-size="9">Colleges</text>
+                </svg>
+              </div>
+              <div class="proof-logo" aria-hidden="true">
+                <svg viewBox="0 0 60 28" fill="currentColor"><text x="0" y="24" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="28" letter-spacing="-1">MIT</text></svg>
+              </div>
+              <div class="proof-logo" aria-hidden="true">
+                <svg viewBox="0 0 40 40" fill="currentColor">
+                  <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2.5" />
+                  <text x="20" y="27" font-family="Arial,sans-serif" font-weight="300" font-size="22" text-anchor="middle" letter-spacing="-1">hp</text>
+                </svg>
               </div>
             </div>
+            <div class="proof-fade proof-fade--l"></div>
+            <div class="proof-fade proof-fade--r"></div>
+          </div>
+        </section>
 
-            <div class="cards-cases">
-              <div class="cards-cases-left">
-                <div class="cards-cases-left-wrap">
-                  <div class="cases-cards-left-item first">
-                    <h3 class="cases-cards-left-item-heading">Pre-seed Bootstrapped</h3>
-                    <div class="cases-cards-left-item-text-wrap">
-                      <div class="cases-cards-left-item-text">This is POC stage. You have a hypothetical
-                        product idea, you want it done &amp; tested properly to know whether it’s worth
-                        the time and resources.</div>
-                      <div class="cases-cards-left-item-text"><span class="text-color-white">More than
-                          40%</span> of our clients on this stage get initial investment for MVPs
+        <!-- PROCESS -->
+        <section data-section-color="black" class="section is-cases-new" aria-labelledby="section-heading-momentum">
+          <div data-section-color="black" class="height-cases">
+            <div class="cases-sticky-wrap">
+              <div class="section-header section-header--center case--new-heading-wrap _2">
+                <div class="section-rule reveal" aria-hidden="true">
+                  <div class="section-rule-line"></div>
+                  <span class="section-label">// Momentum</span>
+                  <div class="section-rule-line"></div>
+                </div>
+                <h2 id="section-heading-momentum" class="sr-only">Our Momentum</h2>
+
+                <div class="reveal reveal-d1">
+                  <h3 class="section-heading"><span class="section-heading-dim">Stages of </span>startup development</h3>
+                  <p class="section-description">Examples of our most common engagement models into early-stage start-ups on different stages of the lifecycle.</p>
+                </div>
+              </div>
+
+              <div class="cards-cases">
+                <div class="cards-cases-left">
+                  <div class="cards-cases-left-wrap">
+                    <div class="cases-cards-left-item first">
+                      <h3 class="cases-cards-left-item-heading">Pre-seed Bootstrapped</h3>
+                      <div class="cases-cards-left-item-text-wrap">
+                        <div class="cases-cards-left-item-text">This is POC stage. You have a hypothetical product idea, you want it done &amp; tested properly to know whether it’s worth the time and resources.</div>
+                        <div class="cases-cards-left-item-text"><span class="text-color-white">More than 40%</span> of our clients on this stage get initial investment for MVPs</div>
                       </div>
-                    </div><a href="#" class="nav_link-c contact grey _2 hide w-inline-block">
-                      <div class="btn-text opacity-90">View detais</div>
-                      <div class="explode violet"></div>
-                    </a>
+                      <a href="#" class="nav_link-c contact grey _2 hide w-inline-block">
+                        <div class="btn-text opacity-90">View detais</div>
+                        <div class="explode violet"></div>
+                      </a>
+                    </div>
+                    <div class="cases-cards-left-item second">
+                      <h3 class="cases-cards-left-item-heading">Seed</h3>
+                      <div class="cases-cards-left-item-text-wrap">
+                        <div class="cases-cards-left-item-text">This is an MVP stage. You approved a product-market fit and want to start working with real users, and start initial marketing efforts.</div>
+                        <div class="cases-cards-left-item-text"><span class="text-color-white">More than 25%</span> of our clients get Series A investments to build full-scale product and start marketing</div>
+                      </div>
+                      <a href="#" class="nav_link-c contact grey _2 hide w-inline-block">
+                        <div class="btn-text opacity-90">View detais</div>
+                        <div class="explode violet"></div>
+                      </a>
+                    </div>
+                    <div class="cases-cards-left-item">
+                      <h3 class="cases-cards-left-item-heading">Series A</h3>
+                      <div class="cases-cards-left-item-text-wrap">
+                        <div class="cases-cards-left-item-text">This is a product optimisation stage. You raised the investment and faced burn-rates while expanding further.</div>
+                        <div class="cases-cards-left-item-text">We’ve helped <span class="text-color-white">every start-up</span> we worked with at this stage to cut costs and improve user experience</div>
+                      </div>
+                      <a href="#" class="nav_link-c contact grey _2 hide w-inline-block">
+                        <div class="btn-text opacity-90">View detais</div>
+                        <div class="explode violet"></div>
+                      </a>
+                    </div>
                   </div>
-                  <div class="cases-cards-left-item second">
-                    <h3 class="cases-cards-left-item-heading">Seed</h3>
-                    <div class="cases-cards-left-item-text-wrap">
-                      <div class="cases-cards-left-item-text">This is an MVP stage. You approved a
-                        product-market fit and want to start working with real users, and start initial
-                        marketing efforts.</div>
-                      <div class="cases-cards-left-item-text"><span class="text-color-white">More than
-                          25%</span> of our clients get Series A investments to build full-scale
-                        product and start marketing</div>
-                    </div><a href="#" class="nav_link-c contact grey _2 hide w-inline-block">
-                      <div class="btn-text opacity-90">View detais</div>
-                      <div class="explode violet"></div>
-                    </a>
-                  </div>
-                  <div class="cases-cards-left-item">
-                    <h3 class="cases-cards-left-item-heading">Series A</h3>
-                    <div class="cases-cards-left-item-text-wrap">
-                      <div class="cases-cards-left-item-text">This is a product optimisation stage. You
-                        raised the investment and faced burn-rates while expanding further.</div>
-                      <div class="cases-cards-left-item-text">We’ve helped <span class="text-color-white">every
-                          start-up</span> we worked with at this stage
-                        to cut costs and improve user experience</div>
-                    </div><a href="#" class="nav_link-c contact grey _2 hide w-inline-block">
-                      <div class="btn-text opacity-90">View detais</div>
-                      <div class="explode violet"></div>
-                    </a>
+                  <div class="top-gradient"></div>
+                  <div class="top-gradient-copy"></div>
+                </div>
+                <div class="cards-cases-right">
+                  <div class="rotate-cards-flexbox-2">
+                    <div class="rotate-ellipse-2">
+                      <div class="rotate-card-2 card-1"></div>
+                      <div class="rotate-card-2 card-2">
+                        <img
+                          src="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1.webp"
+                          loading="lazy"
+                          sizes="(max-width: 1400px) 100vw, 1400px"
+                          srcset="
+                            https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1-p-500.webp   500w,
+                            https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1-p-800.webp   800w,
+                            https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1-p-1080.webp 1080w,
+                            https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1.webp        1400w
+                          "
+                          alt=""
+                          class="case-rotate-img set-1"
+                        />
+                      </div>
+                      <div class="rotate-card-2 card-3">
+                        <img
+                          src="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2.webp"
+                          loading="lazy"
+                          sizes="(max-width: 1400px) 100vw, 1400px"
+                          srcset="
+                            https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2-p-500.webp   500w,
+                            https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2-p-800.webp   800w,
+                            https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2-p-1080.webp 1080w,
+                            https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2.webp        1400w
+                          "
+                          alt=""
+                          class="case-rotate-img set-2"
+                        />
+                      </div>
+                      <div class="rotate-card-2 card-4">
+                        <img
+                          src="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3.webp"
+                          loading="lazy"
+                          sizes="(max-width: 1400px) 100vw, 1400px"
+                          srcset="
+                            https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3-p-500.webp   500w,
+                            https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3-p-800.webp   800w,
+                            https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3-p-1080.webp 1080w,
+                            https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3.webp        1400w
+                          "
+                          alt=""
+                          class="case-rotate-img set-3"
+                        />
+                      </div>
+                      <div class="rotate-card-2 card-5"></div>
+                    </div>
                   </div>
                 </div>
-                <div class="top-gradient"></div>
-                <div class="top-gradient-copy"></div>
-              </div>
-              <div class="cards-cases-right">
-                <div class="rotate-cards-flexbox-2">
-                  <div class="rotate-ellipse-2">
-                    <div class="rotate-card-2 card-1"></div>
-                    <div class="rotate-card-2 card-2"><img
+                <div class="case-mob-wrap">
+                  <div class="case-mob-home">
+                    <div class="case-mob-home-img-block">
+                      <img
                         src="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1.webp"
-                        loading="lazy" sizes="(max-width: 1400px) 100vw, 1400px"
-                        srcset="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1-p-500.webp 500w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1-p-800.webp 800w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1-p-1080.webp 1080w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1.webp 1400w"
-                        alt="" class="case-rotate-img set-1">
+                        loading="lazy"
+                        sizes="(max-width: 1400px) 100vw, 1400px"
+                        srcset="
+                          https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1-p-500.webp   500w,
+                          https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1-p-800.webp   800w,
+                          https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1-p-1080.webp 1080w,
+                          https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1.webp        1400w
+                        "
+                        alt=""
+                        class="mob-case-home-img"
+                      />
                     </div>
-                    <div class="rotate-card-2 card-3"><img
+                    <div class="card-case-bot-item">
+                      <div class="card-case-bot-item-heading">Pre-seed Bootstrapped</div>
+                      <div class="card-case-bot-item-text">This is POC stage. You got hypothetical product idea, you want it done &amp; tested properly to know whether it’s worth time and resources.<br /><br /><span class="text-color-white">More than 40%</span> of our clients on this stage get initial investment for MVPs</div>
+                      <a href="#" class="nav_link-c contact grey _2 w-inline-block">
+                        <div class="btn-text opacity-90">View detais</div>
+                        <div class="explode violet u-opacity-0"></div>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="case-mob-home">
+                    <div class="case-mob-home-img-block">
+                      <img
                         src="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2.webp"
-                        loading="lazy" sizes="(max-width: 1400px) 100vw, 1400px"
-                        srcset="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2-p-500.webp 500w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2-p-800.webp 800w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2-p-1080.webp 1080w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2.webp 1400w"
-                        alt="" class="case-rotate-img set-2">
+                        loading="lazy"
+                        sizes="(max-width: 1400px) 100vw, 1400px"
+                        srcset="
+                          https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2-p-500.webp   500w,
+                          https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2-p-800.webp   800w,
+                          https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2-p-1080.webp 1080w,
+                          https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2.webp        1400w
+                        "
+                        alt=""
+                        class="mob-case-home-img"
+                      />
                     </div>
-                    <div class="rotate-card-2 card-4"><img
+                    <div class="card-case-bot-item">
+                      <div class="card-case-bot-item-heading">Seed</div>
+                      <div class="card-case-bot-item-text">This is an MVP stage. You approved a product-market fit and want to start working with real users, and start initial marketing efforts.<br /><br /><span class="text-color-white">More than 25%</span> of our clients get Series A investment to build full-scale product and start marketing</div>
+                      <a href="#" class="nav_link-c contact grey _2 w-inline-block">
+                        <div class="btn-text opacity-90">View detais</div>
+                        <div class="explode violet u-opacity-0"></div>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="case-mob-home">
+                    <div class="case-mob-home-img-block">
+                      <img
                         src="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3.webp"
-                        loading="lazy" sizes="(max-width: 1400px) 100vw, 1400px"
-                        srcset="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3-p-500.webp 500w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3-p-800.webp 800w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3-p-1080.webp 1080w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3.webp 1400w"
-                        alt="" class="case-rotate-img set-3">
+                        loading="lazy"
+                        sizes="(max-width: 1400px) 100vw, 1400px"
+                        srcset="
+                          https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3-p-500.webp   500w,
+                          https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3-p-800.webp   800w,
+                          https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3-p-1080.webp 1080w,
+                          https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3.webp        1400w
+                        "
+                        alt=""
+                        class="mob-case-home-img"
+                      />
                     </div>
-                    <div class="rotate-card-2 card-5"></div>
-                  </div>
-                </div>
-              </div>
-              <div class="case-mob-wrap">
-                <div class="case-mob-home">
-                  <div class="case-mob-home-img-block"><img
-                      src="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1.webp"
-                      loading="lazy" sizes="(max-width: 1400px) 100vw, 1400px"
-                      srcset="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1-p-500.webp 500w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1-p-800.webp 800w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1-p-1080.webp 1080w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332f4c126638f4aab2e_startup-1.webp 1400w"
-                      alt="" class="mob-case-home-img"></div>
-                  <div class="card-case-bot-item">
-                    <div class="card-case-bot-item-heading">Pre-seed Bootstrapped</div>
-                    <div class="card-case-bot-item-text">This is POC stage. You got hypothetical product
-                      idea, you want it done &amp; tested properly to know whether it’s worth time and
-                      resources.<br><br><span class="text-color-white">More than 40%</span> of our clients
-                      on this stage get initial investment for MVPs</div><a href="#"
-                      class="nav_link-c contact grey _2 w-inline-block">
-                      <div class="btn-text opacity-90">View detais</div>
-                      <div class="explode violet u-opacity-0"></div>
-                    </a>
-                  </div>
-                </div>
-                <div class="case-mob-home">
-                  <div class="case-mob-home-img-block"><img
-                      src="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2.webp"
-                      loading="lazy" sizes="(max-width: 1400px) 100vw, 1400px"
-                      srcset="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2-p-500.webp 500w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2-p-800.webp 800w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2-p-1080.webp 1080w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332e77197f7d0a36ead_startup-2.webp 1400w"
-                      alt="" class="mob-case-home-img"></div>
-                  <div class="card-case-bot-item">
-                    <div class="card-case-bot-item-heading">Seed</div>
-                    <div class="card-case-bot-item-text">This is an MVP stage. You approved a product-market
-                      fit and want to start working with real users, and start initial marketing
-                      efforts.<br><br><span class="text-color-white">More than 25%</span> of our clients
-                      get Series A investment to build full-scale product and start marketing</div><a href="#"
-                      class="nav_link-c contact grey _2 w-inline-block">
-                      <div class="btn-text opacity-90">View detais</div>
-                      <div class="explode violet u-opacity-0"></div>
-                    </a>
-                  </div>
-                </div>
-                <div class="case-mob-home">
-                  <div class="case-mob-home-img-block"><img
-                      src="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3.webp"
-                      loading="lazy" sizes="(max-width: 1400px) 100vw, 1400px"
-                      srcset="https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3-p-500.webp 500w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3-p-800.webp 800w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3-p-1080.webp 1080w, https://cdn.prod.website-files.com/667a7576e7e7ef3ba89b3f2a/66c46332a94d7b4ba339bb39_startup-3.webp 1400w"
-                      alt="" class="mob-case-home-img"></div>
-                  <div class="card-case-bot-item">
-                    <div class="card-case-bot-item-heading">Series A</div>
-                    <div class="card-case-bot-item-text">This is a product optimisation stage. You raised
-                      the investment and faced burn-rates while expanding further.<br><br>We’ve helped
-                      each and <span class="text-color-white">every start-up</span> we worked with at this
-                      stage to cut costs and improve user experience</div><a href="#"
-                      class="nav_link-c contact grey _2 w-inline-block">
-                      <div class="btn-text opacity-90">View detais</div>
-                      <div class="explode violet u-opacity-0"></div>
-                    </a>
+                    <div class="card-case-bot-item">
+                      <div class="card-case-bot-item-heading">Series A</div>
+                      <div class="card-case-bot-item-text">This is a product optimisation stage. You raised the investment and faced burn-rates while expanding further.<br /><br />We’ve helped each and <span class="text-color-white">every start-up</span> we worked with at this stage to cut costs and improve user experience</div>
+                      <a href="#" class="nav_link-c contact grey _2 w-inline-block">
+                        <div class="btn-text opacity-90">View detais</div>
+                        <div class="explode violet u-opacity-0"></div>
+                      </a>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <!-- SERVICES -->
-      <section class="sec svc" id="services" aria-labelledby="section-heading-services">
+        <!-- SERVICES -->
+        <section class="sec svc" id="services" aria-labelledby="section-heading-services">
+          <div class="section-header section-header--center">
+            <div class="section-rule reveal" aria-hidden="true">
+              <div class="section-rule-line"></div>
+              <span class="section-label">// Services</span>
+              <div class="section-rule-line"></div>
+            </div>
+            <h2 id="section-heading-services" class="sr-only">Our Services</h2>
 
-        <div class="section-header section-header--center">
+            <div class="reveal reveal-d1">
+              <h3 class="section-heading"><span class="section-heading-dim">We Design </span>Build & <span class="section-heading-teal">Ship</span></h3>
+              <p class="section-description">From first pixel to final deployment — every engagement is end-to-end, in-house, and built to perform.</p>
+            </div>
+          </div>
+
+          <div class="tp-service-pin">
+            <div class="tp-service-item tp-service-panel">
+              <div class="flex flex-wrap mx-[-15px]">
+                <div class="w-full md:w-1/12 xl:w-1/6 2xl:w-1/4 px-[15px]">
+                  <div class="tp-service-number">
+                    <span>01.</span>
+                  </div>
+                </div>
+                <div class="w-full md:w-7/12 xl:w-1/2 2xl:w-5/12 px-[15px]">
+                  <div class="tp-service-content">
+                    <h4 class="tp-section-title"><a class="tp_text_invert" href="details.html">Web Design</a></h4>
+                    <p>
+                      Whether you need stunning visuals for your website, captivating graphics
+                      <br />
+                      for your marketing materials, or innovative UI/UX designs for your app, our <br />
+                      team of experts is here to turn your vision into reality.
+                    </p>
+                    <div class="tp-service-btn">
+                      <a href="services.html" class="tp-btn-black btn-red-bg">
+                        <span class="tp-btn-black-filter-blur">
+                          <svg width="0" height="0">
+                            <defs>
+                              <filter id="buttonFilter2">
+                                <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="blur"></feGaussianBlur>
+                                <feColorMatrix in="blur" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 19 -9"></feColorMatrix>
+                                <feComposite in="SourceGraphic" in2="buttonFilter2" operator="atop"></feComposite>
+                                <feBlend in="SourceGraphic" in2="buttonFilter2"></feBlend>
+                              </filter>
+                            </defs>
+                          </svg>
+                        </span>
+                        <span class="tp-btn-black-filter inline-flex items-center u-filter-bf2">
+                          <span class="tp-btn-black-text">See Our Services</span>
+                          <span class="tp-btn-black-circle">
+                            <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <path d="M1 9L9 1M9 1H1M9 1V9" stroke="currentcolor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                          </span>
+                        </span>
+                      </a>
+                    </div>
+                    <div class="tp-service-category">
+                      <span>UX Design</span>
+                      <span>User Testing</span>
+                      <span>Motion Design</span><br />
+                      <span>Product Prototype</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="w-full md:w-1/3 px-[15px]">
+                  <div class="tp-service-thumb text-right">
+                    <img class="tp_fade_anim" data-fade-from="right" data-delay=".2" src="assets/resources/services/service-1.png" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tp-service-item tp-service-panel">
+              <div class="flex flex-wrap mx-[-15px]">
+                <div class="w-full md:w-1/12 xl:w-1/6 2xl:w-1/4 px-[15px]">
+                  <div class="tp-service-number">
+                    <span>02.</span>
+                  </div>
+                </div>
+                <div class="w-full md:w-7/12 xl:w-1/2 2xl:w-5/12 px-[15px]">
+                  <div class="tp-service-content">
+                    <h4 class="tp-section-title"><a class="tp_text_invert" href="details.html">Product Design</a></h4>
+                    <p>
+                      Our product design services focus on creating intuitive and aesthetically <br />
+                      pleasing products that resonate with your audience and stand out <br />
+                      in the market.
+                    </p>
+                    <div class="tp-service-btn">
+                      <a href="services.html" class="tp-btn-black btn-red-bg">
+                        <span class="tp-btn-black-filter-blur">
+                          <svg width="0" height="0">
+                            <defs>
+                              <filter id="buttonFilter3">
+                                <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="blur"></feGaussianBlur>
+                                <feColorMatrix in="blur" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 19 -9"></feColorMatrix>
+                                <feComposite in="SourceGraphic" in2="buttonFilter3" operator="atop"></feComposite>
+                                <feBlend in="SourceGraphic" in2="buttonFilter3"></feBlend>
+                              </filter>
+                            </defs>
+                          </svg>
+                        </span>
+                        <span class="tp-btn-black-filter inline-flex items-center u-filter-bf3">
+                          <span class="tp-btn-black-text">See Our Services</span>
+                          <span class="tp-btn-black-circle">
+                            <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <path d="M1 9L9 1M9 1H1M9 1V9" stroke="currentcolor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                          </span>
+                        </span>
+                      </a>
+                    </div>
+                    <div class="tp-service-category">
+                      <span>UX Design</span>
+                      <span>User Testing</span>
+                      <span>Product Prototype</span>
+                      <span>Mobile UI</span>
+                      <span>Sotware UI design</span>
+                      <span>Web app design</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="w-full md:w-1/3 px-[15px]">
+                  <div class="tp-service-thumb text-right">
+                    <img class="tp_fade_anim" data-fade-from="right" data-delay=".2" src="assets/resources/services/service-2.png" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tp-service-item tp-service-panel">
+              <div class="flex flex-wrap mx-[-15px]">
+                <div class="w-full md:w-1/12 xl:w-1/6 2xl:w-1/4 px-[15px]">
+                  <div class="tp-service-number">
+                    <span>03.</span>
+                  </div>
+                </div>
+                <div class="w-full md:w-7/12 xl:w-1/2 2xl:w-5/12 px-[15px]">
+                  <div class="tp-service-content">
+                    <h4 class="tp-section-title"><a class="tp_text_invert" href="details.html">Web Development</a></h4>
+                    <p>
+                      From website development and e-commerce platforms to custom <br />
+                      software and mobile apps, our development team has the expertise to <br />
+                      bring your ideas to life.
+                    </p>
+                    <div class="tp-service-btn">
+                      <a href="services.html" class="tp-btn-black btn-red-bg">
+                        <span class="tp-btn-black-filter-blur">
+                          <svg width="0" height="0">
+                            <defs>
+                              <filter id="buttonFilter4">
+                                <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="blur"></feGaussianBlur>
+                                <feColorMatrix in="blur" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 19 -9"></feColorMatrix>
+                                <feComposite in="SourceGraphic" in2="buttonFilter4" operator="atop"></feComposite>
+                                <feBlend in="SourceGraphic" in2="buttonFilter4"></feBlend>
+                              </filter>
+                            </defs>
+                          </svg>
+                        </span>
+                        <span class="tp-btn-black-filter inline-flex items-center u-filter-bf4">
+                          <span class="tp-btn-black-text">See Our Services</span>
+                          <span class="tp-btn-black-circle">
+                            <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <path d="M1 9L9 1M9 1H1M9 1V9" stroke="currentcolor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                          </span>
+                        </span>
+                      </a>
+                    </div>
+                    <div class="tp-service-category">
+                      <span>UX Design</span>
+                      <span>Frontend</span>
+                      <span>Backend</span>
+                      <span>E-commerce</span><br />
+                      <span>No Code / Low Code</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="w-full md:w-1/3 px-[15px]">
+                  <div class="tp-service-thumb text-right">
+                    <img class="tp_fade_anim" data-fade-from="right" data-delay=".2" src="assets/resources/services/service-3.png" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tp-service-item tp-service-panel">
+              <div class="flex flex-wrap mx-[-15px]">
+                <div class="w-full md:w-1/12 xl:w-1/6 2xl:w-1/4 px-[15px]">
+                  <div class="tp-service-number">
+                    <span>04.</span>
+                  </div>
+                </div>
+                <div class="w-full md:w-7/12 xl:w-1/2 2xl:w-5/12 px-[15px]">
+                  <div class="tp-service-content">
+                    <h4 class="tp-section-title"><a class="tp_text_invert" href="details.html">Branding</a></h4>
+                    <p>
+                      It's the core of your company's identity. It guides all business decisions, <br />
+                      ensuring a consistent and impactful presence in the market.
+                    </p>
+                    <div class="tp-service-btn">
+                      <a href="services.html" class="tp-btn-black btn-red-bg">
+                        <span class="tp-btn-black-filter-blur">
+                          <svg width="0" height="0">
+                            <defs>
+                              <filter id="buttonFilter5">
+                                <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="blur"></feGaussianBlur>
+                                <feColorMatrix in="blur" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 19 -9"></feColorMatrix>
+                                <feComposite in="SourceGraphic" in2="buttonFilter5" operator="atop"></feComposite>
+                                <feBlend in="SourceGraphic" in2="buttonFilter5"></feBlend>
+                              </filter>
+                            </defs>
+                          </svg>
+                        </span>
+                        <span class="tp-btn-black-filter inline-flex items-center u-filter-bf5">
+                          <span class="tp-btn-black-text">See Our Services</span>
+                          <span class="tp-btn-black-circle">
+                            <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <path d="M1 9L9 1M9 1H1M9 1V9" stroke="currentcolor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                          </span>
+                        </span>
+                      </a>
+                    </div>
+                    <div class="tp-service-category">
+                      <span>Research & Insights</span>
+                      <span>Unique Ways</span>
+                      <span>Value Proposition</span><br />
+                      <span>Naming</span>
+                      <span>Verbal Identity</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="w-full md:w-1/3 px-[15px]">
+                  <div class="tp-service-thumb text-right">
+                    <img class="tp_fade_anim" data-fade-from="right" data-delay=".2" src="assets/resources/services/service-4.png" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── CTA Strip ── -->
+          <div class="svc-cta reveal">
+            <div class="svc-cta-left">
+              <p class="svc-cta-text">Ready to build? <span>Let's scope your project.</span></p>
+              <span class="svc-cta-trust">300+ projects shipped across 60+ countries</span>
+            </div>
+            <a href="contact.html" class="svc-cta-btn">Start a Project</a>
+          </div>
+        </section>
+
+        <!-- CASE STUDIES -->
+        <section class="cases-v3" id="work" aria-labelledby="cases-heading">
+          <h2 id="cases-heading" class="sr-only">Case Studies</h2>
+          <!-- Tier 2: Marquee Band -->
+          <div class="foot-marquee" aria-hidden="true">
+            <div class="foot-marquee-track">
+              <span>SOFTIVUS</span><span class="foot-marquee-dot"></span> <span>DIGITAL EXCELLENCE</span><span class="foot-marquee-dot"></span> <span>WEB APPS</span><span class="foot-marquee-dot"></span> <span>PRODUCT DESIGN</span><span class="foot-marquee-dot"></span> <span>CYBER SECURITY</span><span class="foot-marquee-dot"></span> <span>MOBILE APPS</span><span class="foot-marquee-dot"></span> <span>SOFTIVUS</span
+              ><span class="foot-marquee-dot"></span> <span>DIGITAL EXCELLENCE</span><span class="foot-marquee-dot"></span> <span>WEB APPS</span><span class="foot-marquee-dot"></span> <span>PRODUCT DESIGN</span><span class="foot-marquee-dot"></span> <span>CYBER SECURITY</span><span class="foot-marquee-dot"></span> <span>MOBILE APPS</span><span class="foot-marquee-dot"></span>
+            </div>
+          </div>
+
+          <div class="work-section-pin-wrap">
+            <div class="work-section-container">
+              <div class="work-section-stack">
+                <!-- Cards are rendered dynamically from additional.js -->
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- ABOUT -->
+        <section class="sec abt" id="about" aria-labelledby="abt-heading">
+          <div class="section-header section-header--center">
+            <div class="section-rule reveal" aria-hidden="true">
+              <div class="section-rule-line"></div>
+              <span class="section-label">// About</span>
+              <div class="section-rule-line"></div>
+            </div>
+            <h2 id="abt-heading" class="sr-only">About</h2>
+
+            <div class="reveal reveal-d1">
+              <h3 class="section-heading"><span class="section-heading-dim">We Strive to </span><span class="section-heading-teal">Innovate</span></h3>
+              <p class="section-description">We are a team of passionate individuals who are committed to delivering the best possible results for our clients. We are always looking for new ways to improve our processes and deliver even better results.</p>
+            </div>
+          </div>
+
+          <!-- NEW 2-column setup: Stats+Text left, Rings Right -->
+          <div class="abt-grid reveal reveal-d2">
+            <div class="abt-grid-left">
+              <p class="abt-lead"><strong>Solid Strategy</strong> aligned with business needs and robust data analysis are fundamental ingredients to extract actionable insights.</p>
+
+              <p class="abt-stats-label-v2">Some Number About Us</p>
+
+              <div class="abt-stats-v2">
+                <!-- Rendered dynamically from additional.js -->
+              </div>
+            </div>
+
+            <div class="abt-grid-right h-full flex justify-center items-center">
+              <div class="abt-rings-container abt-rings-container-main">
+                <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" class="abt-rings-svg">
+                  <!-- Nested Circles with Solid Masking (Hides background lines where they overlap) -->
+                  <!-- Tangent Circle Geometry (Converging at Top-Right) -->
+                  <circle cx="270" cy="250" r="240" fill="var(--bg-2)" stroke="rgba(255,255,255,0.06)" />
+                  <circle cx="305" cy="215" r="190" class="abt-ring-base abt-ring-interactive" fill="var(--bg-2)" stroke="rgba(255,255,255,0.12)" />
+                  <circle cx="347" cy="173" r="130" fill="var(--bg-2)" stroke="rgba(255,255,255,0.12)" />
+
+                  <!-- 4th Circle: More 'inside' but prominent (Radius 90) -->
+                  <circle cx="375" cy="145" r="90" fill="var(--bg-2)" stroke="var(--teal)" stroke-opacity="0.3" class="abt-ring-glow-filter" />
+                  <!-- Product Lane - Seated on 4th Circle Line (Radius 90, Center 375, 145) -->
+                  <g class="abt-nodes-lane">
+                    <!-- Node 9: Precision -->
+                    <g class="abt-node-seq abt-node-seq--product abt-node-seq-9" style="--seq: 9">
+                      <circle cx="295" cy="95" r="14" fill="var(--teal)" fill-opacity="0.1" />
+                      <circle cx="295" cy="95" r="6" fill="var(--teal)" />
+                      <text x="282" y="90" font-family="var(--f-display)" font-weight="700" font-size="15" fill="var(--text)" text-anchor="end">Precision</text>
+                    </g>
+
+                    <!-- Node 10: Integrity -->
+                    <g class="abt-node-seq abt-node-seq--product abt-node-seq-10" style="--seq: 10">
+                      <circle cx="295" cy="195" r="14" fill="var(--teal)" fill-opacity="0.1" />
+                      <circle cx="295" cy="195" r="6" fill="var(--teal)" />
+                      <text x="282" y="200" font-family="var(--f-display)" font-weight="700" font-size="15" fill="var(--text)" text-anchor="end">Integrity</text>
+                    </g>
+                  </g>
+
+                  <!-- Product Node - Converging Point -->
+                  <g>
+                    <circle cx="438" cy="82" r="14" fill="var(--teal)" fill-opacity="0.1" />
+                    <circle cx="438" cy="82" r="6" fill="var(--teal)" />
+                    <text x="430" y="70" font-family="var(--f-display)" font-weight="700" font-size="22" fill="var(--text)" text-anchor="end">Product</text>
+                  </g>
+
+                  <!-- Insights Node - Fixed and aligned (On 2nd Circle) -->
+                  <!-- 2nd Circle Context Reveal -->
+                  <g class="abt-nodes-lane">
+                    <!-- Node 1: Analysis -->
+                    <g class="abt-node-seq abt-node-seq-1" style="--seq: 1">
+                      <circle cx="370" cy="36" r="14" fill="var(--teal)" fill-opacity="0.1" />
+                      <circle cx="370" cy="36" r="6" fill="var(--teal)" />
+                      <text x="384" y="26" font-family="var(--f-display)" font-weight="700" font-size="18" fill="var(--text)" text-anchor="start">Analysis</text>
+                    </g>
+
+                    <!-- Node 2: Strategy -->
+                    <g class="abt-node-seq abt-node-seq-2" style="--seq: 2">
+                      <circle cx="225" cy="43" r="14" fill="var(--teal)" fill-opacity="0.1" />
+                      <circle cx="225" cy="43" r="6" fill="var(--teal)" />
+                      <text x="211" y="33" font-family="var(--f-display)" font-weight="700" font-size="18" fill="var(--text)" text-anchor="end">Strategy</text>
+                    </g>
+
+                    <!-- Node 3: Insights -->
+                    <g class="abt-node-seq abt-node-seq-3" style="--seq: 3">
+                      <circle cx="126" cy="150" r="14" fill="var(--teal)" fill-opacity="0.1" />
+                      <circle cx="126" cy="150" r="6" fill="var(--teal)" />
+                      <text x="112" y="140" font-family="var(--f-display)" font-weight="700" font-size="20" fill="var(--text)" text-anchor="end">Insights</text>
+                    </g>
+
+                    <!-- Node 4: Data -->
+                    <g class="abt-node-seq abt-node-seq-4" style="--seq: 4">
+                      <circle cx="133" cy="295" r="14" fill="var(--teal)" fill-opacity="0.1" />
+                      <circle cx="133" cy="295" r="6" fill="var(--teal)" />
+                      <text x="119" y="285" font-family="var(--f-display)" font-weight="700" font-size="18" fill="var(--text)" text-anchor="end">Data</text>
+                    </g>
+
+                    <!-- Node 5: Patterns -->
+                    <g class="abt-node-seq abt-node-seq-5" style="--seq: 5">
+                      <circle cx="240" cy="393" r="14" fill="var(--teal)" fill-opacity="0.1" />
+                      <circle cx="240" cy="393" r="6" fill="var(--teal)" />
+                      <text x="226" y="383" font-family="var(--f-display)" font-weight="700" font-size="18" fill="var(--text)" text-anchor="end">Patterns</text>
+                    </g>
+                  </g>
+
+                  <!-- Growth Lane - Seated on 1st Circle Line (Radius 240, Center 270, 250) -->
+                  <g class="abt-nodes-lane">
+                    <!-- Node 6: Performance (Bottom-Right area) -->
+                    <g class="abt-node-seq abt-node-seq--growth abt-node-seq-6" style="--seq: 6">
+                      <circle cx="440" cy="420" r="14" fill="var(--teal)" fill-opacity="0.1" />
+                      <circle cx="440" cy="420" r="6" fill="var(--teal)" />
+                      <text x="454" y="415" font-family="var(--f-display)" font-weight="700" font-size="16" fill="var(--text)" text-anchor="start">Performance</text>
+                    </g>
+
+                    <!-- Node 7: Efficiency (Top-Right-ish area) -->
+                    <g class="abt-node-seq abt-node-seq--growth abt-node-seq-7" style="--seq: 7">
+                      <circle cx="332" cy="18" r="14" fill="var(--teal)" fill-opacity="0.1" />
+                      <circle cx="332" cy="18" r="6" fill="var(--teal)" />
+                      <text x="332" y="-2" font-family="var(--f-display)" font-weight="700" font-size="20" fill="var(--text)" text-anchor="middle">Efficiency</text>
+                    </g>
+
+                    <!-- Node 8: Success (Far Left) -->
+                    <g class="abt-node-seq abt-node-seq--growth abt-node-seq-8" style="--seq: 8">
+                      <circle cx="30" cy="250" r="14" fill="var(--teal)" fill-opacity="0.1" />
+                      <circle cx="30" cy="250" r="6" fill="var(--teal)" />
+                      <text x="16" y="245" font-family="var(--f-display)" font-weight="700" font-size="16" fill="var(--text)" text-anchor="end">Success</text>
+                    </g>
+                  </g>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- INDUSTRIES -->
+        <section class="sec indus" id="industries" aria-labelledby="indus-heading">
           <div class="section-rule reveal" aria-hidden="true">
             <div class="section-rule-line"></div>
-            <span class="section-label">// Services</span>
+            <span class="section-label">// Industries</span>
             <div class="section-rule-line"></div>
           </div>
-          <h2 id="section-heading-services" class="sr-only">Our Services</h2>
 
-          <div class="reveal reveal-d1">
-            <h3 class="section-heading"><span class="section-heading-dim">We Design </span>Build & <span
-                class="section-heading-teal">Ship</span>
-            </h3>
-            <p class="section-description">From first pixel to final deployment — every engagement is end-to-end,
-              in-house,
-              and
-              built
-              to perform.</p>
-          </div>
-        </div>
-
-        
-        <div class="tp-service-pin">
-          <div class="tp-service-item tp-service-panel">
-            <div class="flex flex-wrap mx-[-15px]">
-              <div class="w-full md:w-1/12 xl:w-1/6 2xl:w-1/4 px-[15px]">
-                <div class="tp-service-number">
-                  <span>01.</span>
-                </div>
-              </div>
-              <div class="w-full md:w-7/12 xl:w-1/2 2xl:w-5/12 px-[15px]">
-                <div class="tp-service-content">
-                  <h4 class="tp-section-title"><a class="tp_text_invert" href="details.html">Web Design</a></h4>
-                  <p>
-                    Whether you need stunning visuals for your website, captivating graphics
-                    <br> for your marketing materials, or innovative UI/UX designs for your
-                    app, our <br> team of experts is here to turn your vision into reality.
-                  </p>
-                  <div class="tp-service-btn">
-                    <a href="services.html" class="tp-btn-black btn-red-bg">
-                      <span class="tp-btn-black-filter-blur">
-                        <svg width="0" height="0">
-                          <defs>
-                            <filter id="buttonFilter2">
-                              <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="blur"></feGaussianBlur>
-                              <feColorMatrix in="blur" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 19 -9">
-                              </feColorMatrix>
-                              <feComposite in="SourceGraphic" in2="buttonFilter2" operator="atop"></feComposite>
-                              <feBlend in="SourceGraphic" in2="buttonFilter2">
-                              </feBlend>
-                            </filter>
-                          </defs>
-                        </svg>
-                      </span>
-                      <span class="tp-btn-black-filter inline-flex items-center u-filter-bf2">
-                        <span class="tp-btn-black-text">See Our Services</span>
-                        <span class="tp-btn-black-circle">
-                          <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M1 9L9 1M9 1H1M9 1V9" stroke="currentcolor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                          </svg>
-                        </span>
-                      </span>
-                    </a>
-                  </div>
-                  <div class="tp-service-category">
-                    <span>UX Design</span>
-                    <span>User Testing</span>
-                    <span>Motion Design</span><br>
-                    <span>Product Prototype</span>
-                  </div>
-                </div>
-              </div>
-              <div class="w-full md:w-1/3 px-[15px]">
-                <div class="tp-service-thumb text-right">
-                  <img class="tp_fade_anim" data-fade-from="right" data-delay=".2" src="assets/resources/services/service-1.png" alt="">
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="tp-service-item tp-service-panel">
-            <div class="flex flex-wrap mx-[-15px]">
-              <div class="w-full md:w-1/12 xl:w-1/6 2xl:w-1/4 px-[15px]">
-                <div class="tp-service-number">
-                  <span>02.</span>
-                </div>
-              </div>
-              <div class="w-full md:w-7/12 xl:w-1/2 2xl:w-5/12 px-[15px]">
-                <div class="tp-service-content">
-                  <h4 class="tp-section-title"><a class="tp_text_invert" href="details.html">Product Design</a></h4>
-                  <p>
-                    Our product design services focus on creating intuitive and
-                    aesthetically <br> pleasing products that resonate with your audience
-                    and stand out <br> in the market.
-                  </p>
-                  <div class="tp-service-btn">
-                    <a href="services.html" class="tp-btn-black btn-red-bg">
-                      <span class="tp-btn-black-filter-blur">
-                        <svg width="0" height="0">
-                          <defs>
-                            <filter id="buttonFilter3">
-                              <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="blur"></feGaussianBlur>
-                              <feColorMatrix in="blur" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 19 -9">
-                              </feColorMatrix>
-                              <feComposite in="SourceGraphic" in2="buttonFilter3" operator="atop"></feComposite>
-                              <feBlend in="SourceGraphic" in2="buttonFilter3">
-                              </feBlend>
-                            </filter>
-                          </defs>
-                        </svg>
-                      </span>
-                      <span class="tp-btn-black-filter inline-flex items-center u-filter-bf3">
-                        <span class="tp-btn-black-text">See Our Services</span>
-                        <span class="tp-btn-black-circle">
-                          <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M1 9L9 1M9 1H1M9 1V9" stroke="currentcolor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                          </svg>
-                        </span>
-                      </span>
-                    </a>
-                  </div>
-                  <div class="tp-service-category">
-                    <span>UX Design</span>
-                    <span>User Testing</span>
-                    <span>Product Prototype</span>
-                    <span>Mobile UI</span>
-                    <span>Sotware UI design</span>
-                    <span>Web app design</span>
-                  </div>
-                </div>
-              </div>
-              <div class="w-full md:w-1/3 px-[15px]">
-                <div class="tp-service-thumb text-right">
-                  <img class="tp_fade_anim" data-fade-from="right" data-delay=".2" src="assets/resources/services/service-2.png" alt="">
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="tp-service-item tp-service-panel">
-            <div class="flex flex-wrap mx-[-15px]">
-              <div class="w-full md:w-1/12 xl:w-1/6 2xl:w-1/4 px-[15px]">
-                <div class="tp-service-number">
-                  <span>03.</span>
-                </div>
-              </div>
-              <div class="w-full md:w-7/12 xl:w-1/2 2xl:w-5/12 px-[15px]">
-                <div class="tp-service-content">
-                  <h4 class="tp-section-title"><a class="tp_text_invert" href="details.html">Web Development</a></h4>
-                  <p>
-                    From website development and e-commerce platforms to custom <br>
-                    software and mobile apps, our development team has the expertise to <br>
-                    bring your ideas to life.
-                  </p>
-                  <div class="tp-service-btn">
-                    <a href="services.html" class="tp-btn-black btn-red-bg">
-                      <span class="tp-btn-black-filter-blur">
-                        <svg width="0" height="0">
-                          <defs>
-                            <filter id="buttonFilter4">
-                              <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="blur"></feGaussianBlur>
-                              <feColorMatrix in="blur" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 19 -9">
-                              </feColorMatrix>
-                              <feComposite in="SourceGraphic" in2="buttonFilter4" operator="atop"></feComposite>
-                              <feBlend in="SourceGraphic" in2="buttonFilter4">
-                              </feBlend>
-                            </filter>
-                          </defs>
-                        </svg>
-                      </span>
-                      <span class="tp-btn-black-filter inline-flex items-center u-filter-bf4">
-                        <span class="tp-btn-black-text">See Our Services</span>
-                        <span class="tp-btn-black-circle">
-                          <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M1 9L9 1M9 1H1M9 1V9" stroke="currentcolor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                          </svg>
-                        </span>
-                      </span>
-                    </a>
-                  </div>
-                  <div class="tp-service-category">
-                    <span>UX Design</span>
-                    <span>Frontend</span>
-                    <span>Backend</span>
-                    <span>E-commerce</span><br>
-                    <span>No Code / Low Code</span>
-                  </div>
-                </div>
-              </div>
-              <div class="w-full md:w-1/3 px-[15px]">
-                <div class="tp-service-thumb text-right">
-                  <img class="tp_fade_anim" data-fade-from="right" data-delay=".2" src="assets/resources/services/service-3.png" alt="">
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="tp-service-item tp-service-panel">
-            <div class="flex flex-wrap mx-[-15px]">
-              <div class="w-full md:w-1/12 xl:w-1/6 2xl:w-1/4 px-[15px]">
-                <div class="tp-service-number">
-                  <span>04.</span>
-                </div>
-              </div>
-              <div class="w-full md:w-7/12 xl:w-1/2 2xl:w-5/12 px-[15px]">
-                <div class="tp-service-content">
-                  <h4 class="tp-section-title"><a class="tp_text_invert" href="details.html">Branding</a></h4>
-                  <p>
-                    It's the core of your company's identity. It guides all business
-                    decisions, <br> ensuring a consistent and impactful presence in the
-                    market.
-                  </p>
-                  <div class="tp-service-btn">
-                    <a href="services.html" class="tp-btn-black btn-red-bg">
-                      <span class="tp-btn-black-filter-blur">
-                        <svg width="0" height="0">
-                          <defs>
-                            <filter id="buttonFilter5">
-                              <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="blur"></feGaussianBlur>
-                              <feColorMatrix in="blur" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 19 -9">
-                              </feColorMatrix>
-                              <feComposite in="SourceGraphic" in2="buttonFilter5" operator="atop"></feComposite>
-                              <feBlend in="SourceGraphic" in2="buttonFilter5">
-                              </feBlend>
-                            </filter>
-                          </defs>
-                        </svg>
-                      </span>
-                      <span class="tp-btn-black-filter inline-flex items-center u-filter-bf5">
-                        <span class="tp-btn-black-text">See Our Services</span>
-                        <span class="tp-btn-black-circle">
-                          <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M1 9L9 1M9 1H1M9 1V9" stroke="currentcolor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                          </svg>
-                        </span>
-                      </span>
-                    </a>
-                  </div>
-                  <div class="tp-service-category">
-                    <span>Research & Insights</span>
-                    <span>Unique Ways</span>
-                    <span>Value Proposition</span><br>
-                    <span>Naming</span>
-                    <span>Verbal Identity</span>
-                  </div>
-                </div>
-              </div>
-              <div class="w-full md:w-1/3 px-[15px]">
-                <div class="tp-service-thumb text-right">
-                  <img class="tp_fade_anim" data-fade-from="right" data-delay=".2" src="assets/resources/services/service-4.png" alt="">
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- ── CTA Strip ── -->
-        <div class="svc-cta reveal">
-          <div class="svc-cta-left">
-            <p class="svc-cta-text">Ready to build? <span>Let's scope your project.</span></p>
-            <span class="svc-cta-trust">300+ projects shipped across 60+ countries</span>
-          </div>
-          <a href="contact.html" class="svc-cta-btn">Start a Project</a>
-        </div>
-
-      </section>
-
-      <!-- CASE STUDIES -->
-      <section class="cases-v3" id="work" aria-labelledby="cases-heading">
-        <h2 id="cases-heading" class="sr-only">Case Studies</h2>
-        <!-- Tier 2: Marquee Band -->
-        <div class="foot-marquee" aria-hidden="true">
-          <div class="foot-marquee-track">
-            <span>SOFTIVUS</span><span class="foot-marquee-dot"></span>
-            <span>DIGITAL EXCELLENCE</span><span class="foot-marquee-dot"></span>
-            <span>WEB APPS</span><span class="foot-marquee-dot"></span>
-            <span>PRODUCT DESIGN</span><span class="foot-marquee-dot"></span>
-            <span>CYBER SECURITY</span><span class="foot-marquee-dot"></span>
-            <span>MOBILE APPS</span><span class="foot-marquee-dot"></span>
-            <span>SOFTIVUS</span><span class="foot-marquee-dot"></span>
-            <span>DIGITAL EXCELLENCE</span><span class="foot-marquee-dot"></span>
-            <span>WEB APPS</span><span class="foot-marquee-dot"></span>
-            <span>PRODUCT DESIGN</span><span class="foot-marquee-dot"></span>
-            <span>CYBER SECURITY</span><span class="foot-marquee-dot"></span>
-            <span>MOBILE APPS</span><span class="foot-marquee-dot"></span>
-          </div>
-        </div>
-
-        <div class="work-section-pin-wrap">
-          <div class="work-section-container">
-            <div class="work-section-stack">
-              <!-- Cards are rendered dynamically from additional.js -->
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- ABOUT -->
-      <section class="sec abt" id="about" aria-labelledby="abt-heading">
-
-        <div class="section-header section-header--center">
-          <div class="section-rule reveal" aria-hidden="true">
-            <div class="section-rule-line"></div>
-            <span class="section-label">// About</span>
-            <div class="section-rule-line"></div>
-          </div>
-          <h2 id="abt-heading" class="sr-only">About</h2>
-
-          <div class="reveal reveal-d1">
-            <h3 class="section-heading"><span class="section-heading-dim">We Strive to </span><span
-                class="section-heading-teal">Innovate</span>
-            </h3>
-            <p class="section-description">We are a team of passionate individuals who are committed to delivering the
-              best
-              possible
-              results for our clients. We are always looking for new ways to improve our processes and deliver even
-              better results.</p>
-          </div>
-        </div>
-
-        <!-- NEW 2-column setup: Stats+Text left, Rings Right -->
-        <div class="abt-grid reveal reveal-d2">
-
-          <div class="abt-grid-left">
-            <p class="abt-lead"><strong>Solid Strategy</strong> aligned with business needs and robust data analysis
-              are fundamental ingredients to extract actionable insights.</p>
-
-            <p class="abt-stats-label-v2">Some Number About Us</p>
-
-            <div class="abt-stats-v2">
-              <!-- Rendered dynamically from additional.js -->
-            </div>
-          </div>
-
-          <div class="abt-grid-right h-full flex justify-center items-center">
-            <div class="abt-rings-container abt-rings-container-main">
-              <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" class="abt-rings-svg">
-                <!-- Nested Circles with Solid Masking (Hides background lines where they overlap) -->
-                <!-- Tangent Circle Geometry (Converging at Top-Right) -->
-                <circle cx="270" cy="250" r="240" fill="var(--bg-2)" stroke="rgba(255,255,255,0.06)" />
-                <circle cx="305" cy="215" r="190" class="abt-ring-base abt-ring-interactive" fill="var(--bg-2)"
-                  stroke="rgba(255,255,255,0.12)" />
-                <circle cx="347" cy="173" r="130" fill="var(--bg-2)" stroke="rgba(255,255,255,0.12)" />
-
-                <!-- 4th Circle: More 'inside' but prominent (Radius 90) -->
-                <circle cx="375" cy="145" r="90" fill="var(--bg-2)" stroke="var(--teal)" stroke-opacity="0.3"
-                  class="abt-ring-glow-filter" />
-                <!-- Product Lane - Seated on 4th Circle Line (Radius 90, Center 375, 145) -->
-                <g class="abt-nodes-lane">
-                  <!-- Node 9: Precision -->
-                  <g class="abt-node-seq abt-node-seq--product abt-node-seq-9" style="--seq: 9">
-                    <circle cx="295" cy="95" r="14" fill="var(--teal)" fill-opacity="0.1" />
-                    <circle cx="295" cy="95" r="6" fill="var(--teal)" />
-                    <text x="282" y="90" font-family="var(--f-display)" font-weight="700" font-size="15"
-                      fill="var(--text)" text-anchor="end">Precision</text>
-                  </g>
-
-                  <!-- Node 10: Integrity -->
-                  <g class="abt-node-seq abt-node-seq--product abt-node-seq-10" style="--seq: 10">
-                    <circle cx="295" cy="195" r="14" fill="var(--teal)" fill-opacity="0.1" />
-                    <circle cx="295" cy="195" r="6" fill="var(--teal)" />
-                    <text x="282" y="200" font-family="var(--f-display)" font-weight="700" font-size="15"
-                      fill="var(--text)" text-anchor="end">Integrity</text>
-                  </g>
-                </g>
-
-                <!-- Product Node - Converging Point -->
-                <g>
-                  <circle cx="438" cy="82" r="14" fill="var(--teal)" fill-opacity="0.1" />
-                  <circle cx="438" cy="82" r="6" fill="var(--teal)" />
-                  <text x="430" y="70" font-family="var(--f-display)" font-weight="700" font-size="22"
-                    fill="var(--text)" text-anchor="end">Product</text>
-                </g>
-
-                <!-- Insights Node - Fixed and aligned (On 2nd Circle) -->
-                <!-- 2nd Circle Context Reveal -->
-                <g class="abt-nodes-lane">
-                  <!-- Node 1: Analysis -->
-                  <g class="abt-node-seq abt-node-seq-1" style="--seq: 1">
-                    <circle cx="370" cy="36" r="14" fill="var(--teal)" fill-opacity="0.1" />
-                    <circle cx="370" cy="36" r="6" fill="var(--teal)" />
-                    <text x="384" y="26" font-family="var(--f-display)" font-weight="700" font-size="18"
-                      fill="var(--text)" text-anchor="start">Analysis</text>
-                  </g>
-
-                  <!-- Node 2: Strategy -->
-                  <g class="abt-node-seq abt-node-seq-2" style="--seq: 2">
-                    <circle cx="225" cy="43" r="14" fill="var(--teal)" fill-opacity="0.1" />
-                    <circle cx="225" cy="43" r="6" fill="var(--teal)" />
-                    <text x="211" y="33" font-family="var(--f-display)" font-weight="700" font-size="18"
-                      fill="var(--text)" text-anchor="end">Strategy</text>
-                  </g>
-
-                  <!-- Node 3: Insights -->
-                  <g class="abt-node-seq abt-node-seq-3" style="--seq: 3">
-                    <circle cx="126" cy="150" r="14" fill="var(--teal)" fill-opacity="0.1" />
-                    <circle cx="126" cy="150" r="6" fill="var(--teal)" />
-                    <text x="112" y="140" font-family="var(--f-display)" font-weight="700" font-size="20"
-                      fill="var(--text)" text-anchor="end">Insights</text>
-                  </g>
-
-                  <!-- Node 4: Data -->
-                  <g class="abt-node-seq abt-node-seq-4" style="--seq: 4">
-                    <circle cx="133" cy="295" r="14" fill="var(--teal)" fill-opacity="0.1" />
-                    <circle cx="133" cy="295" r="6" fill="var(--teal)" />
-                    <text x="119" y="285" font-family="var(--f-display)" font-weight="700" font-size="18"
-                      fill="var(--text)" text-anchor="end">Data</text>
-                  </g>
-
-                  <!-- Node 5: Patterns -->
-                  <g class="abt-node-seq abt-node-seq-5" style="--seq: 5">
-                    <circle cx="240" cy="393" r="14" fill="var(--teal)" fill-opacity="0.1" />
-                    <circle cx="240" cy="393" r="6" fill="var(--teal)" />
-                    <text x="226" y="383" font-family="var(--f-display)" font-weight="700" font-size="18"
-                      fill="var(--text)" text-anchor="end">Patterns</text>
-                  </g>
-                </g>
-
-                <!-- Growth Lane - Seated on 1st Circle Line (Radius 240, Center 270, 250) -->
-                <g class="abt-nodes-lane">
-                  <!-- Node 6: Performance (Bottom-Right area) -->
-                  <g class="abt-node-seq abt-node-seq--growth abt-node-seq-6" style="--seq: 6">
-                    <circle cx="440" cy="420" r="14" fill="var(--teal)" fill-opacity="0.1" />
-                    <circle cx="440" cy="420" r="6" fill="var(--teal)" />
-                    <text x="454" y="415" font-family="var(--f-display)" font-weight="700" font-size="16"
-                      fill="var(--text)" text-anchor="start">Performance</text>
-                  </g>
-
-                  <!-- Node 7: Efficiency (Top-Right-ish area) -->
-                  <g class="abt-node-seq abt-node-seq--growth abt-node-seq-7" style="--seq: 7">
-                    <circle cx="332" cy="18" r="14" fill="var(--teal)" fill-opacity="0.1" />
-                    <circle cx="332" cy="18" r="6" fill="var(--teal)" />
-                    <text x="332" y="-2" font-family="var(--f-display)" font-weight="700" font-size="20"
-                      fill="var(--text)" text-anchor="middle">Efficiency</text>
-                  </g>
-
-                  <!-- Node 8: Success (Far Left) -->
-                  <g class="abt-node-seq abt-node-seq--growth abt-node-seq-8" style="--seq: 8">
-                    <circle cx="30" cy="250" r="14" fill="var(--teal)" fill-opacity="0.1" />
-                    <circle cx="30" cy="250" r="6" fill="var(--teal)" />
-                    <text x="16" y="245" font-family="var(--f-display)" font-weight="700" font-size="16"
-                      fill="var(--text)" text-anchor="end">Success</text>
-                  </g>
-                </g>
-              </svg>
-            </div>
-          </div>
-
-        </div>
-
-
-      </section>
-
-      <!-- INDUSTRIES -->
-      <section class="sec indus" id="industries" aria-labelledby="indus-heading">
-
-        <div class="section-rule reveal" aria-hidden="true">
-          <div class="section-rule-line"></div>
-          <span class="section-label">// Industries</span>
-          <div class="section-rule-line"></div>
-        </div>
-
-        <div class="indus-header reveal">
-          <div class="indus-header-left">
-            <h2 id="indus-heading" class="section-heading">
-              <span class="section-heading-dim">Shaping </span><span class="section-heading-teal">Success</span><br>
-              Across Industries
-            </h2>
-          </div>
-          <div class="indus-header-right">
-            <p class="indus-sub">Whatever your industry, we build technology that fixes what's slowing you down.</p>
-            <a href="#contact" class="indus-link u-text-teal">Explore All Industries <i
-                class="ph ph-arrow-up-right"></i></a>
-          </div>
-        </div>
-
-        <div class="indus-grid reveal reveal-d1">
-          <!-- Rendered dynamically via renderIndustries in additional.js -->
-        </div>
-
-        <!-- Stack Marquee Part -->
-        <div class="indus-stack-wrap">
           <div class="indus-header reveal">
             <div class="indus-header-left">
-              <h2 class="section-heading">
-                <span class="section-heading-dim">Any Stack. </span><span class="section-heading-teal">Any
-                  Challenge.</span><br>
-                We Back It All.
+              <h2 id="indus-heading" class="section-heading">
+                <span class="section-heading-dim">Shaping </span><span class="section-heading-teal">Success</span><br />
+                Across Industries
               </h2>
             </div>
             <div class="indus-header-right">
-              <p class="indus-sub">120+ engineers. 100+ technologies. No matter what your stack demands, we're ready.
-              </p>
-              <a href="#contact" class="indus-link u-text-teal">All Technology <i class="ph ph-arrow-up-right"></i></a>
+              <p class="indus-sub">Whatever your industry, we build technology that fixes what's slowing you down.</p>
+              <a href="#contact" class="indus-link u-text-teal">Explore All Industries <i class="ph ph-arrow-up-right"></i></a>
             </div>
           </div>
 
-          <div class="stack-marquee-container reveal">
-            <div class="stack-marquee">
-              <div class="stack-item">
-                <i class="ph ph-google-logo"></i>
-                <span>Google Cloud</span>
-              </div>
-              <div class="stack-item">
-                <i class="ph ph-package"></i>
-                <span>Docker</span>
-              </div>
-              <div class="stack-item">
-                <i class="ph ph-intersect"></i>
-                <span>Kubernetes</span>
-              </div>
-              <div class="stack-item">
-                <i class="ph ph-brain"></i>
-                <span>OpenAI</span>
-              </div>
-              <div class="stack-item">
-                <i class="ph ph-shopping-cart"></i>
-                <span>WooCommerce</span>
-              </div>
-              <div class="stack-item">
-                <i class="ph ph-figma-logo"></i>
-                <span>Figma</span>
-              </div>
-              <div class="stack-item">
-                <i class="ph ph-database"></i>
-                <span>MySQL</span>
-              </div>
-              <div class="stack-item">
-                <i class="ph ph-file-sql"></i>
-                <span>Postgres</span>
-              </div>
-              <div class="stack-item">
-                <i class="ph ph-database"></i>
-                <span>Oracle</span>
-              </div>
-              <div class="stack-item">
-                <i class="ph ph-leaf"></i>
-                <span>MongoDB</span>
-              </div>
-              <div class="stack-item">
-                <i class="ph ph-code"></i>
-                <span>React</span>
-              </div>
-              <div class="stack-item">
-                <i class="ph ph-cpu"></i>
-                <span>Node.js</span>
-              </div>
+          <div class="indus-grid reveal reveal-d1">
+            <!-- Rendered dynamically via renderIndustries in additional.js -->
+          </div>
 
-              <!-- Duplicate for seamless loop -->
-              <div class="stack-item">
-                <i class="ph ph-google-logo"></i>
-                <span>Google Cloud</span>
+          <!-- Stack Marquee Part -->
+          <div class="indus-stack-wrap">
+            <div class="indus-header reveal">
+              <div class="indus-header-left">
+                <h2 class="section-heading">
+                  <span class="section-heading-dim">Any Stack. </span><span class="section-heading-teal">Any Challenge.</span><br />
+                  We Back It All.
+                </h2>
               </div>
-              <div class="stack-item">
-                <i class="ph ph-package"></i>
-                <span>Docker</span>
+              <div class="indus-header-right">
+                <p class="indus-sub">120+ engineers. 100+ technologies. No matter what your stack demands, we're ready.</p>
+                <a href="#contact" class="indus-link u-text-teal">All Technology <i class="ph ph-arrow-up-right"></i></a>
               </div>
-              <div class="stack-item">
-                <i class="ph ph-intersect"></i>
-                <span>Kubernetes</span>
-              </div>
-              <div class="stack-item">
-                <i class="ph ph-brain"></i>
-                <span>OpenAI</span>
-              </div>
-              <div class="stack-item">
-                <i class="ph ph-shopping-cart"></i>
-                <span>WooCommerce</span>
-              </div>
-              <div class="stack-item">
-                <i class="ph ph-figma-logo"></i>
-                <span>Figma</span>
-              </div>
-              <div class="stack-item">
-                <i class="ph ph-database"></i>
-                <span>MySQL</span>
-              </div>
-              <div class="stack-item">
-                <i class="ph ph-file-sql"></i>
-                <span>Postgres</span>
-              </div>
-              <div class="stack-item">
-                <i class="ph ph-database"></i>
-                <span>Oracle</span>
-              </div>
-              <div class="stack-item">
-                <i class="ph ph-leaf"></i>
-                <span>MongoDB</span>
-              </div>
-              <div class="stack-item">
-                <i class="ph ph-code"></i>
-                <span>React</span>
-              </div>
-              <div class="stack-item">
-                <i class="ph ph-cpu"></i>
-                <span>Node.js</span>
+            </div>
+
+            <div class="stack-marquee-container reveal">
+              <div class="stack-marquee">
+                <div class="stack-item">
+                  <i class="ph ph-google-logo"></i>
+                  <span>Google Cloud</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-package"></i>
+                  <span>Docker</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-intersect"></i>
+                  <span>Kubernetes</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-brain"></i>
+                  <span>OpenAI</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-shopping-cart"></i>
+                  <span>WooCommerce</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-figma-logo"></i>
+                  <span>Figma</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-database"></i>
+                  <span>MySQL</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-file-sql"></i>
+                  <span>Postgres</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-database"></i>
+                  <span>Oracle</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-leaf"></i>
+                  <span>MongoDB</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-code"></i>
+                  <span>React</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-cpu"></i>
+                  <span>Node.js</span>
+                </div>
+
+                <!-- Duplicate for seamless loop -->
+                <div class="stack-item">
+                  <i class="ph ph-google-logo"></i>
+                  <span>Google Cloud</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-package"></i>
+                  <span>Docker</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-intersect"></i>
+                  <span>Kubernetes</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-brain"></i>
+                  <span>OpenAI</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-shopping-cart"></i>
+                  <span>WooCommerce</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-figma-logo"></i>
+                  <span>Figma</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-database"></i>
+                  <span>MySQL</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-file-sql"></i>
+                  <span>Postgres</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-database"></i>
+                  <span>Oracle</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-leaf"></i>
+                  <span>MongoDB</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-code"></i>
+                  <span>React</span>
+                </div>
+                <div class="stack-item">
+                  <i class="ph ph-cpu"></i>
+                  <span>Node.js</span>
+                </div>
               </div>
             </div>
           </div>
-        </div>
+        </section>
 
-      </section>
+        <!-- TESTIMONIALS -->
+        <section class="sec testi" id="testimonials" aria-labelledby="testi-heading">
+          <div class="section-header section-header--center">
+            <div class="section-rule reveal" aria-hidden="true">
+              <div class="section-rule-line"></div>
+              <span class="section-label">// Testimonials</span>
+              <div class="section-rule-line"></div>
+            </div>
+            <h2 id="testi-heading" class="sr-only">Testimonials</h2>
 
-      <!-- TESTIMONIALS -->
-      <section class="sec testi" id="testimonials" aria-labelledby="testi-heading">
-
-        <div class="section-header section-header--center">
-          <div class="section-rule reveal" aria-hidden="true">
-            <div class="section-rule-line"></div>
-            <span class="section-label">// Testimonials</span>
-            <div class="section-rule-line"></div>
+            <div class="reveal reveal-d1">
+              <h3 class="section-heading"><span class="section-heading-dim">What Our </span>Clients <span class="section-heading-teal">Report</span></h3>
+              <p class="section-description">Direct feedback from executives and technical leaders we've partnered with.</p>
+            </div>
           </div>
-          <h2 id="testi-heading" class="sr-only">Testimonials</h2>
 
-          <div class="reveal reveal-d1">
-            <h3 class="section-heading"><span class="section-heading-dim">What Our </span>Clients <span
-                class="section-heading-teal">Report</span>
-            </h3>
-            <p class="section-description">Direct feedback from executives and technical leaders we've partnered with.
-            </p>
-          </div>
-        </div>
-
-        <!-- Testimonial Slider -->
-        <div class="testi-slider reveal" role="region" aria-roledescription="carousel" aria-label="Client testimonials">
-
-          <div class="testi-stage">
-
-            <!-- Slide 1 -->
-            <blockquote class="testi-slide active" id="testi-panel-0" role="tabpanel" aria-labelledby="testi-tab-0" data-slide="0" aria-hidden="false">
-              <div class="testi-slide-inner">
-                <div class="testi-quote-col">
-                  <div class="testi-quote-mark" aria-hidden="true">&ldquo;</div>
-                  <p class="testi-quote-text">Softivus rebuilt our entire payment infrastructure in 14 weeks.
-                    Transaction processing speed improved by 340%, and we haven't had a single minute of unplanned
-                    downtime since launch.</p>
-                </div>
-                <div class="testi-author-col">
-                  <div class="testi-slide-counter" aria-hidden="true">
-                    <span class="testi-counter-current">01</span><span class="testi-counter-sep">/</span><span
-                      class="testi-counter-total">03</span>
+          <!-- Testimonial Slider -->
+          <div class="testi-slider reveal" role="region" aria-roledescription="carousel" aria-label="Client testimonials">
+            <div class="testi-stage">
+              <!-- Slide 1 -->
+              <blockquote class="testi-slide active" id="testi-panel-0" role="tabpanel" aria-labelledby="testi-tab-0" data-slide="0" aria-hidden="false">
+                <div class="testi-slide-inner">
+                  <div class="testi-quote-col">
+                    <div class="testi-quote-mark" aria-hidden="true">&ldquo;</div>
+                    <p class="testi-quote-text">Softivus rebuilt our entire payment infrastructure in 14 weeks. Transaction processing speed improved by 340%, and we haven't had a single minute of unplanned downtime since launch.</p>
                   </div>
-                  <div class="testi-author-card">
-                    <div class="testi-av testi-av--teal" aria-hidden="true">
-                      JM</div>
-                    <div class="testi-author-info">
-                      <div class="testi-name">Jonathan Mueller</div>
-                      <div class="testi-role">CTO, NovaPay</div>
+                  <div class="testi-author-col">
+                    <div class="testi-slide-counter" aria-hidden="true"><span class="testi-counter-current">01</span><span class="testi-counter-sep">/</span><span class="testi-counter-total">03</span></div>
+                    <div class="testi-author-card">
+                      <div class="testi-av testi-av--teal" aria-hidden="true">JM</div>
+                      <div class="testi-author-info">
+                        <div class="testi-name">Jonathan Mueller</div>
+                        <div class="testi-role">CTO, NovaPay</div>
+                      </div>
+                      <div class="testi-stars" role="img" aria-label="5 out of 5 stars"><span class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star" aria-hidden="true">&#9733;</span></div>
                     </div>
-                    <div class="testi-stars" role="img" aria-label="5 out of 5 stars">
-                      <span class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star"
-                        aria-hidden="true">&#9733;</span><span class="testi-star" aria-hidden="true">&#9733;</span><span
-                        class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star"
-                        aria-hidden="true">&#9733;</span>
-                    </div>
+                    <div class="testi-scan-line" aria-hidden="true"></div>
                   </div>
-                  <div class="testi-scan-line" aria-hidden="true"></div>
                 </div>
+              </blockquote>
+
+              <!-- Slide 2 -->
+              <blockquote class="testi-slide" id="testi-panel-1" role="tabpanel" aria-labelledby="testi-tab-1" data-slide="1" aria-hidden="true">
+                <div class="testi-slide-inner">
+                  <div class="testi-quote-col">
+                    <div class="testi-quote-mark" aria-hidden="true">&ldquo;</div>
+                    <p class="testi-quote-text">They didn't just build what we asked for &mdash; they challenged our assumptions, improved our architecture, and delivered a platform that scaled beyond our projections. Exceptional engineering team.</p>
+                  </div>
+                  <div class="testi-author-col">
+                    <div class="testi-slide-counter" aria-hidden="true"><span class="testi-counter-current">02</span><span class="testi-counter-sep">/</span><span class="testi-counter-total">03</span></div>
+                    <div class="testi-author-card">
+                      <div class="testi-av testi-av--signal" aria-hidden="true">SP</div>
+                      <div class="testi-author-info">
+                        <div class="testi-name">Sarah Park</div>
+                        <div class="testi-role">VP Engineering, Orbix</div>
+                      </div>
+                      <div class="testi-stars" role="img" aria-label="5 out of 5 stars"><span class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star" aria-hidden="true">&#9733;</span></div>
+                    </div>
+                    <div class="testi-scan-line" aria-hidden="true"></div>
+                  </div>
+                </div>
+              </blockquote>
+
+              <!-- Slide 3 -->
+              <blockquote class="testi-slide" id="testi-panel-2" role="tabpanel" aria-labelledby="testi-tab-2" data-slide="2" aria-hidden="true">
+                <div class="testi-slide-inner">
+                  <div class="testi-quote-col">
+                    <div class="testi-quote-mark" aria-hidden="true">&ldquo;</div>
+                    <p class="testi-quote-text">After migrating to the headless architecture Softivus designed, our mobile conversion rate jumped 215% and page load dropped to under 1.2 seconds. The ROI was evident within the first month.</p>
+                  </div>
+                  <div class="testi-author-col">
+                    <div class="testi-slide-counter" aria-hidden="true"><span class="testi-counter-current">03</span><span class="testi-counter-sep">/</span><span class="testi-counter-total">03</span></div>
+                    <div class="testi-author-card">
+                      <div class="testi-av testi-av--steel" aria-hidden="true">DA</div>
+                      <div class="testi-author-info">
+                        <div class="testi-name">David Andersen</div>
+                        <div class="testi-role">CEO, Cartly</div>
+                      </div>
+                      <div class="testi-stars" role="img" aria-label="5 out of 5 stars"><span class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star" aria-hidden="true">&#9733;</span></div>
+                    </div>
+                    <div class="testi-scan-line" aria-hidden="true"></div>
+                  </div>
+                </div>
+              </blockquote>
+            </div>
+
+            <!-- Navigation -->
+            <div class="testi-nav">
+              <div class="testi-dots" role="tablist" aria-label="Testimonial slides">
+                <button class="testi-dot active" id="testi-tab-0" role="tab" aria-selected="true" aria-controls="testi-panel-0" aria-label="Testimonial 1 of 3" data-slide="0">
+                  <span class="testi-dot-inner"></span>
+                  <i class="ph ph-circle testi-dot-ring" aria-hidden="true"></i>
+                </button>
+                <button class="testi-dot" id="testi-tab-1" role="tab" aria-selected="false" aria-controls="testi-panel-1" aria-label="Testimonial 2 of 3" data-slide="1">
+                  <span class="testi-dot-inner"></span>
+                  <i class="ph ph-circle testi-dot-ring" aria-hidden="true"></i>
+                </button>
+                <button class="testi-dot" id="testi-tab-2" role="tab" aria-selected="false" aria-controls="testi-panel-2" aria-label="Testimonial 3 of 3" data-slide="2">
+                  <span class="testi-dot-inner"></span>
+                  <i class="ph ph-circle testi-dot-ring" aria-hidden="true"></i>
+                </button>
               </div>
-            </blockquote>
-
-            <!-- Slide 2 -->
-            <blockquote class="testi-slide" id="testi-panel-1" role="tabpanel" aria-labelledby="testi-tab-1" data-slide="1" aria-hidden="true">
-              <div class="testi-slide-inner">
-                <div class="testi-quote-col">
-                  <div class="testi-quote-mark" aria-hidden="true">&ldquo;</div>
-                  <p class="testi-quote-text">They didn't just build what we asked for &mdash; they challenged our
-                    assumptions, improved our architecture, and delivered a platform that scaled beyond our
-                    projections.
-                    Exceptional engineering team.</p>
-                </div>
-                <div class="testi-author-col">
-                  <div class="testi-slide-counter" aria-hidden="true">
-                    <span class="testi-counter-current">02</span><span class="testi-counter-sep">/</span><span
-                      class="testi-counter-total">03</span>
-                  </div>
-                  <div class="testi-author-card">
-                    <div class="testi-av testi-av--signal" aria-hidden="true">SP</div>
-                    <div class="testi-author-info">
-                      <div class="testi-name">Sarah Park</div>
-                      <div class="testi-role">VP Engineering, Orbix</div>
-                    </div>
-                    <div class="testi-stars" role="img" aria-label="5 out of 5 stars">
-                      <span class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star"
-                        aria-hidden="true">&#9733;</span><span class="testi-star" aria-hidden="true">&#9733;</span><span
-                        class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star"
-                        aria-hidden="true">&#9733;</span>
-                    </div>
-                  </div>
-                  <div class="testi-scan-line" aria-hidden="true"></div>
-                </div>
+              <div class="testi-arrows">
+                <button class="testi-arrow testi-arrow--prev" aria-label="Previous testimonial">
+                  <i class="ph ph-arrow-left"></i>
+                </button>
+                <button class="testi-arrow testi-arrow--next" aria-label="Next testimonial">
+                  <i class="ph ph-arrow-right"></i>
+                </button>
               </div>
-            </blockquote>
-
-            <!-- Slide 3 -->
-            <blockquote class="testi-slide" id="testi-panel-2" role="tabpanel" aria-labelledby="testi-tab-2" data-slide="2" aria-hidden="true">
-              <div class="testi-slide-inner">
-                <div class="testi-quote-col">
-                  <div class="testi-quote-mark" aria-hidden="true">&ldquo;</div>
-                  <p class="testi-quote-text">After migrating to the headless architecture Softivus designed, our
-                    mobile
-                    conversion rate jumped 215% and page load dropped to under 1.2 seconds. The ROI was evident within
-                    the first month.</p>
-                </div>
-                <div class="testi-author-col">
-                  <div class="testi-slide-counter" aria-hidden="true">
-                    <span class="testi-counter-current">03</span><span class="testi-counter-sep">/</span><span
-                      class="testi-counter-total">03</span>
-                  </div>
-                  <div class="testi-author-card">
-                    <div class="testi-av testi-av--steel" aria-hidden="true">DA</div>
-                    <div class="testi-author-info">
-                      <div class="testi-name">David Andersen</div>
-                      <div class="testi-role">CEO, Cartly</div>
-                    </div>
-                    <div class="testi-stars" role="img" aria-label="5 out of 5 stars">
-                      <span class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star"
-                        aria-hidden="true">&#9733;</span><span class="testi-star" aria-hidden="true">&#9733;</span><span
-                        class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star"
-                        aria-hidden="true">&#9733;</span>
-                    </div>
-                  </div>
-                  <div class="testi-scan-line" aria-hidden="true"></div>
-                </div>
-              </div>
-            </blockquote>
-
-          </div>
-
-          <!-- Navigation -->
-          <div class="testi-nav">
-            <div class="testi-dots" role="tablist" aria-label="Testimonial slides">
-              <button class="testi-dot active" id="testi-tab-0" role="tab" aria-selected="true" aria-controls="testi-panel-0" aria-label="Testimonial 1 of 3"
-                data-slide="0">
-                <span class="testi-dot-inner"></span>
-                <i class="ph ph-circle testi-dot-ring" aria-hidden="true"></i>
-              </button>
-              <button class="testi-dot" id="testi-tab-1" role="tab" aria-selected="false" aria-controls="testi-panel-1" aria-label="Testimonial 2 of 3" data-slide="1">
-                <span class="testi-dot-inner"></span>
-                <i class="ph ph-circle testi-dot-ring" aria-hidden="true"></i>
-              </button>
-              <button class="testi-dot" id="testi-tab-2" role="tab" aria-selected="false" aria-controls="testi-panel-2" aria-label="Testimonial 3 of 3" data-slide="2">
-                <span class="testi-dot-inner"></span>
-                <i class="ph ph-circle testi-dot-ring" aria-hidden="true"></i>
-              </button>
-            </div>
-            <div class="testi-arrows">
-              <button class="testi-arrow testi-arrow--prev" aria-label="Previous testimonial">
-                <i class="ph ph-arrow-left"></i>
-              </button>
-              <button class="testi-arrow testi-arrow--next" aria-label="Next testimonial">
-                <i class="ph ph-arrow-right"></i>
-              </button>
-            </div>
-          </div>
-
-          <div class="sr-only" aria-live="polite" id="testiAnnounce"></div>
-
-        </div>
-
-      </section>
-
-      <!-- FINAL CTA -->
-      <section class="fcta reveal" id="contact" aria-labelledby="fcta-heading">
-
-        <video class="fcta-video" autoplay muted loop playsinline aria-hidden="true">
-          <source src="assets/resources/cta.mp4" type="video/mp4">
-        </video>
-        <div class="fcta-overlay" aria-hidden="true"></div>
-
-        <div class="fcta-inner">
-
-          <div class="fcta-badge" role="status">
-            <span class="fcta-badge-dot" aria-hidden="true"></span>
-            Accepting New Projects &middot; Q1 2026
-          </div>
-
-          <h2 id="fcta-heading" class="fcta-title">
-            <span class="section-heading-dim">Ready to </span>Build Something <span
-              class="section-heading-teal">Exceptional?</span>
-          </h2>
-          <p class="fcta-sub">Book a free 30-minute strategy call. We'll audit your current stack, identify
-            high-impact
-            opportunities, and map out a clear path to launch.</p>
-
-          <a href="/strategy" class="fcta-btn">
-            Book a Strategy Call
-            <i class="ph ph-arrow-right" aria-hidden="true"></i>
-          </a>
-
-          <p class="fcta-reassure" aria-hidden="true">
-            <span>Free 30-min consultation</span>
-            <span>No obligation</span>
-            <span>Reply within 2 hours</span>
-          </p>
-
-        </div>
-      </section>
-
-      <!-- COMMUNITY + NEWSLETTER -->
-      <section class="sec engage" id="resources" aria-labelledby="engage-heading">
-
-        <!-- Animated background orbs -->
-        <div class="engage-bg" aria-hidden="true">
-          <div class="engage-orb engage-orb-1"></div>
-          <div class="engage-orb engage-orb-2"></div>
-          <div class="engage-orb engage-orb-3"></div>
-        </div>
-
-        <!-- Section Header -->
-        <div class="section-header section-header--center">
-          <div class="section-rule reveal" aria-hidden="true">
-            <div class="section-rule-line"></div>
-            <span class="section-label">// Connect</span>
-            <div class="section-rule-line"></div>
-          </div>
-          <h2 id="engage-heading" class="sr-only">Community &amp; Newsletter</h2>
-
-          <div class="reveal reveal-d1">
-            <h3 class="section-heading"><span class="section-heading-dim">Join the </span><span
-                class="section-heading-teal">Network</span></h3>
-            <p class="section-description">Be part of a growing community of engineers, founders, and builders pushing
-              the
-              boundaries
-              of the web.</p>
-          </div>
-        </div>
-
-        <div class="engage-grid reveal reveal-d2">
-
-          <!-- Discord Community -->
-          <div class="engage-card engage-card-discord">
-            <div class="engage-dots" aria-hidden="true"></div>
-
-            <div class="engage-ico-lg engage-ico-discord" aria-hidden="true">
-              <i class="ph ph-discord-logo"></i>
             </div>
 
-            <h3 class="engage-title">Join the Softivus Developer Community</h3>
-            <p class="engage-desc">Connect with builders, engineers, and founders shaping the future of the web. Share
-              ideas, get help, and collaborate on cutting-edge projects.</p>
+            <div class="sr-only" aria-live="polite" id="testiAnnounce"></div>
+          </div>
+        </section>
 
-            <div class="engage-members" role="group" aria-label="2,400+ active developers">
-              <span class="engage-members-dot" aria-hidden="true"></span>
-              <span class="engage-members-count">2,400+ developers online</span>
+        <!-- FINAL CTA -->
+        <section class="fcta reveal" id="contact" aria-labelledby="fcta-heading">
+          <video class="fcta-video" autoplay muted loop playsinline aria-hidden="true">
+            <source src="assets/resources/cta.mp4" type="video/mp4" />
+          </video>
+          <div class="fcta-overlay" aria-hidden="true"></div>
+
+          <div class="fcta-inner">
+            <div class="fcta-badge" role="status">
+              <span class="fcta-badge-dot" aria-hidden="true"></span>
+              Accepting New Projects &middot; Q1 2026
             </div>
 
-            <a href="https://discord.gg" target="_blank" rel="noopener noreferrer"
-              class="engage-btn engage-btn-discord">
-              <i class="ph ph-discord-logo"></i>
-              Join Discord
+            <h2 id="fcta-heading" class="fcta-title"><span class="section-heading-dim">Ready to </span>Build Something <span class="section-heading-teal">Exceptional?</span></h2>
+            <p class="fcta-sub">Book a free 30-minute strategy call. We'll audit your current stack, identify high-impact opportunities, and map out a clear path to launch.</p>
+
+            <a href="/strategy" class="fcta-btn">
+              Book a Strategy Call
               <i class="ph ph-arrow-right" aria-hidden="true"></i>
             </a>
+
+            <p class="fcta-reassure" aria-hidden="true">
+              <span>Free 30-min consultation</span>
+              <span>No obligation</span>
+              <span>Reply within 2 hours</span>
+            </p>
+          </div>
+        </section>
+
+        <!-- COMMUNITY + NEWSLETTER -->
+        <section class="sec engage" id="resources" aria-labelledby="engage-heading">
+          <!-- Animated background orbs -->
+          <div class="engage-bg" aria-hidden="true">
+            <div class="engage-orb engage-orb-1"></div>
+            <div class="engage-orb engage-orb-2"></div>
+            <div class="engage-orb engage-orb-3"></div>
           </div>
 
-          <!-- Newsletter -->
-          <div class="engage-card engage-card-news">
-            <div class="engage-hud-corners" aria-hidden="true"></div>
-
-            <div class="engage-ico-lg engage-ico-mail" aria-hidden="true">
-              <i class="ph ph-envelope-simple"></i>
+          <!-- Section Header -->
+          <div class="section-header section-header--center">
+            <div class="section-rule reveal" aria-hidden="true">
+              <div class="section-rule-line"></div>
+              <span class="section-label">// Connect</span>
+              <div class="section-rule-line"></div>
             </div>
+            <h2 id="engage-heading" class="sr-only">Community &amp; Newsletter</h2>
 
-            <h3 class="engage-title">Stay in the Loop</h3>
-            <p class="engage-desc">Get product insights, engineering strategies, and exclusive updates from the
-              Softivus
-              team. Zero spam, pure signal.</p>
-
-            <div class="engage-members" role="group" aria-label="8,000+ subscribers">
-              <span class="engage-members-dot" aria-hidden="true"></span>
-              <span class="engage-members-count">Join 8,000+ subscribers</span>
+            <div class="reveal reveal-d1">
+              <h3 class="section-heading"><span class="section-heading-dim">Join the </span><span class="section-heading-teal">Network</span></h3>
+              <p class="section-description">Be part of a growing community of engineers, founders, and builders pushing the boundaries of the web.</p>
             </div>
+          </div>
 
-            <form class="engage-form" aria-label="Newsletter signup">
-              <input type="email" class="engage-input" placeholder="Enter your email" required
-                aria-label="Email address">
-              <button type="submit" class="engage-btn engage-btn-news">
-                Subscribe
+          <div class="engage-grid reveal reveal-d2">
+            <!-- Discord Community -->
+            <div class="engage-card engage-card-discord">
+              <div class="engage-dots" aria-hidden="true"></div>
+
+              <div class="engage-ico-lg engage-ico-discord" aria-hidden="true">
+                <i class="ph ph-discord-logo"></i>
+              </div>
+
+              <h3 class="engage-title">Join the Softivus Developer Community</h3>
+              <p class="engage-desc">Connect with builders, engineers, and founders shaping the future of the web. Share ideas, get help, and collaborate on cutting-edge projects.</p>
+
+              <div class="engage-members" role="group" aria-label="2,400+ active developers">
+                <span class="engage-members-dot" aria-hidden="true"></span>
+                <span class="engage-members-count">2,400+ developers online</span>
+              </div>
+
+              <a href="https://discord.gg" target="_blank" rel="noopener noreferrer" class="engage-btn engage-btn-discord">
+                <i class="ph ph-discord-logo"></i>
+                Join Discord
                 <i class="ph ph-arrow-right" aria-hidden="true"></i>
-              </button>
-            </form>
+              </a>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="engage-card engage-card-news">
+              <div class="engage-hud-corners" aria-hidden="true"></div>
+
+              <div class="engage-ico-lg engage-ico-mail" aria-hidden="true">
+                <i class="ph ph-envelope-simple"></i>
+              </div>
+
+              <h3 class="engage-title">Stay in the Loop</h3>
+              <p class="engage-desc">Get product insights, engineering strategies, and exclusive updates from the Softivus team. Zero spam, pure signal.</p>
+
+              <div class="engage-members" role="group" aria-label="8,000+ subscribers">
+                <span class="engage-members-dot" aria-hidden="true"></span>
+                <span class="engage-members-count">Join 8,000+ subscribers</span>
+              </div>
+
+              <form class="engage-form" aria-label="Newsletter signup">
+                <input type="email" class="engage-input" placeholder="Enter your email" required aria-label="Email address" />
+                <button type="submit" class="engage-btn engage-btn-news">
+                  Subscribe
+                  <i class="ph ph-arrow-right" aria-hidden="true"></i>
+                </button>
+              </form>
+            </div>
           </div>
+        </section>
 
-        </div>
-      </section>
-
-      <!-- FOOTER -->
-      <include-footer />
-
+        <!-- FOOTER -->
+        <include-footer />
+      </div>
     </div>
-  </div>
 
-
-  <!-- GSAP scripts are now bundled via npm -->
-
-</body>
-
+    <!-- GSAP scripts are now bundled via npm -->
+  </body>
 </html>

@@ -1,334 +1,320 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <title>Softivus — Engineering Digital Excellence</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&family=Lexend:wght@300;400;500;600;700&family=Fira+Code:wght@400;500;600&family=Satisfy&display=swap"
-        rel="stylesheet" />
-    <link rel="stylesheet" type="text/css"
-        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
-    <link rel="stylesheet" type="text/css"
-        href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/bold/style.css" />
-</head>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&family=Lexend:wght@300;400;500;600;700&family=Fira+Code:wght@400;500;600&family=Satisfy&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/bold/style.css" />
+  </head>
 
-
-
-<body>
+  <body>
     <include-header />
     <div id="smooth-wrapper">
-        <div id="smooth-content">
-            <!-- section:hero area -->
-             <section class="resources-hero">
-                 <div class="container mx-auto px-[15px]">
-                     <div class="hero-content">
-                         <h1 class="hero-title tp_fade_anim">
-                             Insights, Guides, and Tools for <span class="accent">Your Industry</span>.
-                         </h1>
+      <div id="smooth-content">
+        <!-- section:hero area -->
+        <section class="resources-hero">
+          <div class="container mx-auto px-[15px]">
+            <div class="hero-content">
+              <h1 class="hero-title tp_fade_anim">Insights, Guides, and Tools for <span class="accent">Your Industry</span>.</h1>
 
-                         <div class="search-box tp_fade_anim" data-delay=".5">
-                             <div class="search-input-wrapper">
-                                 <i class="ph ph-magnifying-glass"></i>
-                                 <input type="text" class="search-input" placeholder="Search for resources, tutorials..."
-                                     aria-label="Search resources">
-                             </div>
-                         </div>
-
-                         <nav class="category-filters tp_fade_anim" data-delay=".7">
-                             <button class="filter-btn active">All</button>
-                             <button class="filter-btn">Blog</button>
-                             <button class="filter-btn">Whitepapers</button>
-                             <button class="filter-btn">Case Studies</button>
-                             <button class="filter-btn">Tutorials</button>
-                         </nav>
-                     </div>
-                 </div>
-             </section>
-
-             <!-- section:featured content -->
-              <section class="it-about-area it-about-ptb pt-140 pb-90 p-relative">
-                  <div class="it-about-shape-wrap">
-                      <img data-speed="1.1" class="it-about-shape-1 d-none d-xxl-block" src="assets/resources/resources/about-shape-1.png" alt="">
-                      <img data-speed=".9" class="it-about-shape-2" src="assets/resources/resources/about-shape-2.png" alt="">
-                  </div>
-                  <div class="container container-1230">
-                      <div class="row gx-5">
-                          <div class="col-xl-4">
-                              <div class="it-about-title-box z-index-2">
-                                  <span class="tp-section-subtitle-platform platform-text-black mb-20 tp-split-text tp-split-right">Featured Content</span>
-                                  <h4 class="tp-section-title-platform platform-text-black fs-84 mb-30 tp-split-text tp-split-right">Latest Insights & Expertise</h4>
-                                  <div class="tp_text_anim">
-                                      <p>
-                                          That’s why we’re dedicated to providing innovative, reliable, and responsive IT solutions that keep your operations running smoothly and securely
-                                      </p>
-                                  </div>
-                                  <div class="tp_fade_anim" data-fade-from="top" data-ease="bounce">
-                                      <a class="tp-btn-black-radius btn-blue-bg  d-inline-flex align-items-center justify-content-between mr-15" href="about.html">
-                                          <span>
-                                              <span class="text-1">More about Us</span>
-                                              <span class="text-2">More about Us</span>
-                                          </span>
-                                          <i>
-                                              <span>
-                                                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                                      <path d="M1 11L11 1M11 1H1M11 1V11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                                                  </svg>
-                                                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                                      <path d="M1 11L11 1M11 1H1M11 1V11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                                                  </svg>
-                                              </span>
-                                          </i>
-                                      </a>
-                                  </div>
-                              </div>
-                          </div>
-                          <div class="col-xl-8 ms-auto">
-                              <div class="row gx-5 align-items-end">
-                                  <div class="col-lg-6">
-                                      <div class="it-about-thumb">
-                                          <div class="p-relative">
-                                              <div class="it-about-thumb-inner mb-10">
-                                                  <img class="img-1" data-speed=".9" src="assets/resources/resources/success-1.png" alt="">
-                                              </div>
-                                              <div class="it-about-info-wrap">
-                                                  <div class="it-about-info-item d-inline-flex align-items-center" data-parallax='{"x": 50, "smoothness": 30}'>
-                                                      <i><span>15</span>+</i>
-                                                      <p>Years of <br> Experience</p>
-                                                  </div>
-                                                  <div class="it-about-info-item d-inline-flex align-items-center" data-bg-color="#DACBFF" data-parallax='{"x": -50, "smoothness": 30}'>
-                                                      <i><span>61</span>+</i>
-                                                      <p>Projects <br> Worldwide</p>
-                                                  </div>
-                                              </div>
-                                          </div>
-                                          <img class="img-2 mb-20" src="assets/resources/resources/success-2.png" alt="">
-                                      </div>
-                                  </div>
-                                  <div class="col-lg-6 ms-auto text-end">
-                                      <div class="it-about-thumb">
-                                          <img class="img-3" data-speed="1.1" src="assets/resources/resources/success-3.png" alt="">
-                                      </div>
-                                  </div>
-                              </div>
-                          </div>
-                      </div>
-                  </div>
-              </section>
-
-            <!-- section: Softivus Resources (About) Ported and Contextualized -->
-             <section>
-            <div class="ar-about-area cnt-about-style pt-120 pb-160 overflow-hidden">
-                <img class="ar-about-shape" src="https://placehold.co/800x800/transparent/666" alt="">
-                <div class="container">
-                    <div class="ar-about-title-wrap mb-60">
-                        <div class="row align-items-end">
-                            <div class="col-xl-8 col-lg-8">
-                                <div class="ar-about-title-box">
-                                    <span class="cnt-section-subtitle tp_fade_anim" data-delay=".3">Core Infrastructure</span>
-                                    <h3 class="tp-section-title-clash-600 tp_fade_anim" data-delay=".4">
-                                        A powerful digital infrastructure designed to <br>
-                                        scale with your global ambition.
-                                    </h3>
-                                </div>
-                            </div>
-                            <div class="col-xl-4 col-lg-4 d-none d-lg-block">
-                                <div class="ar-about-top-img text-end">
-                                    <img data-speed=".9" src="assets/resources/resources/construction-top.png" alt="Infrastructure Detail">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="row align-items-end">
-                        <div class="col-xl-5 col-lg-5 col-md-7">
-                            <div class="ar-about-thumb p-relative">
-                                <img data-speed=".9" src="assets/resources/resources/office-main.png" alt="Engineering Hub">
-                            </div>
-                        </div>
-                        <div class="col-xl-4 col-lg-4 col-md-10 order-1 order-lg-0">
-                            <div class="ar-about-content">
-                                <h3 class="ar-about-title-sm tp_fade_anim" data-delay=".3">
-                                    Advanced Tooling & <br>
-                                    Technical Resource <br>
-                                    Management.
-                                </h3>
-                                <div class="tp_fade_anim" data-delay=".4">
-                                    <p>
-                                        Our ecosystem is built on a foundation of proprietary tooling and high-performance server architecture. This allows our teams to ship enterprise-grade products with unparalleled speed and security.
-                                    </p>
-                                </div>
-                                <div class="cnt-about-btn-box tp_fade_anim" data-delay=".5" data-fade-from="top" data-ease="bounce">
-                                    <a class="tp-btn-black-square cnt-btn-style style-2" href="about.html">
-                                        <span>
-                                            <span class="text-1">View All Services</span>
-                                        </span>
-                                        <i>
-                                            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                                <path d="M1 11L11 1" stroke="currentcolor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
-                                                <path d="M1 1H11V11" stroke="currentcolor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
-                                            </svg>
-                                        </i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-xl-3 col-lg-3 col-md-5 order-0 order-lg-0">
-                            <div data-speed="1.1" class="ar-about-exp-wrap d-flex justify-content-xxl-start justify-content-end">
-                                <div class="ar-about-exp-box">
-                                    <span>YEARS OF <br> EXPERIENCE</span>
-                                    <h4>17</h4>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+              <div class="search-box tp_fade_anim" data-delay=".5">
+                <div class="search-input-wrapper">
+                  <i class="ph ph-magnifying-glass"></i>
+                  <input type="text" class="search-input" placeholder="Search for resources, tutorials..." aria-label="Search resources" />
                 </div>
+              </div>
+
+              <nav class="category-filters tp_fade_anim" data-delay=".7">
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">Blog</button>
+                <button class="filter-btn">Whitepapers</button>
+                <button class="filter-btn">Case Studies</button>
+                <button class="filter-btn">Tutorials</button>
+              </nav>
             </div>
-            </section>
+          </div>
+        </section>
 
-            <!-- section:benifit area -->
-             <section>
-                <div class="it-benifit-area p-relative pt-120 pb-20">
-                    <div class="container container-1230">
-                        <div class="it-benifit-bg pt-120 pb-120 z-index-1" data-bg-color="#1A1B1E">
-                            <div class="it-benifit-shape">
-                                <img class="tp-zoom-in-out" src="assets/resources/resources/benifits-shape.png" alt="">
-                            </div>
-                            <div class="row">
-                                <div class="col-xl-6">
-                                    <div class="it-benifit-title-box mb-55">
-                                        <span class="tp-section-subtitle-platform platform-text-black mb-20">Benefits</span>
-                                        <h4 class="tp-section-title-platform platform-text-black mb-20">Delivering more Than Just Solutions</h4>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="col-lg-4">
-                                    <div class="it-benifit-item">
-                                        <div class="it-benifit-icon">
-                                            <span>
-                                                <i class="ph-bold ph-rocket-launch"></i>
-                                            </span>
-                                        </div>
-                                        <div class="it-benifit-content">
-                                            <h4 class="it-benifit-title"><a href="#">Grow your business</a></h4>
-                                            <p>
-                                                We believe in challenges and so we
-                                                have made challenges.
-                                            </p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-lg-4">
-                                    <div class="it-benifit-item">
-                                        <div class="it-benifit-icon">
-                                            <span>
-                                                <i class="ph-bold ph-hand-coins"></i>
-                                            </span>
-                                        </div>
-                                        <div class="it-benifit-content">
-                                            <h4 class="it-benifit-title"><a href="#">Cost savings ideas</a></h4>
-                                            <p>
-                                                We believe in challenges and so we
-                                                have made challenges.
-                                            </p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-lg-4">
-                                    <div class="it-benifit-item">
-                                        <div class="it-benifit-icon">
-                                            <span>
-                                                <i class="ph-bold ph-lightning"></i>
-                                            </span>
-                                        </div>
-                                        <div class="it-benifit-content">
-                                            <h4 class="it-benifit-title"><a href="#">Boost performance</a></h4>
-                                            <p>
-                                                We believe in challenges and so we
-                                                have made challenges.
-                                            </p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+        <!-- section:featured content -->
+        <section class="it-about-area it-about-ptb pt-140 pb-90 p-relative">
+          <div class="it-about-shape-wrap">
+            <img data-speed="1.1" class="it-about-shape-1 d-none d-xxl-block" src="assets/resources/resources/about-shape-1.png" alt="" />
+            <img data-speed=".9" class="it-about-shape-2" src="assets/resources/resources/about-shape-2.png" alt="" />
+          </div>
+          <div class="container container-1230">
+            <div class="row gx-5">
+              <div class="col-xl-4">
+                <div class="it-about-title-box z-index-2">
+                  <span class="tp-section-subtitle-platform platform-text-black mb-20 tp-split-text tp-split-right">Featured Content</span>
+                  <h4 class="tp-section-title-platform platform-text-black fs-84 mb-30 tp-split-text tp-split-right">Latest Insights & Expertise</h4>
+                  <div class="tp_text_anim">
+                    <p>That’s why we’re dedicated to providing innovative, reliable, and responsive IT solutions that keep your operations running smoothly and securely</p>
+                  </div>
+                  <div class="tp_fade_anim" data-fade-from="top" data-ease="bounce">
+                    <a class="tp-btn-black-radius btn-blue-bg d-inline-flex align-items-center justify-content-between mr-15" href="about.html">
+                      <span>
+                        <span class="text-1">More about Us</span>
+                        <span class="text-2">More about Us</span>
+                      </span>
+                      <i>
+                        <span>
+                          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M1 11L11 1M11 1H1M11 1V11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                          </svg>
+                          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M1 11L11 1M11 1H1M11 1V11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                          </svg>
+                        </span>
+                      </i>
+                    </a>
+                  </div>
                 </div>
-                </section>
+              </div>
+              <div class="col-xl-8 ms-auto">
+                <div class="row gx-5 align-items-end">
+                  <div class="col-lg-6">
+                    <div class="it-about-thumb">
+                      <div class="p-relative">
+                        <div class="it-about-thumb-inner mb-10">
+                          <img class="img-1" data-speed=".9" src="assets/resources/resources/success-1.png" alt="" />
+                        </div>
+                        <div class="it-about-info-wrap">
+                          <div class="it-about-info-item d-inline-flex align-items-center" data-parallax='{"x": 50, "smoothness": 30}'>
+                            <i><span>15</span>+</i>
+                            <p>
+                              Years of <br />
+                              Experience
+                            </p>
+                          </div>
+                          <div class="it-about-info-item d-inline-flex align-items-center" data-bg-color="#DACBFF" data-parallax='{"x": -50, "smoothness": 30}'>
+                            <i><span>61</span>+</i>
+                            <p>
+                              Projects <br />
+                              Worldwide
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                      <img class="img-2 mb-20" src="assets/resources/resources/success-2.png" alt="" />
+                    </div>
+                  </div>
+                  <div class="col-lg-6 ms-auto text-end">
+                    <div class="it-about-thumb">
+                      <img class="img-3" data-speed="1.1" src="assets/resources/resources/success-3.png" alt="" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
 
-            <!-- section: stay connected -->
-            <section class="crp-success-area mb-70 p-relative">
-                <div class="crp-success-big-img anim-zoomin-wrap">
-                    <img class="w-100 anim-zoomin" src="assets/resources/resources/success-big.png" alt="">
-                </div>
-                <div class="container-fluid p-0">
-                    <div class="row gx-10">
-                        <div class="offset-xxl-7 col-xxl-5 offset-xl-6 col-xl-6">
-                            <div class="row gx-10">
-                                <div class="col-xl-6 col-lg-6 col-md-6 mb-10">
-                                    <div class="crp-success-item">
-                                        <div class="crp-success-img anim-zoomin-wrap">
-                                            <img class="w-100 anim-zoomin" src="assets/resources/resources/success-sm-1.png" alt="">
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-xl-6 col-lg-6 col-md-6 mb-10">
-                                    <div class="crp-success-item p-relative" data-bg-color="#50703D">
-                                        <div class="crp-success-content-wrap">
-                                            <div class="crp-success-content d-flex flex-column justify-content-between">
-                                                <p>We helped to get companies with $25M+ funding</p>
-                                                <span><i data-purecounter-duration="1" data-purecounter-end="25" class="purecounter">25</i>M+</span>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-xl-6 col-lg-6 col-md-6 mb-10">
-                                    <div class="crp-success-item p-relative" data-bg-color="#FFEB53">
-                                        <div class="crp-success-content-wrap crp-success-yellow-box">
-                                            <div class="crp-success-content d-flex flex-column justify-content-between">
-                                                <p>Unique & <br> new business tips</p>
-                                                <div class="crp-success-btn-box">
-                                                    <a class="tp-btn-green-border" href="contact.html">
-                                                        <span>
-                                                            <span class="text-1">Contact Us</span>
-                                                            <span class="text-2">Contact Us</span>
-                                                        </span>
-                                                        <i>
-                                                            <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                                                <path d="M1 9L9 1M9 1V9M9 1L1 1" stroke="#2A4C3A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                                                            </svg>
-                                                            <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                                                <path d="M1 9L9 1M9 1V9M9 1L1 1" stroke="#2A4C3A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                                                            </svg>
-                                                        </i>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-xl-6 col-lg-6 col-md-6 mb-10">
-                                    <div class="crp-success-item">
-                                        <div class="crp-success-img anim-zoomin-wrap">
-                                            <img class="w-100 anim-zoomin" src="assets/resources/resources/success-sm-2.png" alt="">
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
+        <!-- section: Softivus Resources (About) Ported and Contextualized -->
+        <section>
+          <div class="ar-about-area cnt-about-style pt-120 pb-160 overflow-hidden">
+            <img class="ar-about-shape" src="https://placehold.co/800x800/transparent/666" alt="" />
+            <div class="container">
+              <div class="ar-about-title-wrap mb-60">
+                <div class="row align-items-end">
+                  <div class="col-xl-8 col-lg-8">
+                    <div class="ar-about-title-box">
+                      <span class="cnt-section-subtitle tp_fade_anim" data-delay=".3">Core Infrastructure</span>
+                      <h3 class="tp-section-title-clash-600 tp_fade_anim" data-delay=".4">
+                        A powerful digital infrastructure designed to <br />
+                        scale with your global ambition.
+                      </h3>
                     </div>
+                  </div>
+                  <div class="col-xl-4 col-lg-4 d-none d-lg-block">
+                    <div class="ar-about-top-img text-end">
+                      <img data-speed=".9" src="assets/resources/resources/construction-top.png" alt="Infrastructure Detail" />
+                    </div>
+                  </div>
                 </div>
-            </section>
-            <include-footer />
-        </div>
+              </div>
+              <div class="row align-items-end">
+                <div class="col-xl-5 col-lg-5 col-md-7">
+                  <div class="ar-about-thumb p-relative">
+                    <img data-speed=".9" src="assets/resources/resources/office-main.png" alt="Engineering Hub" />
+                  </div>
+                </div>
+                <div class="col-xl-4 col-lg-4 col-md-10 order-1 order-lg-0">
+                  <div class="ar-about-content">
+                    <h3 class="ar-about-title-sm tp_fade_anim" data-delay=".3">
+                      Advanced Tooling & <br />
+                      Technical Resource <br />
+                      Management.
+                    </h3>
+                    <div class="tp_fade_anim" data-delay=".4">
+                      <p>Our ecosystem is built on a foundation of proprietary tooling and high-performance server architecture. This allows our teams to ship enterprise-grade products with unparalleled speed and security.</p>
+                    </div>
+                    <div class="cnt-about-btn-box tp_fade_anim" data-delay=".5" data-fade-from="top" data-ease="bounce">
+                      <a class="tp-btn-black-square cnt-btn-style style-2" href="about.html">
+                        <span>
+                          <span class="text-1">View All Services</span>
+                        </span>
+                        <i>
+                          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M1 11L11 1" stroke="currentcolor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                            <path d="M1 1H11V11" stroke="currentcolor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                          </svg>
+                        </i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-xl-3 col-lg-3 col-md-5 order-0 order-lg-0">
+                  <div data-speed="1.1" class="ar-about-exp-wrap d-flex justify-content-xxl-start justify-content-end">
+                    <div class="ar-about-exp-box">
+                      <span
+                        >YEARS OF <br />
+                        EXPERIENCE</span
+                      >
+                      <h4>17</h4>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- section:benifit area -->
+        <section>
+          <div class="it-benifit-area p-relative pt-120 pb-20">
+            <div class="container container-1230">
+              <div class="it-benifit-bg pt-120 pb-120 z-index-1" data-bg-color="#1A1B1E">
+                <div class="it-benifit-shape">
+                  <img class="tp-zoom-in-out" src="assets/resources/resources/benifits-shape.png" alt="" />
+                </div>
+                <div class="row">
+                  <div class="col-xl-6">
+                    <div class="it-benifit-title-box mb-55">
+                      <span class="tp-section-subtitle-platform platform-text-black mb-20">Benefits</span>
+                      <h4 class="tp-section-title-platform platform-text-black mb-20">Delivering more Than Just Solutions</h4>
+                    </div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-lg-4">
+                    <div class="it-benifit-item">
+                      <div class="it-benifit-icon">
+                        <span>
+                          <i class="ph-bold ph-rocket-launch"></i>
+                        </span>
+                      </div>
+                      <div class="it-benifit-content">
+                        <h4 class="it-benifit-title"><a href="#">Grow your business</a></h4>
+                        <p>We believe in challenges and so we have made challenges.</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4">
+                    <div class="it-benifit-item">
+                      <div class="it-benifit-icon">
+                        <span>
+                          <i class="ph-bold ph-hand-coins"></i>
+                        </span>
+                      </div>
+                      <div class="it-benifit-content">
+                        <h4 class="it-benifit-title"><a href="#">Cost savings ideas</a></h4>
+                        <p>We believe in challenges and so we have made challenges.</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4">
+                    <div class="it-benifit-item">
+                      <div class="it-benifit-icon">
+                        <span>
+                          <i class="ph-bold ph-lightning"></i>
+                        </span>
+                      </div>
+                      <div class="it-benifit-content">
+                        <h4 class="it-benifit-title"><a href="#">Boost performance</a></h4>
+                        <p>We believe in challenges and so we have made challenges.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- section: stay connected -->
+        <section class="crp-success-area mb-70 p-relative">
+          <div class="crp-success-big-img anim-zoomin-wrap">
+            <img class="w-100 anim-zoomin" src="assets/resources/resources/success-big.png" alt="" />
+          </div>
+          <div class="container-fluid p-0">
+            <div class="row gx-10">
+              <div class="offset-xxl-7 col-xxl-5 offset-xl-6 col-xl-6">
+                <div class="row gx-10">
+                  <div class="col-xl-6 col-lg-6 col-md-6 mb-10">
+                    <div class="crp-success-item">
+                      <div class="crp-success-img anim-zoomin-wrap">
+                        <img class="w-100 anim-zoomin" src="assets/resources/resources/success-sm-1.png" alt="" />
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-xl-6 col-lg-6 col-md-6 mb-10">
+                    <div class="crp-success-item p-relative" data-bg-color="#50703D">
+                      <div class="crp-success-content-wrap">
+                        <div class="crp-success-content d-flex flex-column justify-content-between">
+                          <p>We helped to get companies with $25M+ funding</p>
+                          <span><i data-purecounter-duration="1" data-purecounter-end="25" class="purecounter">25</i>M+</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-xl-6 col-lg-6 col-md-6 mb-10">
+                    <div class="crp-success-item p-relative" data-bg-color="#FFEB53">
+                      <div class="crp-success-content-wrap crp-success-yellow-box">
+                        <div class="crp-success-content d-flex flex-column justify-content-between">
+                          <p>
+                            Unique & <br />
+                            new business tips
+                          </p>
+                          <div class="crp-success-btn-box">
+                            <a class="tp-btn-green-border" href="contact.html">
+                              <span>
+                                <span class="text-1">Contact Us</span>
+                                <span class="text-2">Contact Us</span>
+                              </span>
+                              <i>
+                                <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                  <path d="M1 9L9 1M9 1V9M9 1L1 1" stroke="#2A4C3A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                                <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                  <path d="M1 9L9 1M9 1V9M9 1L1 1" stroke="#2A4C3A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                              </i>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-xl-6 col-lg-6 col-md-6 mb-10">
+                    <div class="crp-success-item">
+                      <div class="crp-success-img anim-zoomin-wrap">
+                        <img class="w-100 anim-zoomin" src="assets/resources/resources/success-sm-2.png" alt="" />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <include-footer />
+      </div>
     </div>
 
-    
-
     <!-- GSAP scripts are now bundled via npm -->
-</body>
-
+  </body>
 </html>

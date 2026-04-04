@@ -8,7 +8,7 @@ export function initMainPage(reducedMotion, smoother) {
     const heroVidInit = document.getElementById('heroVideo');
     const heroOverlayInit = document.querySelector('.hero-video-overlay');
     const hudInit = document.querySelector('.hud');
-    
+
     if (heroVidInit) heroVidInit.style.opacity = '0';
     if (heroOverlayInit) heroOverlayInit.style.opacity = '0';
     if (hudInit) hudInit.style.opacity = '0';
@@ -56,14 +56,14 @@ export function initMainPage(reducedMotion, smoother) {
     });
 
     if (vwClose) {
-      vwClose.addEventListener('click', e => {
+      vwClose.addEventListener('click', (e) => {
         e.stopPropagation();
         collapseWidget();
       });
     }
 
     if (vwMute && vwFullVideo) {
-      vwMute.addEventListener('click', e => {
+      vwMute.addEventListener('click', (e) => {
         e.stopPropagation();
         vwFullVideo.muted = !vwFullVideo.muted;
         const icon = vwMute.querySelector('i');
@@ -77,13 +77,13 @@ export function initMainPage(reducedMotion, smoother) {
       });
     }
 
-    document.addEventListener('keydown', e => {
+    document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && videoWidget.classList.contains('expanded')) {
         collapseWidget();
       }
     });
 
-    document.addEventListener('click', e => {
+    document.addEventListener('click', (e) => {
       if (videoWidget.classList.contains('expanded') && !videoWidget.contains(e.target)) {
         collapseWidget();
       }
@@ -112,7 +112,7 @@ export function initMainPage(reducedMotion, smoother) {
         delay: 1.8,
         duration: 1.2,
         scrambleText: { text: morphWords[0], chars: '01<>{}/#&$%', speed: 0.4, revealDelay: 0.3 },
-        onComplete: () => morphEl.classList.add('line-on')
+        onComplete: () => morphEl.classList.add('line-on'),
       });
     }
 
@@ -130,7 +130,7 @@ export function initMainPage(reducedMotion, smoother) {
           onComplete: () => {
             morphEl.classList.add('line-on');
             if (morphAnnounce) morphAnnounce.textContent = morphWords[morphIdx];
-          }
+          },
         });
       }
     }, 3000);
@@ -188,13 +188,13 @@ export function initMainPage(reducedMotion, smoother) {
         { id: 'tsCoreTeam', v: 24, suffix: '+', float: false },
         { id: 'tsAvgExp', v: 8, suffix: '+', float: false },
         { id: 'tsTimezones', v: 6, suffix: '+', float: false },
-        { id: 'tsRetention', v: 96, suffix: '%', float: false }
+        { id: 'tsRetention', v: 96, suffix: '%', float: false },
       ];
       teamStats.forEach((s, i) => {
         const el = document.getElementById(s.id);
         if (el) setTimeout(() => cnt(el, s.v, s.suffix, 1200, s.float), i * 80);
       });
-    }
+    },
   });
 
   /* ── 11b. About stat counters ── */
@@ -202,9 +202,9 @@ export function initMainPage(reducedMotion, smoother) {
 
   /* ── 12. Proof marquee ── */
   renderIndustries();
-  document.querySelectorAll('.proof-track').forEach(track => {
+  document.querySelectorAll('.proof-track').forEach((track) => {
     const items = [...track.children];
-    items.forEach(item => track.appendChild(item.cloneNode(true)));
+    items.forEach((item) => track.appendChild(item.cloneNode(true)));
   });
 
   /* ── 14. Case Studies — Card Stack Animation ── */
@@ -230,7 +230,7 @@ export function initMainPage(reducedMotion, smoother) {
         pin: true,
         scrub: 1.5,
         invalidateOnRefresh: true,
-      }
+      },
     });
 
     cards.forEach((card, i) => {
@@ -241,14 +241,14 @@ export function initMainPage(reducedMotion, smoother) {
         const nextContent = cardContents[i + 1];
         const nextVisual = cardVisuals[i + 1];
 
-        tl.to(card, { y: -1000, scale: 0.8, rotateX: 30, autoAlpha: 0, ease: "power3.inOut", duration: 2.5 }, i * 2.5)
-          .to([currentContent, currentVisual], { y: -100, autoAlpha: 0, ease: "power2.in", duration: 1.5 }, i * 2.5)
-          .to(nextInner, { autoAlpha: 1, ease: "power2.out", duration: 1.8 }, i * 2.5)
-          .fromTo([nextContent, nextVisual], { y: 100, autoAlpha: 0, scale: 1 }, { y: 0, autoAlpha: 1, ease: "power3.out", duration: 1.8, stagger: 0.1 }, i * 2.5);
+        tl.to(card, { y: -1000, scale: 0.8, rotateX: 30, autoAlpha: 0, ease: 'power3.inOut', duration: 2.5 }, i * 2.5)
+          .to([currentContent, currentVisual], { y: -100, autoAlpha: 0, ease: 'power2.in', duration: 1.5 }, i * 2.5)
+          .to(nextInner, { autoAlpha: 1, ease: 'power2.out', duration: 1.8 }, i * 2.5)
+          .fromTo([nextContent, nextVisual], { y: 100, autoAlpha: 0, scale: 1 }, { y: 0, autoAlpha: 1, ease: 'power3.out', duration: 1.8, stagger: 0.1 }, i * 2.5);
       }
     });
 
-    tl.to(cards[cards.length - 1], { y: -50, scale: 0.98, ease: "power1.out", duration: 1 }, (cards.length - 1) * 2.5 + 1);
+    tl.to(cards[cards.length - 1], { y: -50, scale: 0.98, ease: 'power1.out', duration: 1 }, (cards.length - 1) * 2.5 + 1);
   })();
 
   /* ── 14b. Process — Smooth Rotation Scrollytelling ── */
@@ -257,8 +257,9 @@ export function initMainPage(reducedMotion, smoother) {
     procSteps.forEach((step) => {
       const frame = step.querySelector('.proc-frame');
       if (!frame) return;
-      gsap.timeline({ scrollTrigger: { trigger: step, start: 'top 95%', end: 'bottom 5%', scrub: 1 } })
-        .fromTo(frame, { opacity: 0, rotate: -34, transformOrigin: "left center" }, { opacity: 1, rotate: 0, ease: 'none', duration: 0.3 })
+      gsap
+        .timeline({ scrollTrigger: { trigger: step, start: 'top 95%', end: 'bottom 5%', scrub: 1 } })
+        .fromTo(frame, { opacity: 0, rotate: -34, transformOrigin: 'left center' }, { opacity: 1, rotate: 0, ease: 'none', duration: 0.3 })
         .to(frame, { opacity: 1, rotate: 0, duration: 0.4 })
         .to(frame, { opacity: 0, rotate: 14, ease: 'none', duration: 0.3 });
     });
@@ -279,10 +280,10 @@ export function initMainPage(reducedMotion, smoother) {
 
     if (!items.length || !ellipse) return;
 
-    mm.add("(min-width: 901px)", () => {
+    mm.add('(min-width: 901px)', () => {
       gsap.set(ellipse, { rotateZ: -30, rotateX: 0, rotateY: 0 });
       gsap.set(images, { opacity: 0 });
-      items.forEach(item => item.classList.remove('active'));
+      items.forEach((item) => item.classList.remove('active'));
 
       const tl = gsap.timeline({
         scrollTrigger: {
@@ -296,16 +297,16 @@ export function initMainPage(reducedMotion, smoother) {
             const threshold = 0.2;
             const p = self.progress;
             if (p < threshold) {
-              items.forEach(item => item.classList.remove('active'));
-              images.forEach(img => gsap.to(img, { opacity: 0, duration: 0.3, overwrite: 'auto' }));
+              items.forEach((item) => item.classList.remove('active'));
+              images.forEach((img) => gsap.to(img, { opacity: 0, duration: 0.3, overwrite: 'auto' }));
               return;
             }
             const itemP = (p - threshold) / (1 - threshold);
             const activeIdx = Math.min(Math.floor(itemP * items.length), items.length - 1);
             items.forEach((item, index) => item.classList.toggle('active', index === activeIdx));
             images.forEach((img, index) => gsap.to(img, { opacity: index === activeIdx ? 1 : 0, duration: 0.5, overwrite: 'auto' }));
-          }
-        }
+          },
+        },
       });
 
       tl.from('.card-2', { y: '-100vh', x: '30vw', autoAlpha: 0, duration: 0.8, ease: 'power2.inOut', immediateRender: false }, 0);
@@ -316,7 +317,7 @@ export function initMainPage(reducedMotion, smoother) {
 
       return () => {
         // Cleanup if needed, though matchMedia handles most of it
-        items.forEach(item => item.classList.remove('active'));
+        items.forEach((item) => item.classList.remove('active'));
         gsap.set(images, { opacity: 0 });
       };
     });
@@ -352,14 +353,17 @@ export function initMainPage(reducedMotion, smoother) {
         invalidateOnRefresh: true,
         onUpdate: (self) => {
           const current = Math.min(Math.floor(self.progress * memberCount), memberCount - 1);
-          if (progressFill) progressFill.style.height = (self.progress * 100) + '%';
-          dots.forEach((d, i) => { d.classList.toggle('active', i === current); d.classList.toggle('visited', i < current); });
+          if (progressFill) progressFill.style.height = self.progress * 100 + '%';
+          dots.forEach((d, i) => {
+            d.classList.toggle('active', i === current);
+            d.classList.toggle('visited', i < current);
+          });
           if (announcer && announcer.dataset.last !== String(current)) {
             announcer.dataset.last = String(current);
             announcer.textContent = members[current].dataset.memberName;
           }
-        }
-      }
+        },
+      },
     });
 
     members.forEach((member, i) => {
@@ -370,7 +374,20 @@ export function initMainPage(reducedMotion, smoother) {
       const specs = member.querySelectorAll('.team-specs li');
       const enterAt = i === 0 ? 0 : i - 0.35;
 
-      if (i > 0) teamTL.fromTo(member, { opacity: 0 }, { opacity: 1, duration: 0.2, ease: 'power2.inOut', onStart: () => { member.style.pointerEvents = 'auto'; } }, enterAt);
+      if (i > 0)
+        teamTL.fromTo(
+          member,
+          { opacity: 0 },
+          {
+            opacity: 1,
+            duration: 0.2,
+            ease: 'power2.inOut',
+            onStart: () => {
+              member.style.pointerEvents = 'auto';
+            },
+          },
+          enterAt
+        );
       teamTL.fromTo(avatar, { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: 'power3.out' }, enterAt + (i === 0 ? 0 : 0.05));
       teamTL.fromTo(name, { x: -30, opacity: 0 }, { x: 0, opacity: 1, duration: 0.25, ease: 'power2.out' }, enterAt + (i === 0 ? 0.05 : 0.1));
       teamTL.fromTo(role, { opacity: 0 }, { opacity: 1, duration: 0.2, ease: 'power2.out' }, enterAt + (i === 0 ? 0.1 : 0.15));
@@ -379,12 +396,24 @@ export function initMainPage(reducedMotion, smoother) {
 
       if (i < memberCount - 1) {
         const exitAt = i + 0.65;
-        teamTL.to(specs, { opacity: 0, x: 12, duration: 0.1, stagger: 0.02, ease: 'power2.in' }, exitAt)
+        teamTL
+          .to(specs, { opacity: 0, x: 12, duration: 0.1, stagger: 0.02, ease: 'power2.in' }, exitAt)
           .to(bio, { opacity: 0, y: -8, duration: 0.1, ease: 'power2.in' }, exitAt + 0.05)
           .to(role, { opacity: 0, duration: 0.1, ease: 'power2.in' }, exitAt + 0.08)
           .to(name, { opacity: 0, x: 20, duration: 0.12, ease: 'power2.in' }, exitAt + 0.1)
           .to(avatar, { scale: 1.1, opacity: 0, duration: 0.15, ease: 'power2.in' }, exitAt + 0.12)
-          .to(member, { opacity: 0, duration: 0.15, ease: 'power2.inOut', onComplete: () => { member.style.pointerEvents = 'none'; } }, exitAt + 0.15);
+          .to(
+            member,
+            {
+              opacity: 0,
+              duration: 0.15,
+              ease: 'power2.inOut',
+              onComplete: () => {
+                member.style.pointerEvents = 'none';
+              },
+            },
+            exitAt + 0.15
+          );
       }
     });
 
@@ -461,7 +490,7 @@ export function initMainPage(reducedMotion, smoother) {
           updateDots();
           if (announcer) announcer.textContent = 'Testimonial ' + (current + 1) + ' of ' + SLIDE_COUNT;
           isAnimating = false;
-        }
+        },
       });
 
       tl.to(outEls.quoteText, { opacity: 0, x: -30 * dir, duration: 0.35, ease: 'power2.in' }, 0)
@@ -496,12 +525,12 @@ export function initMainPage(reducedMotion, smoother) {
     dots.forEach((dot, i) => dot.addEventListener('click', () => goTo(i)));
     if (prevBtn) prevBtn.addEventListener('click', () => goTo((current - 1 + SLIDE_COUNT) % SLIDE_COUNT, -1));
     if (nextBtn) nextBtn.addEventListener('click', () => goTo((current + 1) % SLIDE_COUNT, 1));
-    
+
     resetAutoProgress();
   })();
 
   /* ── 15. Service card accordion expand ── */
-  document.querySelectorAll('.svc-card').forEach(card => {
+  document.querySelectorAll('.svc-card').forEach((card) => {
     const toggle = card.querySelector('.svc-toggle');
     const toggleText = toggle?.querySelector('span');
     function expand() {
@@ -514,7 +543,7 @@ export function initMainPage(reducedMotion, smoother) {
       card.classList.remove('expanded');
       if (toggleText) toggleText.textContent = 'View Details';
     }
-    card.addEventListener('click', e => {
+    card.addEventListener('click', (e) => {
       if (card.classList.contains('expanded')) collapse();
       else expand();
     });
@@ -529,7 +558,7 @@ export function initMainPage(reducedMotion, smoother) {
   /* ── 16. Newsletter form ── */
   const engageForm = document.querySelector('.engage-form');
   if (engageForm) {
-    engageForm.addEventListener('submit', e => {
+    engageForm.addEventListener('submit', (e) => {
       e.preventDefault();
       const btn = engageForm.querySelector('.engage-btn');
       btn.innerHTML = 'Subscribed';
@@ -543,72 +572,77 @@ export function initMainPage(reducedMotion, smoother) {
     const servicePanels = document.querySelectorAll('.tp-service-panel');
 
     if (servicePanels.length > 0) {
-      mm.add({
-        isDesktop: "(min-width: 1200px)",
-        isMobile: "(max-width: 1199px)"
-      }, (context) => {
-        let { isDesktop } = context.conditions;
-        const tl = gsap.timeline();
-        
-        // Responsive Offsets
-        const baseOffset = isDesktop ? 130 : 60;
-        const offsetIncrement = isDesktop ? 110 : 40;
+      mm.add(
+        {
+          isDesktop: '(min-width: 1200px)',
+          isMobile: '(max-width: 1199px)',
+        },
+        (context) => {
+          let { isDesktop } = context.conditions;
+          const tl = gsap.timeline();
 
-        servicePanels.forEach((section, index) => {
-          const topOffset = baseOffset + (index * offsetIncrement);
-          tl.to(section, {
-            scrollTrigger: {
-              trigger: section,
-              pin: section,
-              scrub: 1,
-              start: `top ${topOffset}px`,
-              end: "bottom 120%",
-              endTrigger: '.tp-service-pin',
-              pinSpacing: false,
-            },
+          // Responsive Offsets
+          const baseOffset = isDesktop ? 130 : 60;
+          const offsetIncrement = isDesktop ? 110 : 40;
+
+          servicePanels.forEach((section, index) => {
+            const topOffset = baseOffset + index * offsetIncrement;
+            tl.to(section, {
+              scrollTrigger: {
+                trigger: section,
+                pin: section,
+                scrub: 1,
+                start: `top ${topOffset}px`,
+                end: 'bottom 120%',
+                endTrigger: '.tp-service-pin',
+                pinSpacing: false,
+              },
+            });
           });
-        });
-      });
+        }
+      );
     }
   }
 
   /* ── 18. Text Invert Animation ── */
-  const invertEls = gsap.utils.toArray(".tp_text_invert");
+  const invertEls = gsap.utils.toArray('.tp_text_invert');
   const SplitTextPlugin = window.SplitText || null;
 
   invertEls.forEach((el) => {
     if (SplitTextPlugin && el.textContent.length > 30) {
-      const split = new SplitTextPlugin(el, { type: "lines" });
+      const split = new SplitTextPlugin(el, { type: 'lines' });
       split.lines.forEach((line) => {
         el.style.background = 'none';
         el.style.webkitTextFillColor = 'inherit';
         line.classList.add('tp_text_invert_active');
-        gsap.fromTo(line,
-          { backgroundPositionX: "100%" },
+        gsap.fromTo(
+          line,
+          { backgroundPositionX: '100%' },
           {
-            backgroundPositionX: "0%",
-            ease: "none",
+            backgroundPositionX: '0%',
+            ease: 'none',
             scrollTrigger: {
               trigger: line,
               scrub: 1,
               start: 'top 85%',
-              end: "bottom center"
-            }
+              end: 'bottom center',
+            },
           }
         );
       });
     } else {
-      gsap.fromTo(el,
-        { backgroundPositionX: "100%" },
+      gsap.fromTo(
+        el,
+        { backgroundPositionX: '100%' },
         {
-          backgroundPositionX: "0%",
-          ease: "none",
+          backgroundPositionX: '0%',
+          ease: 'none',
           scrollTrigger: {
             trigger: el,
             scrub: 1,
             start: 'top 85%',
-            end: "bottom center"
-          }
+            end: 'bottom center',
+          },
         }
       );
     }

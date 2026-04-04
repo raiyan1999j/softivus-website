@@ -10,14 +10,18 @@ if (typeof window !== 'undefined') {
   };
 
   // 2. Global Error Event suppression (capture phase)
-  window.addEventListener('error', (e) => {
-    const msg = e.message || e.error?.message || '';
-    if (typeof msg === 'string' && msg.toLowerCase().includes('resizeobserver')) {
-      e.stopImmediatePropagation();
-      e.stopPropagation();
-      e.preventDefault();
-    }
-  }, true);
+  window.addEventListener(
+    'error',
+    (e) => {
+      const msg = e.message || e.error?.message || '';
+      if (typeof msg === 'string' && msg.toLowerCase().includes('resizeobserver')) {
+        e.stopImmediatePropagation();
+        e.stopPropagation();
+        e.preventDefault();
+      }
+    },
+    true
+  );
 
   // 3. window.onerror suppression
   const originalOnerror = window.onerror;
@@ -30,13 +34,17 @@ if (typeof window !== 'undefined') {
   };
 
   // 4. Unhandled Rejection suppression
-  window.addEventListener('unhandledrejection', (e) => {
-    const msg = e.reason?.message || '';
-    if (typeof msg === 'string' && msg.toLowerCase().includes('resizeobserver')) {
-      e.stopImmediatePropagation();
-      e.preventDefault();
-    }
-  }, true);
+  window.addEventListener(
+    'unhandledrejection',
+    (e) => {
+      const msg = e.reason?.message || '';
+      if (typeof msg === 'string' && msg.toLowerCase().includes('resizeobserver')) {
+        e.stopImmediatePropagation();
+        e.preventDefault();
+      }
+    },
+    true
+  );
 
   // 5. Brute-force CSS suppression of the overlay if it still spawns
   const style = document.createElement('style');
