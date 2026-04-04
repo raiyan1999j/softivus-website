@@ -40,6 +40,27 @@ if (window.matchMedia('(pointer: fine)').matches) {
     my = innerHeight / 2,
     rx = mx,
     ry = my;
+  let idle = true;
+  let idleTimer;
+
+  function startLoop() {
+    if (idle) {
+      idle = false;
+      requestAnimationFrame(loop);
+    }
+    clearTimeout(idleTimer);
+    idleTimer = setTimeout(() => { idle = true; }, 3000);
+  }
+
+  function loop() {
+    rx += (mx - rx) * 0.1;
+    ry += (my - ry) * 0.1;
+    if (cR) {
+      cR.style.left = rx + 'px';
+      cR.style.top = ry + 'px';
+    }
+    if (!idle) requestAnimationFrame(loop);
+  }
 
   document.addEventListener(
     'mousemove',
@@ -50,19 +71,10 @@ if (window.matchMedia('(pointer: fine)').matches) {
         cD.style.left = mx + 'px';
         cD.style.top = my + 'px';
       }
+      startLoop();
     },
     { passive: true }
   );
-
-  (function loop() {
-    rx += (mx - rx) * 0.1;
-    ry += (my - ry) * 0.1;
-    if (cR) {
-      cR.style.left = rx + 'px';
-      cR.style.top = ry + 'px';
-    }
-    requestAnimationFrame(loop);
-  })();
 
   if (cD && cR) {
     document.querySelectorAll('a,button,.feature-column,.svc-card,.svc-toggle,.foot-links a').forEach((el) => {
