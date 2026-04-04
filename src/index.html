@@ -18,7 +18,7 @@
   <include-header />
 
   <!-- ═══ FLOATING VIDEO WIDGET ═══ -->
-  <div class="video-widget" id="videoWidget" aria-label="Introduction video">
+  <div class="video-widget" id="videoWidget" role="region" aria-label="Introduction video">
     <!-- Video Card (independent) -->
     <div class="view-video-card" id="vwVidCard">
       <div class="view-video-inner">
@@ -76,8 +76,11 @@
           <div class="hero-title-wrap" data-text="DIGITAL PRODUCTS THAT SCALE">
             <h1 class="hero-title" aria-label="Digital Products That Scale">
               <span aria-hidden="true">Digital Products</span><br aria-hidden="true" />
-              <span aria-hidden="true">That </span><span class="hero-morph-container" aria-hidden="true"><span
-                  class="hero-morph" id="morphW" role="presentation">Scale</span></span>
+              <span aria-hidden="true">That </span><span class="hero-morph-container" aria-hidden="true">
+                <span class="hero-morph" id="morphW" role="presentation">
+                  Scale
+                </span>
+              </span>
             </h1>
             <span class="sr-only" id="morphAnnounce" aria-live="polite">Scale</span>
           </div>
@@ -322,12 +325,11 @@
           <div class="proof-fade proof-fade--l"></div>
           <div class="proof-fade proof-fade--r"></div>
         </div>
-
       </section>
 
       <!-- PROCESS -->
-      <section section-color="black" class="section is-cases-new">
-        <div section-color="black" class="height-cases">
+      <section data-section-color="black" class="section is-cases-new" aria-labelledby="section-heading-momentum">
+        <div data-section-color="black" class="height-cases">
           <div class="cases-sticky-wrap">
 
             <div class="section-header section-header--center case--new-heading-wrap _2">
@@ -336,7 +338,7 @@
                 <span class="section-label">// Momentum</span>
                 <div class="section-rule-line"></div>
               </div>
-              <h2 id="section-heading-conditional" class="sr-only">Our Momentum</h2>
+              <h2 id="section-heading-momentum" class="sr-only">Our Momentum</h2>
 
               <div class="reveal reveal-d1">
                 <h3 class="section-heading"><span class="section-heading-dim">Stages of </span>startup development</h3>
@@ -483,7 +485,7 @@
       </section>
 
       <!-- SERVICES -->
-      <section class="sec svc" id="services" aria-labelledby="section-heading-conditional">
+      <section class="sec svc" id="services" aria-labelledby="section-heading-services">
 
         <div class="section-header section-header--center">
           <div class="section-rule reveal" aria-hidden="true">
@@ -491,7 +493,7 @@
             <span class="section-label">// Services</span>
             <div class="section-rule-line"></div>
           </div>
-          <h2 id="section-heading-conditional" class="sr-only">Our Services</h2>
+          <h2 id="section-heading-services" class="sr-only">Our Services</h2>
 
           <div class="reveal reveal-d1">
             <h3 class="section-heading"><span class="section-heading-dim">We Design </span>Build & <span
@@ -516,14 +518,14 @@
               </div>
               <div class="w-full md:w-7/12 xl:w-1/2 2xl:w-5/12 px-[15px]">
                 <div class="tp-service-content">
-                  <h4 class="tp-section-title"><a class="tp_text_invert" href="service-details-dark.html">Web Design</a></h4>
+                  <h4 class="tp-section-title"><a class="tp_text_invert" href="details.html">Web Design</a></h4>
                   <p>
                     Whether you need stunning visuals for your website, captivating graphics
                     <br> for your marketing materials, or innovative UI/UX designs for your
                     app, our <br> team of experts is here to turn your vision into reality.
                   </p>
                   <div class="tp-service-btn">
-                    <a href="service-details-dark.html" class="tp-btn-black btn-red-bg">
+                    <a href="services.html" class="tp-btn-black btn-red-bg">
                       <span class="tp-btn-black-filter-blur">
                         <svg width="0" height="0">
                           <defs>
@@ -538,7 +540,7 @@
                           </defs>
                         </svg>
                       </span>
-                      <span class="tp-btn-black-filter inline-flex items-center" style="filter: url(#buttonFilter2)">
+                      <span class="tp-btn-black-filter inline-flex items-center u-filter-bf2">
                         <span class="tp-btn-black-text">See Our Services</span>
                         <span class="tp-btn-black-circle">
                           <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -572,14 +574,14 @@
               </div>
               <div class="w-full md:w-7/12 xl:w-1/2 2xl:w-5/12 px-[15px]">
                 <div class="tp-service-content">
-                  <h4 class="tp-section-title"><a class="tp_text_invert" href="service-details-dark.html">Product Design</a></h4>
+                  <h4 class="tp-section-title"><a class="tp_text_invert" href="details.html">Product Design</a></h4>
                   <p>
                     Our product design services focus on creating intuitive and
                     aesthetically <br> pleasing products that resonate with your audience
                     and stand out <br> in the market.
                   </p>
                   <div class="tp-service-btn">
-                    <a href="service-details-dark.html" class="tp-btn-black btn-red-bg">
+                    <a href="services.html" class="tp-btn-black btn-red-bg">
                       <span class="tp-btn-black-filter-blur">
                         <svg width="0" height="0">
                           <defs>
@@ -594,7 +596,7 @@
                           </defs>
                         </svg>
                       </span>
-                      <span class="tp-btn-black-filter inline-flex items-center" style="filter: url(#buttonFilter3)">
+                      <span class="tp-btn-black-filter inline-flex items-center u-filter-bf3">
                         <span class="tp-btn-black-text">See Our Services</span>
                         <span class="tp-btn-black-circle">
                           <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -630,14 +632,14 @@
               </div>
               <div class="w-full md:w-7/12 xl:w-1/2 2xl:w-5/12 px-[15px]">
                 <div class="tp-service-content">
-                  <h4 class="tp-section-title"><a class="tp_text_invert" href="service-details-dark.html">Web Development</a></h4>
+                  <h4 class="tp-section-title"><a class="tp_text_invert" href="details.html">Web Development</a></h4>
                   <p>
                     From website development and e-commerce platforms to custom <br>
                     software and mobile apps, our development team has the expertise to <br>
                     bring your ideas to life.
                   </p>
                   <div class="tp-service-btn">
-                    <a href="service-details-dark.html" class="tp-btn-black btn-red-bg">
+                    <a href="services.html" class="tp-btn-black btn-red-bg">
                       <span class="tp-btn-black-filter-blur">
                         <svg width="0" height="0">
                           <defs>
@@ -652,7 +654,7 @@
                           </defs>
                         </svg>
                       </span>
-                      <span class="tp-btn-black-filter inline-flex items-center" style="filter: url(#buttonFilter4)">
+                      <span class="tp-btn-black-filter inline-flex items-center u-filter-bf4">
                         <span class="tp-btn-black-text">See Our Services</span>
                         <span class="tp-btn-black-circle">
                           <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -687,14 +689,14 @@
               </div>
               <div class="w-full md:w-7/12 xl:w-1/2 2xl:w-5/12 px-[15px]">
                 <div class="tp-service-content">
-                  <h4 class="tp-section-title"><a class="tp_text_invert" href="service-details-dark.html">Branding</a></h4>
+                  <h4 class="tp-section-title"><a class="tp_text_invert" href="details.html">Branding</a></h4>
                   <p>
                     It's the core of your company's identity. It guides all business
                     decisions, <br> ensuring a consistent and impactful presence in the
                     market.
                   </p>
                   <div class="tp-service-btn">
-                    <a href="service-details-dark.html" class="tp-btn-black btn-red-bg">
+                    <a href="services.html" class="tp-btn-black btn-red-bg">
                       <span class="tp-btn-black-filter-blur">
                         <svg width="0" height="0">
                           <defs>
@@ -709,7 +711,7 @@
                           </defs>
                         </svg>
                       </span>
-                      <span class="tp-btn-black-filter inline-flex items-center" style="filter: url(#buttonFilter5)">
+                      <span class="tp-btn-black-filter inline-flex items-center u-filter-bf5">
                         <span class="tp-btn-black-text">See Our Services</span>
                         <span class="tp-btn-black-circle">
                           <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -743,13 +745,14 @@
             <p class="svc-cta-text">Ready to build? <span>Let's scope your project.</span></p>
             <span class="svc-cta-trust">300+ projects shipped across 60+ countries</span>
           </div>
-          <a href="#contact" class="svc-cta-btn">Start a Project</a>
+          <a href="contact.html" class="svc-cta-btn">Start a Project</a>
         </div>
 
       </section>
 
       <!-- CASE STUDIES -->
       <section class="cases-v3" id="work" aria-labelledby="cases-heading">
+        <h2 id="cases-heading" class="sr-only">Case Studies</h2>
         <!-- Tier 2: Marquee Band -->
         <div class="foot-marquee" aria-hidden="true">
           <div class="foot-marquee-track">
@@ -814,24 +817,22 @@
           </div>
 
           <div class="abt-grid-right h-full flex justify-center items-center">
-            <div class="abt-rings-container"
-              style="position: relative; width: 100%; max-width: 650px; margin: 0 auto; aspect-ratio: 1; overflow: visible;">
-              <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg"
-                style="width: 100%; height: 100%; display: block; overflow: visible;">
+            <div class="abt-rings-container abt-rings-container-main">
+              <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" class="abt-rings-svg">
                 <!-- Nested Circles with Solid Masking (Hides background lines where they overlap) -->
                 <!-- Tangent Circle Geometry (Converging at Top-Right) -->
                 <circle cx="270" cy="250" r="240" fill="var(--bg-2)" stroke="rgba(255,255,255,0.06)" />
-                <circle cx="305" cy="215" r="190" class="abt-ring-base" fill="var(--bg-2)"
-                  stroke="rgba(255,255,255,0.12)" style="pointer-events: all; cursor: pointer;" />
+                <circle cx="305" cy="215" r="190" class="abt-ring-base abt-ring-interactive" fill="var(--bg-2)"
+                  stroke="rgba(255,255,255,0.12)" />
                 <circle cx="347" cy="173" r="130" fill="var(--bg-2)" stroke="rgba(255,255,255,0.12)" />
 
                 <!-- 4th Circle: More 'inside' but prominent (Radius 90) -->
                 <circle cx="375" cy="145" r="90" fill="var(--bg-2)" stroke="var(--teal)" stroke-opacity="0.3"
-                  style="filter: drop-shadow(0 0 20px rgba(0,255,200,0.05));" />
+                  class="abt-ring-glow-filter" />
                 <!-- Product Lane - Seated on 4th Circle Line (Radius 90, Center 375, 145) -->
                 <g class="abt-nodes-lane">
                   <!-- Node 9: Precision -->
-                  <g class="abt-node-seq abt-node-seq--product" style="--seq: 9;">
+                  <g class="abt-node-seq abt-node-seq--product abt-node-seq-9" style="--seq: 9">
                     <circle cx="295" cy="95" r="14" fill="var(--teal)" fill-opacity="0.1" />
                     <circle cx="295" cy="95" r="6" fill="var(--teal)" />
                     <text x="282" y="90" font-family="var(--f-display)" font-weight="700" font-size="15"
@@ -839,7 +840,7 @@
                   </g>
 
                   <!-- Node 10: Integrity -->
-                  <g class="abt-node-seq abt-node-seq--product" style="--seq: 10;">
+                  <g class="abt-node-seq abt-node-seq--product abt-node-seq-10" style="--seq: 10">
                     <circle cx="295" cy="195" r="14" fill="var(--teal)" fill-opacity="0.1" />
                     <circle cx="295" cy="195" r="6" fill="var(--teal)" />
                     <text x="282" y="200" font-family="var(--f-display)" font-weight="700" font-size="15"
@@ -859,7 +860,7 @@
                 <!-- 2nd Circle Context Reveal -->
                 <g class="abt-nodes-lane">
                   <!-- Node 1: Analysis -->
-                  <g class="abt-node-seq" style="--seq: 1;">
+                  <g class="abt-node-seq abt-node-seq-1" style="--seq: 1">
                     <circle cx="370" cy="36" r="14" fill="var(--teal)" fill-opacity="0.1" />
                     <circle cx="370" cy="36" r="6" fill="var(--teal)" />
                     <text x="384" y="26" font-family="var(--f-display)" font-weight="700" font-size="18"
@@ -867,7 +868,7 @@
                   </g>
 
                   <!-- Node 2: Strategy -->
-                  <g class="abt-node-seq" style="--seq: 2;">
+                  <g class="abt-node-seq abt-node-seq-2" style="--seq: 2">
                     <circle cx="225" cy="43" r="14" fill="var(--teal)" fill-opacity="0.1" />
                     <circle cx="225" cy="43" r="6" fill="var(--teal)" />
                     <text x="211" y="33" font-family="var(--f-display)" font-weight="700" font-size="18"
@@ -875,7 +876,7 @@
                   </g>
 
                   <!-- Node 3: Insights -->
-                  <g class="abt-node-seq" style="--seq: 3;">
+                  <g class="abt-node-seq abt-node-seq-3" style="--seq: 3">
                     <circle cx="126" cy="150" r="14" fill="var(--teal)" fill-opacity="0.1" />
                     <circle cx="126" cy="150" r="6" fill="var(--teal)" />
                     <text x="112" y="140" font-family="var(--f-display)" font-weight="700" font-size="20"
@@ -883,7 +884,7 @@
                   </g>
 
                   <!-- Node 4: Data -->
-                  <g class="abt-node-seq" style="--seq: 4;">
+                  <g class="abt-node-seq abt-node-seq-4" style="--seq: 4">
                     <circle cx="133" cy="295" r="14" fill="var(--teal)" fill-opacity="0.1" />
                     <circle cx="133" cy="295" r="6" fill="var(--teal)" />
                     <text x="119" y="285" font-family="var(--f-display)" font-weight="700" font-size="18"
@@ -891,7 +892,7 @@
                   </g>
 
                   <!-- Node 5: Patterns -->
-                  <g class="abt-node-seq" style="--seq: 5;">
+                  <g class="abt-node-seq abt-node-seq-5" style="--seq: 5">
                     <circle cx="240" cy="393" r="14" fill="var(--teal)" fill-opacity="0.1" />
                     <circle cx="240" cy="393" r="6" fill="var(--teal)" />
                     <text x="226" y="383" font-family="var(--f-display)" font-weight="700" font-size="18"
@@ -902,7 +903,7 @@
                 <!-- Growth Lane - Seated on 1st Circle Line (Radius 240, Center 270, 250) -->
                 <g class="abt-nodes-lane">
                   <!-- Node 6: Performance (Bottom-Right area) -->
-                  <g class="abt-node-seq abt-node-seq--growth" style="--seq: 6;">
+                  <g class="abt-node-seq abt-node-seq--growth abt-node-seq-6" style="--seq: 6">
                     <circle cx="440" cy="420" r="14" fill="var(--teal)" fill-opacity="0.1" />
                     <circle cx="440" cy="420" r="6" fill="var(--teal)" />
                     <text x="454" y="415" font-family="var(--f-display)" font-weight="700" font-size="16"
@@ -910,7 +911,7 @@
                   </g>
 
                   <!-- Node 7: Efficiency (Top-Right-ish area) -->
-                  <g class="abt-node-seq abt-node-seq--growth" style="--seq: 7;">
+                  <g class="abt-node-seq abt-node-seq--growth abt-node-seq-7" style="--seq: 7">
                     <circle cx="332" cy="18" r="14" fill="var(--teal)" fill-opacity="0.1" />
                     <circle cx="332" cy="18" r="6" fill="var(--teal)" />
                     <text x="332" y="-2" font-family="var(--f-display)" font-weight="700" font-size="20"
@@ -918,7 +919,7 @@
                   </g>
 
                   <!-- Node 8: Success (Far Left) -->
-                  <g class="abt-node-seq abt-node-seq--growth" style="--seq: 8;">
+                  <g class="abt-node-seq abt-node-seq--growth abt-node-seq-8" style="--seq: 8">
                     <circle cx="30" cy="250" r="14" fill="var(--teal)" fill-opacity="0.1" />
                     <circle cx="30" cy="250" r="6" fill="var(--teal)" />
                     <text x="16" y="245" font-family="var(--f-display)" font-weight="700" font-size="16"
@@ -958,83 +959,7 @@
         </div>
 
         <div class="indus-grid reveal reveal-d1">
-          <!-- Row 1 -->
-          <article class="indus-card">
-            <div class="indus-icon" aria-hidden="true"><i class="ph ph-shopping-cart"></i></div>
-            <h3 class="indus-nm">Retail</h3>
-          </article>
-          <article class="indus-card">
-            <div class="indus-icon" aria-hidden="true"><i class="ph ph-graduation-cap"></i></div>
-            <h3 class="indus-nm">E-learning</h3>
-          </article>
-          <article class="indus-card">
-            <div class="indus-icon" aria-hidden="true"><i class="ph ph-airplane-tilt"></i></div>
-            <h3 class="indus-nm">Travel</h3>
-          </article>
-          <article class="indus-card">
-            <div class="indus-icon" aria-hidden="true"><i class="ph ph-heartbeat"></i></div>
-            <h3 class="indus-nm">Healthcare</h3>
-          </article>
-          <article class="indus-card">
-            <div class="indus-icon" aria-hidden="true"><i class="ph ph-truck"></i></div>
-            <h3 class="indus-nm">Logistics</h3>
-          </article>
-          <article class="indus-card">
-            <div class="indus-icon" aria-hidden="true"><i class="ph ph-play-circle"></i></div>
-            <h3 class="indus-nm">Entertainment</h3>
-          </article>
-
-          <!-- Row 2 -->
-          <article class="indus-card">
-            <div class="indus-icon" aria-hidden="true"><i class="ph ph-wallet"></i></div>
-            <h3 class="indus-nm">FinTech</h3>
-          </article>
-          <article class="indus-card">
-            <div class="indus-icon" aria-hidden="true"><i class="ph ph-house"></i></div>
-            <h3 class="indus-nm">Real Estate</h3>
-          </article>
-          <article class="indus-card">
-            <div class="indus-icon" aria-hidden="true"><i class="ph ph-broadcast"></i></div>
-            <h3 class="indus-nm">Telecommunications</h3>
-          </article>
-          <article class="indus-card">
-            <div class="indus-icon" aria-hidden="true"><i class="ph ph-car"></i></div>
-            <h3 class="indus-nm">Automotive &amp; Mobility</h3>
-          </article>
-          <article class="indus-card">
-            <div class="indus-icon" aria-hidden="true"><i class="ph ph-plant"></i></div>
-            <h3 class="indus-nm">Agriculture</h3>
-          </article>
-          <article class="indus-card">
-            <div class="indus-icon" aria-hidden="true"><i class="ph ph-airplane"></i></div>
-            <h3 class="indus-nm">Aviation</h3>
-          </article>
-
-          <!-- Row 3 -->
-          <article class="indus-card">
-            <div class="indus-icon" aria-hidden="true"><i class="ph ph-wrench"></i></div>
-            <h3 class="indus-nm">Construction</h3>
-          </article>
-          <article class="indus-card">
-            <div class="indus-icon" aria-hidden="true"><i class="ph ph-bank"></i></div>
-            <h3 class="indus-nm">Finance</h3>
-          </article>
-          <article class="indus-card">
-            <div class="indus-icon" aria-hidden="true"><i class="ph ph-target"></i></div>
-            <h3 class="indus-nm">Martech</h3>
-          </article>
-          <article class="indus-card">
-            <div class="indus-icon" aria-hidden="true"><i class="ph ph-gas-pump"></i></div>
-            <h3 class="indus-nm">Oil and Gas</h3>
-          </article>
-          <article class="indus-card">
-            <div class="indus-icon" aria-hidden="true"><i class="ph ph-package"></i></div>
-            <h3 class="indus-nm">Supply Chain</h3>
-          </article>
-          <article class="indus-card">
-            <div class="indus-icon" aria-hidden="true"><i class="ph ph-credit-card"></i></div>
-            <h3 class="indus-nm">Banking</h3>
-          </article>
+          <!-- Rendered dynamically via renderIndustries in additional.js -->
         </div>
 
         <!-- Stack Marquee Part -->
@@ -1186,7 +1111,7 @@
           <div class="testi-stage">
 
             <!-- Slide 1 -->
-            <blockquote class="testi-slide active" data-slide="0" aria-hidden="false">
+            <blockquote class="testi-slide active" id="testi-panel-0" role="tabpanel" aria-labelledby="testi-tab-0" data-slide="0" aria-hidden="false">
               <div class="testi-slide-inner">
                 <div class="testi-quote-col">
                   <div class="testi-quote-mark" aria-hidden="true">&ldquo;</div>
@@ -1206,7 +1131,7 @@
                       <div class="testi-name">Jonathan Mueller</div>
                       <div class="testi-role">CTO, NovaPay</div>
                     </div>
-                    <div class="testi-stars" aria-label="5 out of 5 stars">
+                    <div class="testi-stars" role="img" aria-label="5 out of 5 stars">
                       <span class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star"
                         aria-hidden="true">&#9733;</span><span class="testi-star" aria-hidden="true">&#9733;</span><span
                         class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star"
@@ -1219,7 +1144,7 @@
             </blockquote>
 
             <!-- Slide 2 -->
-            <blockquote class="testi-slide" data-slide="1" aria-hidden="true">
+            <blockquote class="testi-slide" id="testi-panel-1" role="tabpanel" aria-labelledby="testi-tab-1" data-slide="1" aria-hidden="true">
               <div class="testi-slide-inner">
                 <div class="testi-quote-col">
                   <div class="testi-quote-mark" aria-hidden="true">&ldquo;</div>
@@ -1239,7 +1164,7 @@
                       <div class="testi-name">Sarah Park</div>
                       <div class="testi-role">VP Engineering, Orbix</div>
                     </div>
-                    <div class="testi-stars" aria-label="5 out of 5 stars">
+                    <div class="testi-stars" role="img" aria-label="5 out of 5 stars">
                       <span class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star"
                         aria-hidden="true">&#9733;</span><span class="testi-star" aria-hidden="true">&#9733;</span><span
                         class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star"
@@ -1252,7 +1177,7 @@
             </blockquote>
 
             <!-- Slide 3 -->
-            <blockquote class="testi-slide" data-slide="2" aria-hidden="true">
+            <blockquote class="testi-slide" id="testi-panel-2" role="tabpanel" aria-labelledby="testi-tab-2" data-slide="2" aria-hidden="true">
               <div class="testi-slide-inner">
                 <div class="testi-quote-col">
                   <div class="testi-quote-mark" aria-hidden="true">&ldquo;</div>
@@ -1272,7 +1197,7 @@
                       <div class="testi-name">David Andersen</div>
                       <div class="testi-role">CEO, Cartly</div>
                     </div>
-                    <div class="testi-stars" aria-label="5 out of 5 stars">
+                    <div class="testi-stars" role="img" aria-label="5 out of 5 stars">
                       <span class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star"
                         aria-hidden="true">&#9733;</span><span class="testi-star" aria-hidden="true">&#9733;</span><span
                         class="testi-star" aria-hidden="true">&#9733;</span><span class="testi-star"
@@ -1289,16 +1214,16 @@
           <!-- Navigation -->
           <div class="testi-nav">
             <div class="testi-dots" role="tablist" aria-label="Testimonial slides">
-              <button class="testi-dot active" role="tab" aria-selected="true" aria-label="Testimonial 1 of 3"
+              <button class="testi-dot active" id="testi-tab-0" role="tab" aria-selected="true" aria-controls="testi-panel-0" aria-label="Testimonial 1 of 3"
                 data-slide="0">
                 <span class="testi-dot-inner"></span>
                 <i class="ph ph-circle testi-dot-ring" aria-hidden="true"></i>
               </button>
-              <button class="testi-dot" role="tab" aria-selected="false" aria-label="Testimonial 2 of 3" data-slide="1">
+              <button class="testi-dot" id="testi-tab-1" role="tab" aria-selected="false" aria-controls="testi-panel-1" aria-label="Testimonial 2 of 3" data-slide="1">
                 <span class="testi-dot-inner"></span>
                 <i class="ph ph-circle testi-dot-ring" aria-hidden="true"></i>
               </button>
-              <button class="testi-dot" role="tab" aria-selected="false" aria-label="Testimonial 3 of 3" data-slide="2">
+              <button class="testi-dot" id="testi-tab-2" role="tab" aria-selected="false" aria-controls="testi-panel-2" aria-label="Testimonial 3 of 3" data-slide="2">
                 <span class="testi-dot-inner"></span>
                 <i class="ph ph-circle testi-dot-ring" aria-hidden="true"></i>
               </button>
@@ -1399,7 +1324,7 @@
             <p class="engage-desc">Connect with builders, engineers, and founders shaping the future of the web. Share
               ideas, get help, and collaborate on cutting-edge projects.</p>
 
-            <div class="engage-members" aria-label="2,400+ active developers">
+            <div class="engage-members" role="group" aria-label="2,400+ active developers">
               <span class="engage-members-dot" aria-hidden="true"></span>
               <span class="engage-members-count">2,400+ developers online</span>
             </div>
@@ -1425,7 +1350,7 @@
               Softivus
               team. Zero spam, pure signal.</p>
 
-            <div class="engage-members" aria-label="8,000+ subscribers">
+            <div class="engage-members" role="group" aria-label="8,000+ subscribers">
               <span class="engage-members-dot" aria-hidden="true"></span>
               <span class="engage-members-count">Join 8,000+ subscribers</span>
             </div>

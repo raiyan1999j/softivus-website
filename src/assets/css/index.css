@@ -642,3 +642,46 @@ body::after {
     margin-bottom: -10px;
   }
 }
+
+/* ───────────────── NEW STYLES FROM INLINE ────────────────── */
+.abt-rings-container-main {
+  position: relative;
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto;
+  aspect-ratio: 1;
+  overflow: visible;
+}
+
+.abt-rings-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+}
+
+.abt-ring-interactive {
+  pointer-events: all;
+  cursor: pointer;
+}
+
+.abt-ring-glow-filter {
+  filter: drop-shadow(0 0 20px rgba(0,255,200,0.05));
+}
+
+.u-filter-bf2 { filter: url(#buttonFilter2); }
+.u-filter-bf3 { filter: url(#buttonFilter3); }
+.u-filter-bf4 { filter: url(#buttonFilter4); }
+.u-filter-bf5 { filter: url(#buttonFilter5); }
+
+/* --- ABT Node sequences --- */
+.abt-node-seq-1 { --seq: 1; }
+.abt-node-seq-2 { --seq: 2; }
+.abt-node-seq-3 { --seq: 3; }
+.abt-node-seq-4 { --seq: 4; }
+.abt-node-seq-5 { --seq: 5; }
+.abt-node-seq-6 { --seq: 6; }
+.abt-node-seq-7 { --seq: 7; }
+.abt-node-seq-8 { --seq: 8; }
+.abt-node-seq-9 { --seq: 9; }
+.abt-node-seq-10 { --seq: 10; }

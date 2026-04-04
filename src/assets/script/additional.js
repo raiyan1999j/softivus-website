@@ -1,6 +1,27 @@
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
+export const industryData = [
+    { name: "Retail", icon: "ph-shopping-cart" },
+    { name: "E-learning", icon: "ph-graduation-cap" },
+    { name: "Travel", icon: "ph-airplane-tilt" },
+    { name: "Healthcare", icon: "ph-heartbeat" },
+    { name: "Logistics", icon: "ph-truck" },
+    { name: "Entertainment", icon: "ph-play-circle" },
+    { name: "FinTech", icon: "ph-wallet" },
+    { name: "Real Estate", icon: "ph-house" },
+    { name: "Telecommunications", icon: "ph-broadcast" },
+    { name: "Automotive & Mobility", icon: "ph-car" },
+    { name: "Agriculture", icon: "ph-plant" },
+    { name: "Aviation", icon: "ph-airplane" },
+    { name: "Construction", icon: "ph-wrench" },
+    { name: "Finance", icon: "ph-bank" },
+    { name: "Martech", icon: "ph-target" },
+    { name: "Oil and Gas", icon: "ph-gas-pump" },
+    { name: "Supply Chain", icon: "ph-package" },
+    { name: "Banking", icon: "ph-credit-card" }
+];
+
 export const workData = [
     {
         tag: "Fintech &middot; SaaS Platform",
@@ -175,4 +196,15 @@ export function initAboutStats() {
             });
         }
     });
+}
+export function renderIndustries() {
+    const indusGrid = document.querySelector('.indus-grid');
+    if (!indusGrid) return;
+
+    indusGrid.innerHTML = industryData.map(indus => `
+        <article class="indus-card">
+          <div class="indus-icon" aria-hidden="true"><i class="ph ${indus.icon}"></i></div>
+          <h3 class="indus-nm">${indus.name}</h3>
+        </article>
+    `).join('');
 }

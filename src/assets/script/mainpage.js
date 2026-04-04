@@ -1,6 +1,6 @@
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { renderWorkCards, initAboutStats } from './additional.js';
+import { renderWorkCards, initAboutStats, renderIndustries } from './additional.js';
 
 export function initMainPage(reducedMotion, smoother) {
   /* ── 2. Video + HUD entrance state ── */
@@ -201,6 +201,7 @@ export function initMainPage(reducedMotion, smoother) {
   initAboutStats();
 
   /* ── 12. Proof marquee ── */
+  renderIndustries();
   document.querySelectorAll('.proof-track').forEach(track => {
     const items = [...track.children];
     items.forEach(item => track.appendChild(item.cloneNode(true)));
@@ -268,8 +269,9 @@ export function initMainPage(reducedMotion, smoother) {
   /* ── 14c. Scrollytelling Cards (New Layout) ── */
   (function () {
     const container = document.querySelector('.section.is-cases-new');
-    if (!container || reducedMotion || window.innerWidth <= 900) return;
+    if (!container || reducedMotion) return;
 
+    const mm = gsap.matchMedia();
     const items = gsap.utils.toArray('.cases-cards-left-item');
     const ellipse = document.querySelector('.rotate-ellipse-2');
     const images = gsap.utils.toArray('.case-rotate-img');
@@ -277,39 +279,47 @@ export function initMainPage(reducedMotion, smoother) {
 
     if (!items.length || !ellipse) return;
 
-    gsap.set(ellipse, { rotateZ: -30, rotateX: 0, rotateY: 0 });
-    gsap.set(images, { opacity: 0 });
-    items.forEach(item => item.classList.remove('active'));
+    mm.add("(min-width: 901px)", () => {
+      gsap.set(ellipse, { rotateZ: -30, rotateX: 0, rotateY: 0 });
+      gsap.set(images, { opacity: 0 });
+      items.forEach(item => item.classList.remove('active'));
 
-    const tl = gsap.timeline({
-      scrollTrigger: {
-        trigger: '.height-cases',
-        start: 'top top',
-        end: 'bottom bottom',
-        scrub: true,
-        pin: true,
-        pinSpacing: false,
-        onUpdate: (self) => {
-          const threshold = 0.2;
-          const p = self.progress;
-          if (p < threshold) {
-            items.forEach(item => item.classList.remove('active'));
-            images.forEach(img => gsap.to(img, { opacity: 0, duration: 0.3, overwrite: 'auto' }));
-            return;
+      const tl = gsap.timeline({
+        scrollTrigger: {
+          trigger: '.height-cases',
+          start: 'top top',
+          end: 'bottom bottom',
+          scrub: true,
+          pin: true,
+          pinSpacing: false,
+          onUpdate: (self) => {
+            const threshold = 0.2;
+            const p = self.progress;
+            if (p < threshold) {
+              items.forEach(item => item.classList.remove('active'));
+              images.forEach(img => gsap.to(img, { opacity: 0, duration: 0.3, overwrite: 'auto' }));
+              return;
+            }
+            const itemP = (p - threshold) / (1 - threshold);
+            const activeIdx = Math.min(Math.floor(itemP * items.length), items.length - 1);
+            items.forEach((item, index) => item.classList.toggle('active', index === activeIdx));
+            images.forEach((img, index) => gsap.to(img, { opacity: index === activeIdx ? 1 : 0, duration: 0.5, overwrite: 'auto' }));
           }
-          const itemP = (p - threshold) / (1 - threshold);
-          const activeIdx = Math.min(Math.floor(itemP * items.length), items.length - 1);
-          items.forEach((item, index) => item.classList.toggle('active', index === activeIdx));
-          images.forEach((img, index) => gsap.to(img, { opacity: index === activeIdx ? 1 : 0, duration: 0.5, overwrite: 'auto' }));
         }
-      }
-    });
+      });
 
-    tl.from('.card-2', { y: '-100vh', x: '30vw', autoAlpha: 0, duration: 0.8, ease: 'power2.inOut', immediateRender: false }, 0);
-    tl.to(headingWrap, { yPercent: -100, autoAlpha: 0, duration: 1, ease: 'power2.inOut' }, 0);
-    tl.to('.cards-cases-left-wrap', { y: '-200vh', ease: 'none', duration: 3 }, 0.4);
-    tl.to('.cards-cases', { y: '-40vh', ease: 'none', duration: 1, scrub: true }, 0);
-    tl.to(ellipse, { rotateZ: 14, ease: 'none', duration: 3 }, 0.4);
+      tl.from('.card-2', { y: '-100vh', x: '30vw', autoAlpha: 0, duration: 0.8, ease: 'power2.inOut', immediateRender: false }, 0);
+      tl.to(headingWrap, { yPercent: -100, autoAlpha: 0, duration: 1, ease: 'power2.inOut' }, 0);
+      tl.to('.cards-cases-left-wrap', { y: '-200vh', ease: 'none', duration: 3 }, 0.4);
+      tl.to('.cards-cases', { y: '-40vh', ease: 'none', duration: 1, scrub: true }, 0);
+      tl.to(ellipse, { rotateZ: 14, ease: 'none', duration: 3 }, 0.4);
+
+      return () => {
+        // Cleanup if needed, though matchMedia handles most of it
+        items.forEach(item => item.classList.remove('active'));
+        gsap.set(images, { opacity: 0 });
+      };
+    });
   })();
 
   /* ── 14d. Team — Spotlight Carousel ── */
@@ -529,29 +539,37 @@ export function initMainPage(reducedMotion, smoother) {
 
   /* ── 17. Service Panel Pinning ── */
   if (!reducedMotion) {
-    gsap.matchMedia().add("(min-width: 1199px)", () => {
-      const servicePanels = document.querySelectorAll('.tp-service-panel');
-      if (servicePanels.length === 0) return;
+    const mm = gsap.matchMedia();
+    const servicePanels = document.querySelectorAll('.tp-service-panel');
 
-      const tl = gsap.timeline();
-      const baseOffset = 130;
-      const offsetIncrement = 110;
+    if (servicePanels.length > 0) {
+      mm.add({
+        isDesktop: "(min-width: 1200px)",
+        isMobile: "(max-width: 1199px)"
+      }, (context) => {
+        let { isDesktop } = context.conditions;
+        const tl = gsap.timeline();
+        
+        // Responsive Offsets
+        const baseOffset = isDesktop ? 130 : 60;
+        const offsetIncrement = isDesktop ? 110 : 40;
 
-      servicePanels.forEach((section, index) => {
-        const topOffset = baseOffset + (index * offsetIncrement);
-        tl.to(section, {
-          scrollTrigger: {
-            trigger: section,
-            pin: section,
-            scrub: 1,
-            start: `top ${topOffset}px`,
-            end: "bottom 120%",
-            endTrigger: '.tp-service-pin',
-            pinSpacing: false,
-          },
+        servicePanels.forEach((section, index) => {
+          const topOffset = baseOffset + (index * offsetIncrement);
+          tl.to(section, {
+            scrollTrigger: {
+              trigger: section,
+              pin: section,
+              scrub: 1,
+              start: `top ${topOffset}px`,
+              end: "bottom 120%",
+              endTrigger: '.tp-service-pin',
+              pinSpacing: false,
+            },
+          });
         });
       });
-    });
+    }
   }
 
   /* ── 18. Text Invert Animation ── */

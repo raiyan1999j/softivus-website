@@ -549,7 +549,7 @@
 } */
 
 .hero-morph-container {
-  @apply inline-block align-baseline min-w-[4.5em];
+  @apply inline-block align-top min-w-[5em] whitespace-nowrap;
 }
 
 .hero-morph {
@@ -772,6 +772,10 @@
 
   .hero-title {
     font-size: clamp(32px, 10vw, 68px);
+  }
+
+  .hero-morph-container {
+    @apply block mt-2 min-h-[1.1em];
   }
 
   .view-video-card {
@@ -3762,25 +3766,17 @@
 
 @media (max-width: 640px) {
   .indus-grid {
-    @apply grid-cols-2;
+    @apply flex flex-wrap border-r border-solid border-(--border);
   }
-
-  .indus-grid article:nth-child(3n) {
-    @apply border-r border-solid border-(--border);
-  }
-
-  .indus-grid article:nth-child(2n) {
-    @apply border-r-0;
+  .indus-card {
+    @apply flex-[1_1_150px];
+    border-right: 1px solid var(--border) !important;
   }
 }
 
 @media (max-width: 400px) {
-  .indus-grid {
-    @apply grid-cols-1;
-  }
-
-  .indus-grid article {
-    border-right: none !important;
+  .indus-card {
+    @apply flex-[1_1_120px];
   }
 }
 
@@ -4589,13 +4585,13 @@
 }
 
 .foot-marquee-track {
-  @apply flex items-center gap-8 w-max font-(--f-display) font-bold tracking-widest uppercase text-(--text) opacity-10 whitespace-nowrap;
+  @apply flex items-center gap-8 w-max font-(--f-display) font-bold tracking-widest uppercase text-(--text) opacity-60 whitespace-nowrap;
   font-size: clamp(14px, 1.5vw, 18px);
   animation: marquee-ltr 30s linear infinite;
 }
 
 .foot-marquee-dot {
-  @apply w-1.5 h-1.5 bg-(--teal) rounded-full opacity-40 shrink-0;
+  @apply w-1.5 h-1.5 bg-(--teal) rounded-full opacity-80 shrink-0;
 }
 
 /* ── Tier 3: Compact Info Row ── */
@@ -5447,11 +5443,11 @@
   }
 
   .height-cases {
-    @apply mt-0 h-[350vh];
+    @apply mt-0 h-auto;
   }
 
   .cases-sticky-wrap {
-    @apply pt-0 sticky;
+    @apply pt-0 relative h-auto;
   }
 
   .btn-text {
@@ -5480,11 +5476,12 @@
   }
 
   .case--new-heading-wrap._2 {
-    @apply h-screen pt-24 pb-40 block;
+    @apply h-auto pt-24 pb-8 block;
   }
 
   .cards-cases {
-    @apply flex-col h-screen mt-0 pt-18 flex grid-rows-[auto_auto] grid-cols-[1fr];
+    @apply flex-col h-auto mt-0 pt-0 flex;
+    overflow: visible;
   }
 
   .cards-cases-left,
@@ -5533,11 +5530,11 @@
 
 
   .height-cases {
-    @apply h-[auto] mt-[0];
+    @apply h-auto mt-0;
   }
 
   .cases-sticky-wrap {
-    @apply h-[auto];
+    @apply h-auto relative;
   }
 
   .btn-text {
@@ -5549,7 +5546,7 @@
   }
 
   .case--new-heading-wrap._2 {
-    @apply pb-[0] hidden;
+    @apply pb-[0] block;
   }
 
   .cards-cases {
@@ -5597,7 +5594,7 @@
   }
 
   .case-mob-wrap {
-    @apply gap-0;
+    @apply gap-12 mt-8;
   }
 }
 
