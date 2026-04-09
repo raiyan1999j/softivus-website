@@ -321,7 +321,7 @@
   font-size: 24px;
   line-height: 1;
   color: var(--teal, #00FFC8);
-  font-family: var(--font-teko, 'Teko');
+  font-family: var(--font-heading);
 }
 
 .crp-project-thumb {
@@ -379,7 +379,7 @@
   font-size: 48px;
   line-height: 1.1;
   color: var(--text, #E6F1FF);
-  font-family: var(--font-teko, 'Teko');
+  font-family: var(--font-heading);
   /* 3-line clamping with ellipsis */
   display: -webkit-box;
   -webkit-line-clamp: 3;
@@ -722,7 +722,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
   transition: all 0.3s;
   display: inline-block;
   color: rgba(230, 241, 255, 0.35);
-  font-family: 'Fira Code', monospace;
+  font-family: var(--font-body);
 
   @media (max-width: 575px) {
     min-width: 35px;
@@ -819,8 +819,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
   letter-spacing: -0.04em;
   color: #fff;
   text-transform: uppercase;
-  font-family: Arial, Helvetica, sans-serif;
-  /* Clean sans as in image */
+  font-family: var(--font-heading);
 
   @media (max-width: 767px) {
     line-height: 1.1;
@@ -828,7 +827,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
 }
 
 .sw-choose-title-playfair {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-heading);
   font-style: italic;
   font-weight: 400;
   color: rgba(255, 255, 255, 0.2);

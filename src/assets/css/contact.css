@@ -1332,7 +1332,7 @@ only screen and (min-width: 768px) and (max-width: 991px) {
     margin-bottom: 15px;
     letter-spacing: -0.46px;
     color: var(--tp-common-white);
-    font-family: var(--tp-ff-teko);
+    font-family: var(--font-heading);
 }
 
 .tp-contact-me-interest-form-wrap .tp-contact-form-input label {

@@ -22,12 +22,16 @@
   --breakpoint-xl: 1200px;
   --breakpoint-2xl: 1920px;
 
-  --font-display: 'Chakra Petch', system-ui, sans-serif;
-  --font-body: 'Lexend', system-ui, sans-serif;
-  --font-mono: 'Fira Code', monospace;
-  --font-teko: "Teko", sans-serif;
-  --font-script: 'Satisfy', cursive;
-  --font-besley: 'Besley', serif;
+  /* ── FONT TOKENS — change these two to restyle the entire site ── */
+  --font-heading: 'Tomorrow', system-ui, sans-serif;
+  --font-body: 'Roboto', system-ui, sans-serif;
+
+  /* ── Aliases (all roles map to heading or body) ── */
+  --font-display: var(--font-heading);
+  --font-mono:    var(--font-body);
+  --font-teko:    var(--font-heading);
+  --font-script:  var(--font-body);
+  --font-besley:  var(--font-body);
 }
 
 
@@ -36,6 +40,12 @@
    v15: Accessibility + Performance + Conversion Refinements
 ═══════════════════════════════════════════════════════════ */
 :root {
+  /* ── Font shorthand aliases (used across CSS as var(--f-*)) ── */
+  --f-heading: var(--font-heading);
+  --f-display: var(--font-heading);
+  --f-body:    var(--font-body);
+  --f-mono:    var(--font-body);
+
   --bg: #010108;
   --bg-rgb: 1, 1, 8;
   --bg-2: #06071A;
@@ -131,15 +141,15 @@
 
 /* ═══ UTILITIES ═══ */
 .u-opacity-0 {
-  @apply opacity-0;
+ @apply opacity-0;
 }
 
 .u-text-teal {
-  @apply text-(--teal);
+ @apply text-(--teal);
 }
 
 .container {
-  @apply w-full mx-auto px-4 max-w-[1230px];
+ @apply w-full mx-auto px-4 max-w-[1230px];
 }
 
 /* ── Global Animation Utilities ── */
@@ -151,7 +161,7 @@
 .fs-100 {
   font-size: clamp(40px, 10vw, 100px);
   line-height: 0.95;
-  font-family: var(--font-teko, 'Teko'), sans-serif;
+  font-family: var(--font-heading);
   text-transform: uppercase;
   font-weight: 700;
 }
@@ -172,45 +182,50 @@ html {
   scroll-behavior: smooth
 }
 
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
 body {
-  @apply bg-(--bg) text-(--text) font-(--f-body) overflow-x-hidden antialiased cursor-auto;
-  /* FIX #2: cursor:none only on true pointer devices (not touch/coarse) */
+ @apply bg-(--bg) text-(--text) overflow-x-hidden antialiased cursor-auto;
+  font-family: var(--font-body);
 }
 
 /* Custom cursor only on fine-pointer (mouse) devices */
 @media (pointer: fine) {
   body {
-    @apply cursor-auto;
+   @apply cursor-auto;
   }
 }
 
 ::selection {
-  @apply bg-(--teal-selection) text-(--white);
+ @apply bg-(--teal-selection) text-(--white);
 }
 
 /* Skip to content — accessibility ── */
 .skip-link {
-  @apply absolute bg-(--teal) text-(--bg) font-(--f-display) tracking-[.06em] uppercase no-underline -top-[56px] left-4 z-10100 py-2.5 px-5 text-xs;
+ @apply absolute bg-(--teal) text-(--bg) tracking-[.06em] uppercase no-underline -top-[56px] left-4 z-10100 py-2.5 px-5 text-xs;
+  font-family: var(--font-heading);
   clip-path: polygon(6px 0%, 100% 0%, calc(100% - 6px) 100%, 0% 100%);
   transition: top .25s var(--ease);
 }
 
 .skip-link:focus {
-  @apply outline-2 outline-solid outline-(--teal) outline-offset-[3px] top-4;
+ @apply outline-2 outline-solid outline-(--teal) outline-offset-[3px] top-4;
 }
 
 /* ScrollSmoother wrapper (prevents FOUC) */
 #smooth-wrapper {
-  @apply overflow-hidden fixed h-full w-full inset-0;
+ @apply overflow-hidden fixed h-full w-full inset-0;
 }
 
 #smooth-content {
-  @apply overflow-visible w-full;
+ @apply overflow-visible w-full;
 }
 
 /* Scan lines overlay */
 body::before {
-  @apply content-[''] fixed inset-0 z-9997 pointer-events-none;
+ @apply content-[''] fixed inset-0 z-9997 pointer-events-none;
   background: repeating-linear-gradient(0deg,
       transparent,
       transparent 2px,
@@ -220,36 +235,36 @@ body::before {
 
 /* Grain */
 body::after {
-  @apply content-[''] fixed inset-0 z-9998 pointer-events-none;
+ @apply content-[''] fixed inset-0 z-9998 pointer-events-none;
   background: url("data:image/svg+xml,%3Csvg viewBox='0 0 300 300' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.015'/%3E%3C/svg%3E");
 }
 
 /* ═══ CURSOR — fine pointer only ══ */
 .cursor-dot,
 .cursor-round {
-  @apply hidden;
+ @apply hidden;
 }
 
 @media (pointer: fine) {
   .cursor-dot {
-    @apply block fixed bg-(--teal) rounded-full pointer-events-none z-10002 -translate-x-1/2 -translate-y-1/2 w-[5px] h-[5px];
+   @apply block fixed bg-(--teal) rounded-full pointer-events-none z-10002 -translate-x-1/2 -translate-y-1/2 w-[5px] h-[5px];
     transition: width .2s, height .2s, background .2s;
     box-shadow: 0 0 12px var(--teal-glow), 0 0 4px var(--teal);
   }
 
   .cursor-round {
-    @apply block fixed border border-solid rounded-full pointer-events-none z-10002 -translate-x-1/2 -translate-y-1/2 size-10;
+   @apply block fixed border border-solid rounded-full pointer-events-none z-10002 -translate-x-1/2 -translate-y-1/2 size-10;
     border-color: rgba(var(--teal-rgb), 0.2);
     transition: width .35s var(--ease), height .35s var(--ease), border-color .25s;
   }
 
   .cursor-dot.on {
-    @apply bg-(--signal) size-4;
+   @apply bg-(--signal) size-4;
     box-shadow: 0 0 16px var(--signal-glow), 0 0 4px var(--signal);
   }
 
   .cursor-round.on {
-    @apply size-15;
+   @apply size-15;
     border-color: rgba(var(--signal-rgb), 0.25);
   }
 }
@@ -297,7 +312,7 @@ body::after {
 
 .creative-footer-style .tp-footer-widget-title {
   color: #fff;
-  font-family: var(--font-teko, 'Teko'), sans-serif;
+  font-family: var(--font-heading);
   font-size: 80px;
   line-height: 0.95;
   font-weight: 500;

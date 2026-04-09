@@ -36,7 +36,7 @@
 }
 
 .hero-title {
-    font-family: 'Lexend', sans-serif;
+    font-family: var(--font-heading);
     font-size: clamp(2.5rem, 6vw, 4.5rem);
     font-weight: 700;
     color: var(--text-main);
@@ -195,14 +195,14 @@
   font-weight: 600;
   display: inline-block;
   text-transform: uppercase;
-  font-family: var(--font-display, 'Chakra Petch'), sans-serif;
+  font-family: var(--font-heading);
 }
 
 .tp-section-title-platform {
   color: #fff;
   font-weight: 800;
   line-height: 1.1;
-  font-family: var(--font-display, 'Chakra Petch'), sans-serif;
+  font-family: var(--font-heading);
 }
 
 .platform-text-black {
@@ -461,9 +461,9 @@
 ----------------------------------- */
 
 :root {
-    --tp-ff-clash-semibold: 'Chakra Petch', sans-serif;
-    --tp-ff-clash-medium: 'Chakra Petch', sans-serif;
-    --tp-ff-inter: 'Lexend', sans-serif;
+    --tp-ff-clash-semibold: var(--font-heading);
+    --tp-ff-clash-medium: var(--font-heading);
+    --tp-ff-inter: var(--font-body);
     --tp-common-white: #ffffff;
     --tp-common-black: #141414;
     --tp-common-red-2: #FF5B1A; /* Using Softivus signal color for consistency */
@@ -799,14 +799,14 @@
   margin-bottom: 40px;
   letter-spacing: 0.05px;
   color: #fff;
-  font-family: var(--tp-ff-teko);
+  font-family: var(--font-heading);
 }
 .crp-success-content > span {
   font-weight: 500;
   font-size: 120px;
   line-height: 0.7;
   display: inline-block;
-  font-family: var(--tp-ff-teko);
+  font-family: var(--font-heading);
   color: #fff;
 }
 @media only screen and (min-width: 1200px) and (max-width: 1399px) {
@@ -1005,7 +1005,7 @@
   margin-bottom: 12px;
   letter-spacing: 0.02em;
   color: #fff !important;
-  font-family: var(--font-display, 'Chakra Petch'), sans-serif;
+  font-family: var(--font-heading);
   position: relative;
 }
 

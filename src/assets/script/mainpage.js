@@ -89,12 +89,14 @@ export function initMainPage(reducedMotion, smoother) {
       }
     });
 
-    ScrollTrigger.create({
-      trigger: '.proof',
-      start: 'bottom bottom',
-      onEnter: () => videoWidget.classList.add('scrolled'),
-      onLeaveBack: () => videoWidget.classList.remove('scrolled'),
-    });
+    if (document.querySelector('.proof')) {
+      ScrollTrigger.create({
+        trigger: '.proof',
+        start: 'bottom bottom',
+        onEnter: () => videoWidget.classList.add('scrolled'),
+        onLeaveBack: () => videoWidget.classList.remove('scrolled'),
+      });
+    }
   }
 
   /* ── 5. Kinetic typography — GSAP ScrambleText ── */
@@ -169,33 +171,34 @@ export function initMainPage(reducedMotion, smoother) {
       heroTL.fromTo('.hero-btn .hb', { opacity: 0, y: 20, x: -10 }, { opacity: 1, y: 0, x: 0, duration: 0.4, stagger: 0.12, ease: 'power3.out' }, 1.2);
       heroTL.fromTo('.hero-trust', { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.4, ease: 'power2.out' }, 1.5);
       heroTL.fromTo('.scroll-cue', { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.4, ease: 'power2.out' }, 2.0);
-      heroTL.fromTo('.hero-bar', { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5, ease: 'power2.out' }, 2.0);
       heroTL.fromTo('.video-widget', { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: 'back.out(1.2)' }, 2.0);
     } else {
-      gsap.set('.hero-badge, .hero-title-wrap, .hero-sub, .hero-btn, .hero-trust, .scroll-cue, .hero-bar, .hero-video, .hero-video-overlay, .hud, .video-widget', { opacity: 1 });
+      gsap.set('.hero-badge, .hero-title-wrap, .hero-sub, .hero-btn, .hero-trust, .scroll-cue, .hero-video, .hero-video-overlay, .hud, .video-widget', { opacity: 1 });
       const hud = document.querySelector('.hud');
       if (hud) hud.classList.add('hud-active');
     }
   }
 
   /* ── 11. Team stat counters ── */
-  ScrollTrigger.create({
-    trigger: '.team-stats-bar',
-    start: 'top 80%',
-    once: true,
-    onEnter: () => {
-      const teamStats = [
-        { id: 'tsCoreTeam', v: 24, suffix: '+', float: false },
-        { id: 'tsAvgExp', v: 8, suffix: '+', float: false },
-        { id: 'tsTimezones', v: 6, suffix: '+', float: false },
-        { id: 'tsRetention', v: 96, suffix: '%', float: false },
-      ];
-      teamStats.forEach((s, i) => {
-        const el = document.getElementById(s.id);
-        if (el) setTimeout(() => cnt(el, s.v, s.suffix, 1200, s.float), i * 80);
-      });
-    },
-  });
+  if (document.querySelector('.team-stats-bar')) {
+    ScrollTrigger.create({
+      trigger: '.team-stats-bar',
+      start: 'top 80%',
+      once: true,
+      onEnter: () => {
+        const teamStats = [
+          { id: 'tsCoreTeam', v: 24, suffix: '+', float: false },
+          { id: 'tsAvgExp', v: 8, suffix: '+', float: false },
+          { id: 'tsTimezones', v: 6, suffix: '+', float: false },
+          { id: 'tsRetention', v: 96, suffix: '%', float: false },
+        ];
+        teamStats.forEach((s, i) => {
+          const el = document.getElementById(s.id);
+          if (el) setTimeout(() => cnt(el, s.v, s.suffix, 1200, s.float), i * 80);
+        });
+      },
+    });
+  }
 
   /* ── 11b. About stat counters ── */
   initAboutStats();
@@ -426,107 +429,31 @@ export function initMainPage(reducedMotion, smoother) {
     });
   })();
 
-  /* ── 14e. Testimonials — Signal Transmission Slider ── */
+  /* ── 14e. Testimonials — Floating Cards Scroll Animation ── */
   (function () {
-    const slider = document.querySelector('.testi-slider');
-    if (!slider) return;
+    if (reducedMotion) return;
+    if (window.innerWidth <= 767) return;
 
-    const slides = gsap.utils.toArray('.testi-slide');
-    const dots = gsap.utils.toArray('.testi-dot');
-    const prevBtn = slider.querySelector('.testi-arrow--prev');
-    const nextBtn = slider.querySelector('.testi-arrow--next');
-    const announcer = document.getElementById('testiAnnounce');
+    const trigger = document.querySelector('.custom-trigger');
+    const cards   = document.querySelectorAll('.t-card');
+    if (!trigger || !cards.length) return;
 
-    const SLIDE_COUNT = slides.length;
-    const AUTO_INTERVAL = 6000;
-    let current = 0;
-    let autoTimer = null;
-    let isAnimating = false;
-    let progressAnim = null;
-
-    function getSlideEls(slide) {
-      return {
-        quoteMark: slide.querySelector('.testi-quote-mark'),
-        quoteText: slide.querySelector('.testi-quote-text'),
-        counter: slide.querySelector('.testi-slide-counter'),
-        authorCard: slide.querySelector('.testi-author-card'),
-        scanLine: slide.querySelector('.testi-scan-line'),
-      };
-    }
-
-    function goTo(nextIdx, direction) {
-      if (isAnimating || nextIdx === current) return;
-      isAnimating = true;
-
-      const outSlide = slides[current];
-      const inSlide = slides[nextIdx];
-      const outEls = getSlideEls(outSlide);
-      const inEls = getSlideEls(inSlide);
-      const dir = direction || (nextIdx > current ? 1 : -1);
-
-      if (reducedMotion) {
-        outSlide.classList.remove('active');
-        outSlide.style.opacity = '0';
-        inSlide.classList.add('active');
-        inSlide.style.opacity = '1';
-        current = nextIdx;
-        updateDots();
-        isAnimating = false;
-        return;
-      }
-
-      inSlide.style.position = 'absolute';
-      inSlide.style.opacity = '1';
-
-      const tl = gsap.timeline({
-        onComplete: () => {
-          outSlide.classList.remove('active');
-          outSlide.style.opacity = '0';
-          outSlide.style.position = 'absolute';
-          inSlide.classList.add('active');
-          inSlide.style.position = 'relative';
-          inSlide.style.clipPath = 'none';
-          current = nextIdx;
-          updateDots();
-          if (announcer) announcer.textContent = 'Testimonial ' + (current + 1) + ' of ' + SLIDE_COUNT;
-          isAnimating = false;
+    cards.forEach(function (card) {
+      gsap.from(card, {
+        scrollTrigger: {
+          trigger:  trigger,
+          start:    'top bottom',
+          end:      'center center',
+          scrub:    1,
+          markers:  false,
         },
+        x:         parseFloat(card.dataset.mx)   || 0,
+        y:         parseFloat(card.dataset.my)   || 0,
+        rotation:  parseFloat(card.dataset.mrot) || 0,
+        autoAlpha: 0,
+        ease:      'none',
       });
-
-      tl.to(outEls.quoteText, { opacity: 0, x: -30 * dir, duration: 0.35, ease: 'power2.in' }, 0)
-        .to(outEls.quoteMark, { opacity: 0, scale: 0.8, duration: 0.25, ease: 'power2.in' }, 0)
-        .to(outEls.authorCard, { opacity: 0, y: 20 * dir, duration: 0.3, ease: 'power2.in' }, 0.05)
-        .to(outEls.counter, { opacity: 0, duration: 0.2, ease: 'power2.in' }, 0)
-        .to(outSlide, { clipPath: dir > 0 ? 'inset(0 100% 0 0)' : 'inset(0 0 0 100%)', duration: 0.5, ease: 'power3.inOut' }, 0.15)
-        .fromTo(inSlide, { clipPath: dir > 0 ? 'inset(0 0 0 100%)' : 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0 0 0)', duration: 0.6, ease: 'power3.inOut' }, 0.3)
-        .fromTo(inEls.quoteMark, { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: 'power3.out' }, 0.5)
-        .fromTo(inEls.quoteText, { opacity: 0, x: 30 * dir }, { opacity: 1, x: 0, duration: 0.5, ease: 'power2.out' }, 0.5)
-        .to(inEls.quoteText, { duration: 1.0, scrambleText: { text: inEls.quoteText.textContent, chars: '01<>{}/#&$%', speed: 0.6, revealDelay: 0.2 } }, 0.55)
-        .fromTo(inEls.counter, { opacity: 0 }, { opacity: 1, duration: 0.3, ease: 'power2.out' }, 0.6)
-        .fromTo(inEls.authorCard, { opacity: 0, y: -20 * dir }, { opacity: 1, y: 0, duration: 0.4, ease: 'power2.out' }, 0.65);
-    }
-
-    function updateDots() {
-      dots.forEach((dot, i) => dot.classList.toggle('active', i === current));
-      resetAutoProgress();
-    }
-
-    function resetAutoProgress() {
-      if (progressAnim) progressAnim.kill();
-      if (autoTimer) clearTimeout(autoTimer);
-      const activeDot = dots[current];
-      const circle = activeDot?.querySelector('circle');
-      if (circle && !reducedMotion) {
-        progressAnim = gsap.to(circle, { strokeDashoffset: 0, duration: AUTO_INTERVAL / 1000, ease: 'none' });
-      }
-      autoTimer = setTimeout(() => goTo((current + 1) % SLIDE_COUNT, 1), AUTO_INTERVAL);
-    }
-
-    dots.forEach((dot, i) => dot.addEventListener('click', () => goTo(i)));
-    if (prevBtn) prevBtn.addEventListener('click', () => goTo((current - 1 + SLIDE_COUNT) % SLIDE_COUNT, -1));
-    if (nextBtn) nextBtn.addEventListener('click', () => goTo((current + 1) % SLIDE_COUNT, 1));
-
-    resetAutoProgress();
+    });
   })();
 
   /* ── 15. Service card accordion expand ── */
@@ -647,4 +574,24 @@ export function initMainPage(reducedMotion, smoother) {
       );
     }
   });
+
+  /* ── About rings: re-animate every time section enters view ── */
+  const ringsContainer = document.querySelector('.abt-rings-container-main');
+  if (ringsContainer) {
+    new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          ringsContainer.classList.remove('is-visible');
+          requestAnimationFrame(() => {
+            requestAnimationFrame(() => {
+              ringsContainer.classList.add('is-visible');
+            });
+          });
+        } else {
+          ringsContainer.classList.remove('is-visible');
+        }
+      },
+      { threshold: 0.15 }
+    ).observe(ringsContainer);
+  }
 }

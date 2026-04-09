@@ -148,7 +148,7 @@
     text-transform: uppercase;
     color: var(--tp-common-white);
     position: relative;
-    font-family: var(--font-body, 'Lexend'), sans-serif;
+    font-family: var(--font-body);
     letter-spacing: 0.05em;
 }
 
@@ -179,7 +179,7 @@
     line-height: 0.95;
     color: var(--tp-common-white);
     margin-bottom: 0;
-    font-family: var(--font-teko, 'Teko'), sans-serif;
+    font-family: var(--font-heading);
     text-transform: uppercase;
 }
 
@@ -215,7 +215,7 @@
     border: 1px solid rgba(255, 255, 255, 0.15);
     background: transparent;
     transition: all 0.4s var(--ease, cubic-bezier(.22, 1, .36, 1));
-    font-family: var(--font-teko, 'Teko'), sans-serif;
+    font-family: var(--font-heading);
     text-transform: uppercase;
     letter-spacing: 1px;
 }
@@ -274,7 +274,7 @@
     line-height: 1.1;
     color: var(--tp-common-white);
     margin: 0;
-    font-family: var(--font-teko, 'Teko'), sans-serif;
+    font-family: var(--font-heading);
     letter-spacing: -0.5px;
 }
 

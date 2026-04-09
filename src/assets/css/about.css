@@ -54,7 +54,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
 /* ── Hero Title (ab-fs-100 variant) ── */
 .crp-hero-title {
   color: var(--tp-common-cream-3, #f5f2e9);
-  font-family: var(--font-teko, 'Teko', sans-serif);
+  font-family: var(--font-heading);
 }
 
 .crp-hero-title.ab-fs-100 {
@@ -210,7 +210,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
   font-size: 28px;
   color: #17312f;
   margin-bottom: 7px;
-  font-family: var(--font-teko, 'Teko', sans-serif);
+  font-family: var(--font-heading);
 }
 
 @media (max-width: 767px) {
@@ -246,7 +246,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
   color: #17312f;
   margin-bottom: 8px;
   line-height: 0.7;
-  font-family: var(--font-teko, 'Teko', sans-serif);
+  font-family: var(--font-heading);
 }
 
 @media (max-width: 767px) {
@@ -469,7 +469,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 
 /* Subtitle label */
 .tp-section-subtitle-teko {
-  font-family: 'MangoGrotesque', serif;
+  font-family: var(--font-heading);
   font-weight: 500;
   font-size: 40px; /* Increased to match user's visual reference */
   line-height: .8; /* Tight stack as seen in image */
@@ -533,7 +533,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   color: #2A4C3A;
   display: block;
   letter-spacing: -0.05em;
-  font-family: 'MangoGrotesque', serif;
+  font-family: var(--font-heading);
   position: absolute;
   top: -35px; /* Moved further up as requested */
   left: 50%;
@@ -560,7 +560,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   line-height: 1;
   color: #17312f;
   font-style: normal;
-  font-family: 'MangoGrotesque', serif;
+  font-family: var(--font-heading);
   position: relative;
   z-index: 2;
 }
@@ -580,7 +580,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 
 /* Main section title */
 .tp-section-title-teko {
-  font-family: 'MangoGrotesque', serif;
+  font-family: var(--font-heading);
   font-weight: bold;
   font-size: 64px; /* Reduced from 72px */
   line-height: 0.95;
@@ -656,7 +656,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 
 :root {
   --tp-common-green-regular: #C1ED00;
-  --tp-ff-grotesk: 'Space Grotesk', serif;
+  --tp-ff-grotesk: var(--font-body);
 }
 
 /* -- Spacing Utilities -- */
@@ -897,7 +897,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   line-height: 0.95;
   text-transform: uppercase;
   color: #ffffff !important;
-  font-family: 'MangoGrotesque', serif;
+  font-family: var(--font-heading);
   font-weight: 700;
   letter-spacing: -0.01em;
 }
@@ -927,7 +927,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   line-height: 1;
   text-transform: uppercase;
   color: #ffffff !important;
-  font-family: 'MangoGrotesque', serif;
+  font-family: var(--font-heading);
   font-weight: 700;
   margin-top: 5px; /* Added spacing */
 }
@@ -956,7 +956,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 .tp-section-title-clash {
   font-size: 90px;
   line-height: 0.85;
-  font-family: 'MangoGrotesque', serif;
+  font-family: var(--font-heading);
   font-weight: bold;
   color: #ffffff !important;
   text-transform: uppercase;
@@ -972,7 +972,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   font-size: 60px;
   line-height: 0.9;
   color: #ffffff !important;
-  font-family: 'MangoGrotesque', serif;
+  font-family: var(--font-heading);
   font-weight: 700;
   text-transform: uppercase;
 }
@@ -1033,7 +1033,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   font-size: 140px; /* Reduced to a more balanced size */
   letter-spacing: 0.05em;
   color: #ffffff !important;
-  font-family: 'MangoGrotesque', serif;
+  font-family: var(--font-heading);
   font-weight: 700;
   margin-bottom: 20px;
 }
@@ -1050,7 +1050,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   letter-spacing: 1px;
   text-transform: uppercase;
   color: #ffffff !important;
-  font-family: 'MangoGrotesque', serif;
+  font-family: var(--font-heading);
 }
 
 @media only screen and (min-width: 1200px) and (max-width: 1399px) {
@@ -1087,7 +1087,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
    SOCIAL PROOF — Dual Marquee (Ported from index)
 ═══════════════════════════════════════════════════════════ */
 .proof {
-  @apply relative z-3 px-0 overflow-hidden;
+ @apply relative z-3 px-0 overflow-hidden;
   background: transparent !important;
   border: none !important;
   padding-top: clamp(10px, 2vh, 24px);
@@ -1099,13 +1099,13 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 }
 
 .proof-rule {
-  @apply flex items-center justify-center px-(--pad);
+ @apply flex items-center justify-center px-(--pad);
   margin-bottom: clamp(12px, 2vh, 20px);
-  @apply gap-[16px];
+ @apply gap-[16px];
 }
 
 .proof-rule-line {
-  @apply flex-1 h-px max-w-[140px];
+ @apply flex-1 h-px max-w-[140px];
 }
 
 .proof-rule-line:first-child {
@@ -1117,12 +1117,13 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 }
 
 .proof-label {
-  @apply font-(--f-mono) font-medium tracking-[.2em] uppercase whitespace-nowrap text-[10px];
+ @apply font-medium tracking-[.2em] uppercase whitespace-nowrap text-[10px];
+  font-family: var(--font-body);
   color: rgba(230, 241, 255, 0.4);
 }
 
 .proof-marquee {
-  @apply relative overflow-hidden px-0 pt-[10px] pb-[10px];
+ @apply relative overflow-hidden px-0 pt-[10px] pb-[10px];
 }
 
 .proof-marquee:hover .proof-track {
@@ -1130,7 +1131,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 }
 
 .proof-track {
-  @apply flex items-center w-max will-change-transform gap-[24px];
+ @apply flex items-center w-max will-change-transform gap-[24px];
 }
 
 .proof-track--ltr {
@@ -1152,18 +1153,18 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 }
 
 .proof-fade {
-  @apply absolute top-[0] bottom-[0];
+ @apply absolute top-[0] bottom-[0];
   width: clamp(40px, 8vw, 100px);
-  @apply z-2 pointer-events-none;
+ @apply z-2 pointer-events-none;
 }
 
 .proof-fade--l {
-  @apply left-[0];
+ @apply left-[0];
   background: linear-gradient(90deg, var(--bg-2), transparent)
 }
 
 .proof-fade--r {
-  @apply right-0;
+ @apply right-0;
   background: linear-gradient(270deg, var(--bg-2), transparent);
 }
 
@@ -1172,7 +1173,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 }
 
 .proof-logo {
-  @apply inline-flex items-center shrink-0 text-(--ice) cursor-default select-none opacity-55 pt-[10px] pb-[10px] pl-[20px] pr-[20px];
+ @apply inline-flex items-center shrink-0 text-(--ice) cursor-default select-none opacity-55 pt-[10px] pb-[10px] pl-[20px] pr-[20px];
   background: transparent !important;
   border: none !important;
   box-shadow: none !important;
@@ -1180,23 +1181,23 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 }
 
 .proof-logo svg {
-  @apply w-auto block overflow-visible;
+ @apply w-auto block overflow-visible;
   height: clamp(22px, 2.5vw, 32px);
 }
 
 .proof-marquee:hover .proof-logo:hover {
-  @apply opacity-100 text-(--teal);
+ @apply opacity-100 text-(--teal);
   background: transparent !important;
   border: none !important;
   box-shadow: none !important;
 }
 
 .proof-marquee:last-of-type .proof-logo {
-  @apply opacity-35;
+ @apply opacity-35;
 }
 
 .proof-marquee:last-of-type:hover .proof-logo:hover {
-  @apply opacity-85;
+ @apply opacity-85;
 }
 
 @media(max-width:700px) {
@@ -1627,81 +1628,81 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 
 /* SVG Text Styles */
 .svg-text-pampers {
-  font-family: Georgia, serif;
+  font-family: var(--font-body);
   font-weight: 700;
   font-style: italic;
   font-size: 22px;
 }
 
 .svg-text-mit {
-  font-family: 'Arial Black', Arial, sans-serif;
+  font-family: var(--font-heading);
   font-weight: 900;
   font-size: 28px;
   letter-spacing: -1px;
 }
 
 .svg-text-hp {
-  font-family: Arial, sans-serif;
+  font-family: var(--font-body);
   font-weight: 300;
   font-size: 22px;
   letter-spacing: -1px;
 }
 
 .svg-text-lexus {
-  font-family: Georgia, serif;
+  font-family: var(--font-body);
   font-weight: 400;
   font-size: 24px;
   letter-spacing: 4px;
 }
 
 .svg-text-toyota {
-  font-family: Arial, sans-serif;
+  font-family: var(--font-body);
   font-weight: 700;
   font-size: 12px;
   letter-spacing: 3px;
 }
 
 .svg-text-near {
-  font-family: Arial, sans-serif;
+  font-family: var(--font-body);
   font-weight: 400;
   font-size: 22px;
 }
 
 .svg-text-california {
-  font-family: Arial, sans-serif;
+  font-family: var(--font-body);
   font-weight: 400;
   font-size: 9px;
 }
 
 .svg-text-lenovo {
-  font-family: 'Arial Black', Arial, sans-serif;
+  font-family: var(--font-heading);
   font-weight: 900;
   font-size: 24px;
   letter-spacing: -0.5px;
 }
 
 .svg-text-youtube {
-  font-family: Arial, sans-serif;
+  font-family: var(--font-body);
   font-weight: 700;
   font-size: 20px;
 }
 
 .svg-text-nba {
-  font-family: 'Arial Black', Arial, sans-serif;
+  font-family: var(--font-heading);
   font-weight: 900;
   font-size: 26px;
   letter-spacing: 1px;
 }
 
 .svg-text-aud {
-  font-family: 'Arial Black', Arial, sans-serif;
+  font-family: var(--font-heading);
   font-weight: 900;
   font-size: 26px;
   letter-spacing: 2px;
 }
 
 .svg-text-aud-sm {
-  font-family: Arial, sans-serif;
+  font-family: var(--font-body);
   font-weight: 400;
   font-size: 7.5px;
   letter-spacing: 0.5px;
