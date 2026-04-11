@@ -404,7 +404,7 @@
    ------------------------------------------------------------- */
 .tp-work-area {
   padding-top: 120px;
-  padding-bottom: 145px;
+  padding-bottom: 545px;
 }
 
 @media (max-width: 767px) {
@@ -589,6 +589,7 @@
 .tp-video-area {
   position: relative;
   overflow: hidden;
+  margin-top: -400px;
 }
 
 .tp-video-area.video-inner-style {

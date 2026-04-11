@@ -122,11 +122,8 @@ export function initServicesPage(reducedMotion, smoother) {
     const tl = gsap.timeline();
 
     panels.forEach((section) => {
-      // default values
       const defaultStart = 'top 10%';
       const defaultEnd = 'bottom 99%';
-
-      // if attribute exists → override
       const startVal = section.dataset.start || defaultStart;
       const endVal = section.dataset.end || defaultEnd;
 

@@ -23,7 +23,7 @@ let server = startServer();
 
 const restartServer = async () => {
   console.log('Restarting Webpack Dev Server...');
-  await kill(5000);
+  await kill(5001);
   server.kill();
   server = startServer();
 };

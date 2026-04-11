@@ -53,7 +53,7 @@ module.exports = {
   devServer: {
     watchFiles: ['./src/**/*'],
     hot: true,
-    port: 5000,
+    port: 5001,
     client: {
       overlay: {
         runtimeErrors: false,
