@@ -205,11 +205,20 @@
 }
 
 .tp-service-item {
- @apply p-10 border-t border-dashed border-[#CACACA] bg-transparent;
+ @apply p-10 border-t border-dashed border-white/20;
  @apply max-xs:py-10 max-xs:px-[15px];
+  background-color: var(--bg);
+
+  &.svc-odd {
+    background-color: #0a2e27;
+  }
+
+  &.svc-even {
+    background-color: var(--bg);
+  }
 
   &:last-child {
-   @apply border-b border-dashed border-[#CACACA];
+   @apply border-b border-dashed border-white/20;
   }
 }
 

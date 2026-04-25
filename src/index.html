@@ -132,7 +132,7 @@
           </div>
 
           <div class="tp-service-pin">
-            <div class="tp-service-item tp-service-panel">
+            <div class="tp-service-item tp-service-panel svc-odd">
               <div class="flex flex-wrap mx-[-15px]">
                 <div class="w-full md:w-1/12 xl:w-1/6 2xl:w-1/4 px-[15px]">
                   <div class="tp-service-number">
@@ -187,7 +187,7 @@
                 </div>
               </div>
             </div>
-            <div class="tp-service-item tp-service-panel">
+            <div class="tp-service-item tp-service-panel svc-even">
               <div class="flex flex-wrap mx-[-15px]">
                 <div class="w-full md:w-1/12 xl:w-1/6 2xl:w-1/4 px-[15px]">
                   <div class="tp-service-number">
@@ -243,7 +243,7 @@
                 </div>
               </div>
             </div>
-            <div class="tp-service-item tp-service-panel">
+            <div class="tp-service-item tp-service-panel svc-odd">
               <div class="flex flex-wrap mx-[-15px]">
                 <div class="w-full md:w-1/12 xl:w-1/6 2xl:w-1/4 px-[15px]">
                   <div class="tp-service-number">
@@ -298,7 +298,7 @@
                 </div>
               </div>
             </div>
-            <div class="tp-service-item tp-service-panel">
+            <div class="tp-service-item tp-service-panel svc-even">
               <div class="flex flex-wrap mx-[-15px]">
                 <div class="w-full md:w-1/12 xl:w-1/6 2xl:w-1/4 px-[15px]">
                   <div class="tp-service-number">
@@ -555,106 +555,7 @@
             </div>
 
             <div class="stack-marquee-container reveal">
-              <div class="stack-marquee">
-                <div class="stack-item">
-                  <i class="ph ph-google-logo"></i>
-                  <span>Google Cloud</span>
-                </div>
-                <div class="stack-item">
-                  <i class="ph ph-package"></i>
-                  <span>Docker</span>
-                </div>
-                <div class="stack-item">
-                  <i class="ph ph-intersect"></i>
-                  <span>Kubernetes</span>
-                </div>
-                <div class="stack-item">
-                  <i class="ph ph-brain"></i>
-                  <span>OpenAI</span>
-                </div>
-                <div class="stack-item">
-                  <i class="ph ph-shopping-cart"></i>
-                  <span>WooCommerce</span>
-                </div>
-                <div class="stack-item">
-                  <i class="ph ph-figma-logo"></i>
-                  <span>Figma</span>
-                </div>
-                <div class="stack-item">
-                  <i class="ph ph-database"></i>
-                  <span>MySQL</span>
-                </div>
-                <div class="stack-item">
-                  <i class="ph ph-file-sql"></i>
-                  <span>Postgres</span>
-                </div>
-                <div class="stack-item">
-                  <i class="ph ph-database"></i>
-                  <span>Oracle</span>
-                </div>
-                <div class="stack-item">
-                  <i class="ph ph-leaf"></i>
-                  <span>MongoDB</span>
-                </div>
-                <div class="stack-item">
-                  <i class="ph ph-code"></i>
-                  <span>React</span>
-                </div>
-                <div class="stack-item">
-                  <i class="ph ph-cpu"></i>
-                  <span>Node.js</span>
-                </div>
-
-                <!-- Duplicate for seamless loop -->
-                <div class="stack-item">
-                  <i class="ph ph-google-logo"></i>
-                  <span>Google Cloud</span>
-                </div>
-                <div class="stack-item">
-                  <i class="ph ph-package"></i>
-                  <span>Docker</span>
-                </div>
-                <div class="stack-item">
-                  <i class="ph ph-intersect"></i>
-                  <span>Kubernetes</span>
-                </div>
-                <div class="stack-item">
-                  <i class="ph ph-brain"></i>
-                  <span>OpenAI</span>
-                </div>
-                <div class="stack-item">
-                  <i class="ph ph-shopping-cart"></i>
-                  <span>WooCommerce</span>
-                </div>
-                <div class="stack-item">
-                  <i class="ph ph-figma-logo"></i>
-                  <span>Figma</span>
-                </div>
-                <div class="stack-item">
-                  <i class="ph ph-database"></i>
-                  <span>MySQL</span>
-                </div>
-                <div class="stack-item">
-                  <i class="ph ph-file-sql"></i>
-                  <span>Postgres</span>
-                </div>
-                <div class="stack-item">
-                  <i class="ph ph-database"></i>
-                  <span>Oracle</span>
-                </div>
-                <div class="stack-item">
-                  <i class="ph ph-leaf"></i>
-                  <span>MongoDB</span>
-                </div>
-                <div class="stack-item">
-                  <i class="ph ph-code"></i>
-                  <span>React</span>
-                </div>
-                <div class="stack-item">
-                  <i class="ph ph-cpu"></i>
-                  <span>Node.js</span>
-                </div>
-              </div>
+              <div class="stack-marquee" id="stackMarquee"></div>
             </div>
           </div>
         </section>
@@ -663,11 +564,10 @@
         <section class="sec testi" id="testimonials" aria-labelledby="testi-heading">
           <h2 id="testi-heading" class="sr-only">Testimonials</h2>
           <div class="c331a91 custom-trigger">
-
             <!-- Heading -->
             <div class="cee60ae">
               <div class="pxl-heading-inner">
-                <h3 class="heading-title">Trusted by Professionals,<br>Loved by Everyone.</h3>
+                <h3 class="heading-title">Trusted by Professionals,<br />Loved by Everyone.</h3>
                 <div class="heading-subtitle">
                   <span class="number">04</span>
                   <span class="subtitle-text">testimonial</span>
@@ -677,8 +577,7 @@
 
             <!-- Description -->
             <div class="e72cd94c">
-              <p>See how users from every background simplify their finances and take
-                 control of their money with our all-in-one app.</p>
+              <p>See how users from every background simplify their finances and take control of their money with our all-in-one app.</p>
             </div>
 
             <!-- Ratings -->
@@ -701,13 +600,10 @@
                 <i class="ph-fill ph-quotes"></i>
               </div>
               <div class="card-body">
-                <p>Security was my biggest concern before switching. Knowing my data is
-                   protected with bank-grade encryption gives me complete peace of mind.
-                   Now I check my financial dashboard more often than my email!</p>
+                <p>Security was my biggest concern before switching. Knowing my data is protected with bank-grade encryption gives me complete peace of mind. Now I check my financial dashboard more often than my email!</p>
               </div>
               <div class="card-author">
-                <img class="avatar" loading="lazy" decoding="async"
-                     src="assets/img/person/person1.png" alt="Maya Chen" />
+                <img class="avatar" loading="lazy" decoding="async" src="assets/img/person/person1.png" alt="Maya Chen" />
                 <div class="author-names">
                   <span class="author-name">Maya Chen</span>
                   <span class="author-role">Financial Analyst</span>
@@ -717,17 +613,12 @@
 
             <!-- Card 2 — blue / Eliza Stone -->
             <div class="t-card card-2" data-mx="-150" data-my="300" data-mrot="8">
-              <div class="card-stars">
-                <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
-              </div>
+              <div class="card-stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
               <div class="card-body">
-                <p>I used to juggle three different apps for budgeting, payments, and
-                   investing. Now I do everything in one place, and actually understand
-                   where my money comes and goes. Love it!</p>
+                <p>I used to juggle three different apps for budgeting, payments, and investing. Now I do everything in one place, and actually understand where my money comes and goes. Love it!</p>
               </div>
               <div class="card-author">
-                <img class="avatar" loading="lazy" decoding="async"
-                     src="assets/img/person/person2.png" alt="Eliza Stone" />
+                <img class="avatar" loading="lazy" decoding="async" src="assets/img/person/person2.png" alt="Eliza Stone" />
                 <div class="author-names">
                   <span class="author-name">Eliza Stone</span>
                   <span class="author-role">Freelancer</span>
@@ -741,17 +632,12 @@
 
             <!-- Card 3 — white-lavender / Jordan Evans -->
             <div class="t-card card-3" data-mx="-300" data-my="-250" data-mrot="-16">
-              <div class="card-stars">
-                <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
-              </div>
+              <div class="card-stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
               <div class="card-body">
-                <p>It's not just a finance app — it's a mindset shift. I've paid off two
-                   credit cards and started saving consistently for the first time in years.
-                   Truly life-changing.</p>
+                <p>It's not just a finance app — it's a mindset shift. I've paid off two credit cards and started saving consistently for the first time in years. Truly life-changing.</p>
               </div>
               <div class="card-author">
-                <img class="avatar" loading="lazy" decoding="async"
-                     src="assets/img/person/person3.png" alt="Jordan Evans" />
+                <img class="avatar" loading="lazy" decoding="async" src="assets/img/person/person3.png" alt="Jordan Evans" />
                 <div class="author-names">
                   <span class="author-name">Jordan Evans</span>
                   <span class="author-role">Customer Experience Lead</span>
@@ -769,13 +655,10 @@
                 <i class="ph-fill ph-quotes"></i>
               </div>
               <div class="card-body">
-                <p>The automated budgeting and forecast tools are brilliant. I used to
-                   manually update spreadsheets — now it's all done instantly. It's like
-                   having a personal finance assistant who never sleeps.</p>
+                <p>The automated budgeting and forecast tools are brilliant. I used to manually update spreadsheets — now it's all done instantly. It's like having a personal finance assistant who never sleeps.</p>
               </div>
               <div class="card-author">
-                <img class="avatar" loading="lazy" decoding="async"
-                     src="assets/img/person/person4.png" alt="Thomas Weber" />
+                <img class="avatar" loading="lazy" decoding="async" src="assets/img/person/person4.png" alt="Thomas Weber" />
                 <div class="author-names">
                   <span class="author-name">Thomas Weber</span>
                   <span class="author-role">Consultant</span>
@@ -785,17 +668,12 @@
 
             <!-- Card 5 — purple / Jaron Smith -->
             <div class="t-card card-5" data-mx="250" data-my="-250" data-mrot="-7">
-              <div class="card-stars">
-                <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
-              </div>
+              <div class="card-stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
               <div class="card-body">
-                <p>The budgeting insights helped me save for my first trip abroad.
-                   I love how the app gives a gentle nudge before I overspend… it's
-                   like having a smart money coach in my pocket.</p>
+                <p>The budgeting insights helped me save for my first trip abroad. I love how the app gives a gentle nudge before I overspend… it's like having a smart money coach in my pocket.</p>
               </div>
               <div class="card-author">
-                <img class="avatar" loading="lazy" decoding="async"
-                     src="assets/img/person/person5.png" alt="Jaron Smith" />
+                <img class="avatar" loading="lazy" decoding="async" src="assets/img/person/person5.png" alt="Jaron Smith" />
                 <div class="author-names">
                   <span class="author-name">Jaron Smith</span>
                   <span class="author-role">Digital Marketer</span>
@@ -806,7 +684,6 @@
                 <a class="arrow" href="#" aria-label="Read full review">↗</a>
               </div>
             </div>
-
           </div>
         </section>
 
@@ -848,70 +725,374 @@
             <div class="engage-orb engage-orb-3"></div>
           </div>
 
-          <!-- Section Header -->
-          <div class="section-header section-header--center">
-            <div class="section-rule reveal" aria-hidden="true">
-              <div class="section-rule-line"></div>
-              <span class="section-label">// Connect</span>
-              <div class="section-rule-line"></div>
-            </div>
-            <h2 id="engage-heading" class="sr-only">Community &amp; Newsletter</h2>
+          <!-- ═══ pxl-footer (copied from footer.html, adapted for Softivus) ═══ -->
+          <section id="pxl-footer" class="pxl-footer footer-type-el footer-layout-66">
+            <div class="elementor elementor-66">
+              <div class="elementor-element elementor-element-f07fdce e-flex e-con-boxed e-con e-parent">
+                <div class="e-con-inner">
+                  <!-- bg image (parallax scroll) -->
+                  <div class="elementor-element elementor-element-02c3ce8 elementor-absolute elementor-widget elementor-widget-pxl_image">
+                    <div class="elementor-widget-container">
+                      <div class="pxl-image-wg d-flex default" data-custom-space="180">
+                        <img width="2160" height="1724" src="https://demo.7iquid.com/finone/wp-content/uploads/2026/01/CTAFooter.webp" alt="" srcset="https://demo.7iquid.com/finone/wp-content/uploads/2026/01/CTAFooter.webp 2160w, https://demo.7iquid.com/finone/wp-content/uploads/2026/01/CTAFooter-768x613.webp 768w" sizes="(max-width: 2160px) 100vw, 2160px" />
+                      </div>
+                    </div>
+                  </div>
 
-            <div class="reveal reveal-d1">
-              <h3 class="section-heading"><span class="section-heading-dim">Join the </span><span class="section-heading-teal">Network</span></h3>
-              <p class="section-description">Be part of a growing community of engineers, founders, and builders pushing the boundaries of the web.</p>
-            </div>
-          </div>
+                  <!-- CTA container -->
+                  <div class="elementor-element elementor-element-8e546b6 e-flex e-con-boxed e-con e-child">
+                    <div class="e-con-inner">
+                      <!-- social icons + headings container -->
+                      <div class="elementor-element elementor-element-bb30e8d e-con-full e-flex e-con e-child">
+                        <!-- YouTube -->
+                        <div class="elementor-element elementor-element-62149dd elementor-absolute elementor-widget elementor-widget-pxl_icon">
+                          <div class="elementor-widget-container">
+                            <div class="pxl-icon-wg pxl-scroll-xy" data-custom-space="-130" data-custom-space-y="-60">
+                              <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">
+                                <div class="icon-inner relative pxl-transition">
+                                  <span class="pxl-icon"><i aria-hidden="true" class="pxli pxli-youtube-brands"></i></span>
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+                        </div>
 
-          <div class="engage-grid reveal reveal-d2">
-            <!-- Discord Community -->
-            <div class="engage-card engage-card-discord">
-              <div class="engage-dots" aria-hidden="true"></div>
+                        <!-- LinkedIn -->
+                        <div class="elementor-element elementor-element-f595117 elementor-absolute elementor-widget elementor-widget-pxl_icon">
+                          <div class="elementor-widget-container">
+                            <div class="pxl-icon-wg pxl-scroll-right-l">
+                              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                                <div class="icon-inner relative pxl-transition">
+                                  <span class="pxl-icon"><i aria-hidden="true" class="pxli pxli-linkedin-in"></i></span>
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+                        </div>
 
-              <div class="engage-ico-lg engage-ico-discord" aria-hidden="true">
-                <i class="ph ph-discord-logo"></i>
+                        <!-- X / Twitter -->
+                        <div class="elementor-element elementor-element-c8f291e elementor-absolute elementor-widget elementor-widget-pxl_icon">
+                          <div class="elementor-widget-container">
+                            <div class="pxl-icon-wg pxl-scroll-xy" data-custom-space="-60" data-custom-space-y="-130">
+                              <a href="https://x.com/" target="_blank" rel="noopener noreferrer">
+                                <div class="icon-inner relative pxl-transition">
+                                  <span class="pxl-icon"><i aria-hidden="true" class="pxli pxli-twitter-x"></i></span>
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+                        </div>
+
+                        <!-- Facebook -->
+                        <div class="elementor-element elementor-element-1c5ba50 elementor-absolute elementor-widget elementor-widget-pxl_icon">
+                          <div class="elementor-widget-container">
+                            <div class="pxl-icon-wg pxl-scroll-xy" data-custom-space="-30" data-custom-space-y="60">
+                              <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer">
+                                <div class="icon-inner relative pxl-transition">
+                                  <span class="pxl-icon"><i aria-hidden="true" class="pxli pxli-facebook-f"></i></span>
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+                        </div>
+
+                        <!-- Instagram -->
+                        <div class="elementor-element elementor-element-26babd8 elementor-absolute cus-instagram elementor-widget elementor-widget-pxl_icon">
+                          <div class="elementor-widget-container">
+                            <div class="pxl-icon-wg pxl-scroll-xy" data-custom-space="30" data-custom-space-y="30">
+                              <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                                <div class="icon-inner relative pxl-transition">
+                                  <span class="pxl-icon"><i aria-hidden="true" class="pxli pxli-instagram1"></i></span>
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+                        </div>
+
+                        <!-- headings wrapper -->
+                        <div class="elementor-element elementor-element-b0e88cb e-con-full overflow-y e-flex e-con e-child">
+                          <!-- clarity -->
+                          <div class="elementor-element elementor-element-a255046 elementor-widget elementor-widget-pxl_heading">
+                            <div class="elementor-widget-container">
+                              <div class="pxl-heading-wrap d-flex">
+                                <div class="pxl-heading-inner til-gradient pxl-scroll-left-r">
+                                  <h2 class="heading-title">clarity.</h2>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- confident -->
+                          <div class="elementor-element elementor-element-3f3d728 elementor-widget elementor-widget-pxl_heading">
+                            <div class="elementor-widget-container">
+                              <div class="pxl-heading-wrap d-flex">
+                                <div class="pxl-heading-inner til-gradient pxl-scroll-right-l">
+                                  <h2 class="heading-title">confident.</h2>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- control -->
+                          <div class="elementor-element elementor-element-f0b3a47 elementor-widget elementor-widget-pxl_heading">
+                            <div class="elementor-widget-container">
+                              <div class="pxl-heading-wrap d-flex">
+                                <div class="pxl-heading-inner til-gradient pxl-scroll-left-r">
+                                  <h2 class="heading-title">control.</h2>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- phone mockup -->
+                          <div class="elementor-element elementor-element-d59a88e elementor-widget__width-inherit elementor-absolute elementor-widget elementor-widget-pxl_image">
+                            <div class="elementor-widget-container">
+                              <div class="pxl-image-wg d-flex pxl-scroll-up-down default" data-custom-space="">
+                                <img width="396" height="826" src="https://demo.7iquid.com/finone/wp-content/uploads/2026/01/img2-footer.webp" alt="" srcset="https://demo.7iquid.com/finone/wp-content/uploads/2026/01/img2-footer.webp 396w, https://demo.7iquid.com/finone/wp-content/uploads/2026/01/img2-footer-340x710.webp 340w" sizes="(max-width: 396px) 100vw, 396px" />
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- gradient shape -->
+                          <div class="elementor-element elementor-element-a11bd3b elementor-widget__width-inherit elementor-absolute elementor-widget elementor-widget-pxl_shape">
+                            <div class="elementor-widget-container">
+                              <div class="pxl-shape-wg gradient-color"></div>
+                            </div>
+                          </div>
+                        </div>
+                        <!-- /b0e88cb headings wrapper -->
+                      </div>
+                      <!-- /bb30e8d -->
+
+                      <!-- app badges -->
+                      <div class="elementor-element elementor-element-07b1aff e-con-full e-flex e-con e-child">
+                        <div class="elementor-element elementor-element-d5a4788 elementor-widget elementor-widget-pxl_image">
+                          <div class="elementor-widget-container">
+                            <div class="pxl-image-wg d-flex default" data-custom-space="180">
+                              <a href="https://www.apple.com/app-store/" target="_blank" rel="noopener noreferrer">
+                                <img width="202" height="70" src="https://demo.7iquid.com/finone/wp-content/uploads/2026/01/img3-footer-1.webp" alt="Download on the App Store" />
+                              </a>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="elementor-element elementor-element-7051595 elementor-widget elementor-widget-pxl_image">
+                          <div class="elementor-widget-container">
+                            <div class="pxl-image-wg d-flex default" data-custom-space="180">
+                              <a href="https://play.google.com/store/" target="_blank" rel="noopener noreferrer">
+                                <img width="214" height="70" src="https://demo.7iquid.com/finone/wp-content/uploads/2026/01/img4-footer.webp" alt="Get it on Google Play" />
+                              </a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- /07b1aff app badges -->
+                    </div>
+                  </div>
+                  <!-- /8e546b6 CTA container -->
+
+                  <!-- marquee + links section -->
+                  <div class="elementor-element elementor-element-abad5c7 e-flex e-con-boxed e-con e-child">
+                    <div class="e-con-inner">
+                      <!-- text marquee -->
+                      <div class="sftv-marquee-wrap">
+                        <div class="sftv-marquee-track">
+                          <div class="sftv-marquee-inner"><span>Softivus</span><span>·</span> <span>Softivus</span><span>·</span> <span>Softivus</span><span>·</span> <span>Softivus</span><span>·</span> <span>Softivus</span><span>·</span> <span>Softivus</span><span>·</span> <span>Softivus</span><span>·</span> <span>Softivus</span><span>·</span></div>
+                          <div class="sftv-marquee-inner" aria-hidden="true"><span>Softivus</span><span>·</span> <span>Softivus</span><span>·</span> <span>Softivus</span><span>·</span> <span>Softivus</span><span>·</span> <span>Softivus</span><span>·</span> <span>Softivus</span><span>·</span> <span>Softivus</span><span>·</span> <span>Softivus</span><span>·</span></div>
+                        </div>
+                      </div>
+
+                      <!-- links row (img-2 + scroll-top + columns) -->
+                      <div class="elementor-element elementor-element-2c7a151 e-con-full e-flex e-con e-child">
+                        <!-- img-2 decorative banner (absolute) -->
+                        <div class="elementor-element elementor-element-7401d52 elementor-absolute elementor-widget elementor-widget-pxl_image">
+                          <div class="elementor-widget-container">
+                            <div class="pxl-image-wg d-flex default" data-custom-space="180">
+                              <img width="1344" height="388" src="https://demo.7iquid.com/finone/wp-content/uploads/2026/01/img-2.webp" alt="" srcset="https://demo.7iquid.com/finone/wp-content/uploads/2026/01/img-2.webp 1344w, https://demo.7iquid.com/finone/wp-content/uploads/2026/01/img-2-768x222.webp 768w" sizes="(max-width: 1344px) 100vw, 1344px" style="border-radius: 50px 50px 0 0" />
+                            </div>
+                          </div>
+                        </div>
+
+                        <!-- scroll-to-top (absolute, centred) -->
+                        <div class="elementor-element elementor-element-0fa3c8d elementor-absolute e-transform elementor-widget elementor-widget-pxl_icon">
+                          <div class="elementor-widget-container">
+                            <div class="pxl-icon-wg pxl-scroll-top2">
+                              <a href="#">
+                                <div class="icon-inner relative pxl-transition">
+                                  <span class="pxl-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" aria-hidden="true">
+                                      <g transform="translate(0,512) scale(0.1,-0.1)">
+                                        <path
+                                          d="M2463 4668 c-24 -14 -263 -248 -585 -576 -560 -570 -598 -614 -598 -689 0 -125 98 -223 223 -223 73 0 122 42 483 410 191 195 351 356 356 358 4 2 9 -759 10 -1690 l3 -1694 25 -37 c14 -21 43 -50 64 -65 35 -24 49 -27 116 -27 67 0 81 3 116 27 21 15 50 44 64 65 l25 37 3 1693 c1 942 6 1693 11 1693 5 0 28 -21 51 -47 24 -27 185 -191 359 -367 216 -219 328 -324 355 -337 138 -63 296 46 296 204 0 75 -38 119 -594 684 -297 301 -555 559 -573 573 -51 36 -152 40 -210 8z"
+                                        ></path>
+                                      </g>
+                                    </svg>
+                                  </span>
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+                        </div>
+
+                        <!-- left column: Main Pages -->
+                        <div class="elementor-element elementor-element-7d92257 e-con-full e-flex e-con e-child">
+                          <div class="elementor-element elementor-element-9e7f055 elementor-widget elementor-widget-pxl_shape">
+                            <div class="elementor-widget-container"><div class="pxl-shape-wg"></div></div>
+                          </div>
+                          <div class="elementor-element elementor-element-937000d e-con-full e-flex e-con e-child">
+                            <div class="elementor-element elementor-element-85db6af elementor-widget elementor-widget-pxl_heading">
+                              <div class="elementor-widget-container">
+                                <div class="pxl-heading-wrap d-flex">
+                                  <div class="pxl-heading-inner"><h4 class="heading-title">Main Pages</h4></div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="elementor-element elementor-element-2c5b628 e-con-full e-flex e-con e-child">
+                            <div class="elementor-element elementor-element-94bafce elementor-widget elementor-widget-pxl_text_editor">
+                              <div class="elementor-widget-container">
+                                <div class="pxl-text-editor-wrap d-flex">
+                                  <div class="pxl-text-editor elementor-clearfix">
+                                    <p><a class="hover-underline" href="index.html">Home</a></p>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="elementor-element elementor-element-583dfc0 elementor-widget elementor-widget-pxl_text_editor">
+                              <div class="elementor-widget-container">
+                                <div class="pxl-text-editor-wrap d-flex">
+                                  <div class="pxl-text-editor elementor-clearfix">
+                                    <p><a class="hover-underline" href="about.html">About</a></p>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="elementor-element elementor-element-15a993b elementor-widget elementor-widget-pxl_text_editor">
+                              <div class="elementor-widget-container">
+                                <div class="pxl-text-editor-wrap d-flex">
+                                  <div class="pxl-text-editor elementor-clearfix">
+                                    <p><a class="hover-underline" href="services.html">Services</a></p>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="elementor-element elementor-element-9647ab5 e-con-full e-flex e-con e-child">
+                            <div class="elementor-element elementor-widget elementor-widget-pxl_text_editor">
+                              <div class="elementor-widget-container">
+                                <div class="pxl-text-editor-wrap d-flex">
+                                  <div class="pxl-text-editor elementor-clearfix">
+                                    <p><a class="hover-underline" href="work.html">Work</a></p>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="elementor-element elementor-widget elementor-widget-pxl_text_editor">
+                              <div class="elementor-widget-container">
+                                <div class="pxl-text-editor-wrap d-flex">
+                                  <div class="pxl-text-editor elementor-clearfix">
+                                    <p><a class="hover-underline" href="resources.html">Resources</a></p>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="elementor-element elementor-widget elementor-widget-pxl_text_editor">
+                              <div class="elementor-widget-container">
+                                <div class="pxl-text-editor-wrap d-flex">
+                                  <div class="pxl-text-editor elementor-clearfix">
+                                    <p><a class="hover-underline" href="contact.html">Contact</a></p>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <!-- /7d92257 left col -->
+
+                        <!-- right column: Legal & Utilities -->
+                        <div class="elementor-element elementor-element-8be204f e-con-full e-flex e-con e-child">
+                          <div class="elementor-element elementor-element-beb7e0c elementor-widget elementor-widget-pxl_shape">
+                            <div class="elementor-widget-container"><div class="pxl-shape-wg"></div></div>
+                          </div>
+                          <div class="elementor-element elementor-element-a624f92 e-con-full e-flex e-con e-child">
+                            <div class="elementor-element elementor-element-ed49324 elementor-widget elementor-widget-pxl_heading">
+                              <div class="elementor-widget-container">
+                                <div class="pxl-heading-wrap d-flex">
+                                  <div class="pxl-heading-inner"><h4 class="heading-title">legal &amp; Utilities</h4></div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="elementor-element elementor-element-d22b59f e-con-full e-flex e-con e-child">
+                            <div class="elementor-element elementor-element-79ad9a8 elementor-widget elementor-widget-pxl_text_editor">
+                              <div class="elementor-widget-container">
+                                <div class="pxl-text-editor-wrap d-flex">
+                                  <div class="pxl-text-editor elementor-clearfix">
+                                    <p><a class="hover-underline" href="contact.html">Contact</a></p>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="elementor-element elementor-element-49d14dc elementor-widget elementor-widget-pxl_text_editor">
+                              <div class="elementor-widget-container">
+                                <div class="pxl-text-editor-wrap d-flex">
+                                  <div class="pxl-text-editor elementor-clearfix">
+                                    <p><a class="hover-underline" href="#">FAQs</a></p>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="elementor-element elementor-element-12fc0a4 elementor-widget elementor-widget-pxl_text_editor">
+                              <div class="elementor-widget-container">
+                                <div class="pxl-text-editor-wrap d-flex">
+                                  <div class="pxl-text-editor elementor-clearfix">
+                                    <p><a class="hover-underline" href="#">404 Error</a></p>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="elementor-element elementor-element-a13731f e-con-full e-flex e-con e-child">
+                            <div class="elementor-element elementor-element-680c45b elementor-widget elementor-widget-pxl_text_editor">
+                              <div class="elementor-widget-container">
+                                <div class="pxl-text-editor-wrap d-flex">
+                                  <div class="pxl-text-editor elementor-clearfix">
+                                    <p><a class="hover-underline" href="#">Changelog</a></p>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="elementor-element elementor-element-6001d55 elementor-widget elementor-widget-pxl_text_editor">
+                              <div class="elementor-widget-container">
+                                <div class="pxl-text-editor-wrap d-flex">
+                                  <div class="pxl-text-editor elementor-clearfix">
+                                    <p><a class="hover-underline" href="#">Terms of Service</a></p>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="elementor-element elementor-element-680a72c elementor-widget elementor-widget-pxl_text_editor">
+                              <div class="elementor-widget-container">
+                                <div class="pxl-text-editor-wrap d-flex">
+                                  <div class="pxl-text-editor elementor-clearfix">
+                                    <p><a class="hover-underline" href="#">Privacy Policy</a></p>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <!-- /8be204f right col -->
+                      </div>
+                      <!-- /2c7a151 links row -->
+                    </div>
+                  </div>
+                  <!-- /abad5c7 marquee+links -->
+                </div>
               </div>
-
-              <h3 class="engage-title">Join the Softivus Developer Community</h3>
-              <p class="engage-desc">Connect with builders, engineers, and founders shaping the future of the web. Share ideas, get help, and collaborate on cutting-edge projects.</p>
-
-              <div class="engage-members" role="group" aria-label="2,400+ active developers">
-                <span class="engage-members-dot" aria-hidden="true"></span>
-                <span class="engage-members-count">2,400+ developers online</span>
-              </div>
-
-              <a href="https://discord.gg" target="_blank" rel="noopener noreferrer" class="engage-btn engage-btn-discord">
-                <i class="ph ph-discord-logo"></i>
-                Join Discord
-                <i class="ph ph-arrow-right" aria-hidden="true"></i>
-              </a>
+              <!-- /f07fdce outer -->
             </div>
-
-            <!-- Newsletter -->
-            <div class="engage-card engage-card-news">
-              <div class="engage-hud-corners" aria-hidden="true"></div>
-
-              <div class="engage-ico-lg engage-ico-mail" aria-hidden="true">
-                <i class="ph ph-envelope-simple"></i>
-              </div>
-
-              <h3 class="engage-title">Stay in the Loop</h3>
-              <p class="engage-desc">Get product insights, engineering strategies, and exclusive updates from the Softivus team. Zero spam, pure signal.</p>
-
-              <div class="engage-members" role="group" aria-label="8,000+ subscribers">
-                <span class="engage-members-dot" aria-hidden="true"></span>
-                <span class="engage-members-count">Join 8,000+ subscribers</span>
-              </div>
-
-              <form class="engage-form" aria-label="Newsletter signup">
-                <input type="email" class="engage-input" placeholder="Enter your email" required aria-label="Email address" />
-                <button type="submit" class="engage-btn engage-btn-news">
-                  Subscribe
-                  <i class="ph ph-arrow-right" aria-hidden="true"></i>
-                </button>
-              </form>
-            </div>
-          </div>
+            <!-- /elementor-66 -->
+          </section>
         </section>
 
         <!-- FOOTER -->

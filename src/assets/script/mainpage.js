@@ -203,11 +203,45 @@ export function initMainPage(reducedMotion, smoother) {
   /* ── 11b. About stat counters ── */
   initAboutStats();
 
+  /* ── Stack Marquee ── */
+  (function renderStackMarquee() {
+    const stackData = [
+      { icon: 'ph-google-logo',    label: 'Google Cloud' },
+      { icon: 'ph-package',        label: 'Docker'       },
+      { icon: 'ph-intersect',      label: 'Kubernetes'   },
+      { icon: 'ph-brain',          label: 'OpenAI'       },
+      { icon: 'ph-shopping-cart',  label: 'WooCommerce'  },
+      { icon: 'ph-figma-logo',     label: 'Figma'        },
+      { icon: 'ph-database',       label: 'MySQL'        },
+      { icon: 'ph-file-sql',       label: 'Postgres'     },
+      { icon: 'ph-database',       label: 'Oracle'       },
+      { icon: 'ph-leaf',           label: 'MongoDB'      },
+      { icon: 'ph-code',           label: 'React'        },
+      { icon: 'ph-cpu',            label: 'Node.js'      },
+    ];
+
+    const track = document.getElementById('stackMarquee');
+    if (!track) return;
+
+    const renderItems = (items) =>
+      items.map(({ icon, label }) =>
+        `<div class="stack-item"><i class="ph ${icon}"></i><span>${label}</span></div>`
+      ).join('');
+
+    // render twice for seamless infinite loop
+    track.innerHTML = renderItems(stackData) + renderItems(stackData);
+  })();
+
   /* ── 12. Proof marquee ── */
   renderIndustries();
   document.querySelectorAll('.proof-track').forEach((track) => {
     const items = [...track.children];
     items.forEach((item) => track.appendChild(item.cloneNode(true)));
+  });
+
+  /* ── foot marquee: guarantee seamless infinite loop ── */
+  document.querySelectorAll('.foot-marquee-track').forEach((track) => {
+    track.style.animationPlayState = 'running';
   });
 
   /* ── 14. Case Studies — Card Stack Animation ── */
@@ -482,16 +516,130 @@ export function initMainPage(reducedMotion, smoother) {
     gsap.fromTo(fctaVideo, { yPercent: 0 }, { yPercent: -16, ease: 'none', scrollTrigger: { trigger: '.fcta', start: 'top bottom', end: 'bottom top', scrub: true } });
   }
 
-  /* ── 16. Newsletter form ── */
-  const engageForm = document.querySelector('.engage-form');
-  if (engageForm) {
-    engageForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const btn = engageForm.querySelector('.engage-btn');
-      btn.innerHTML = 'Subscribed';
-      btn.disabled = true;
+  /* ── 16. pxl-footer scroll animations + marquee (from footer.html script block) ── */
+  (function () {
+    var DEFAULT_SPACE = 180;
+
+    function getCustomSpace(el) {
+      var v = parseInt(el.dataset.customSpace, 10);
+      return isNaN(v) ? DEFAULT_SPACE : v;
+    }
+
+    function getCustomSpaceXY(el) {
+      var x = parseInt(el.dataset.customSpace, 10);
+      var y = parseInt(el.dataset.customSpaceY, 10);
+      x = isNaN(x) ? DEFAULT_SPACE : x;
+      y = isNaN(y) ? x : y;
+      return { x: x, y: y };
+    }
+
+    if (!reducedMotion) {
+      // .pxl-scroll-left-r
+      document.querySelectorAll('.pxl-scroll-left-r').forEach(function (item) {
+        var space = getCustomSpace(item);
+        gsap.fromTo(item, { x: -Math.abs(space) }, {
+          x: 0, ease: 'none',
+          scrollTrigger: { trigger: item, start: 'top bottom', end: 'top center', scrub: 1 },
+        });
+      });
+
+      // .pxl-scroll-right-l
+      document.querySelectorAll('.pxl-scroll-right-l').forEach(function (item) {
+        var space = getCustomSpace(item);
+        gsap.fromTo(item, { x: Math.abs(space) }, {
+          x: 0, ease: 'none',
+          scrollTrigger: { trigger: item, start: 'top bottom', end: 'top center', scrub: 1 },
+        });
+      });
+
+      // .pxl-scroll-up-down
+      document.querySelectorAll('.pxl-scroll-up-down').forEach(function (item) {
+        var space = getCustomSpace(item);
+        gsap.fromTo(item, { y: space }, {
+          y: 0, ease: 'none',
+          scrollTrigger: { trigger: item, start: 'top bottom', end: 'top center+=' + Math.abs(space), scrub: 1 },
+        });
+      });
+
+      // .pxl-scroll-xy
+      document.querySelectorAll('.pxl-scroll-xy').forEach(function (item) {
+        var xy = getCustomSpaceXY(item);
+        gsap.fromTo(item, { x: xy.x, y: xy.y }, {
+          x: 0, y: 0, ease: 'none',
+          scrollTrigger: { trigger: item, start: 'top bottom', end: 'top center', scrub: 1 },
+        });
+      });
+    }
+
+    // logo marquee — text_horizontalLoop (from footer.html)
+    var marqueeItems = document.querySelectorAll('.pxl-item--marquee');
+    if (marqueeItems.length) {
+      var boxes = gsap.utils.toArray(marqueeItems);
+      var speed = parseFloat(marqueeItems[0].getAttribute('data-speed')) || 1;
+      var isReversed = marqueeItems[0].getAttribute('data-slip-type') === 'right';
+
+      function text_horizontalLoop(items, config) {
+        items = gsap.utils.toArray(items);
+        config = config || {};
+        var tl = gsap.timeline({
+          repeat: config.repeat, paused: config.paused,
+          defaults: { ease: 'none' },
+          onReverseComplete: function () { tl.totalTime(tl.rawTime() + tl.duration() * 100); },
+        });
+        var length = items.length,
+          startX = items[0].offsetLeft,
+          times = [], widths = [], xPercents = [],
+          pixelsPerSecond = (config.speed || 1) * 100,
+          snap = config.snap === false ? function (v) { return v; } : gsap.utils.snap(config.snap || 1),
+          totalWidth, curX, distanceToStart, distanceToLoop, item, i;
+
+        gsap.set(items, {
+          xPercent: function (i, el) {
+            var w = (widths[i] = parseFloat(gsap.getProperty(el, 'width', 'px')));
+            xPercents[i] = snap(parseFloat(gsap.getProperty(el, 'x', 'px')) / w * 100 + gsap.getProperty(el, 'xPercent'));
+            return xPercents[i];
+          },
+        });
+        gsap.set(items, { x: 0 });
+        totalWidth = items[length - 1].offsetLeft + xPercents[length - 1] / 100 * widths[length - 1] - startX
+          + items[length - 1].offsetWidth * gsap.getProperty(items[length - 1], 'scaleX')
+          + (parseFloat(config.paddingRight) || 0);
+
+        for (i = 0; i < length; i++) {
+          item = items[i];
+          curX = xPercents[i] / 100 * widths[i];
+          distanceToStart = item.offsetLeft + curX - startX;
+          distanceToLoop = distanceToStart + widths[i] * gsap.getProperty(item, 'scaleX');
+          tl.to(item, { xPercent: snap((curX - distanceToLoop) / widths[i] * 100), duration: distanceToLoop / pixelsPerSecond }, 0)
+            .fromTo(item,
+              { xPercent: snap((curX - distanceToLoop + totalWidth) / widths[i] * 100) },
+              { xPercent: xPercents[i], duration: (curX - distanceToLoop + totalWidth - curX) / pixelsPerSecond, immediateRender: false },
+              distanceToLoop / pixelsPerSecond)
+            .add('label' + i, distanceToStart / pixelsPerSecond);
+          times[i] = distanceToStart / pixelsPerSecond;
+        }
+        tl.progress(1, true).progress(0, true);
+        if (config.reversed) { tl.vars.onReverseComplete(); tl.reverse(); }
+        return tl;
+      }
+
+      text_horizontalLoop(boxes, { paused: false, repeat: -1, speed: speed, reversed: isReversed });
+    }
+
+    // scroll-to-top
+    document.querySelectorAll('.pxl-scroll-top2').forEach(function (btn) {
+      btn.addEventListener('click', function (e) {
+        e.preventDefault();
+        if (smoother) {
+          smoother.scrollTo(0, true);
+        } else {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      });
     });
-  }
+
+    ScrollTrigger.refresh();
+  })();
 
   /* ── 17. Service Panel Pinning ── */
   if (!reducedMotion) {

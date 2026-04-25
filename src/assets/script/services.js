@@ -50,8 +50,8 @@ export function initServicesPage(reducedMotion, smoother) {
   if (serviceContainer) {
     serviceContainer.innerHTML = servicesData
       .map(
-        (service) => `
-      <div class="tp-service-item tp-service-panel">
+        (service, index) => `
+      <div class="tp-service-item tp-service-panel${index % 2 === 0 ? ' svc-odd' : ' svc-even'}">
         <div class="flex flex-wrap mx-[-15px]">
           <div class="w-full md:w-1/12 xl:w-1/6 2xl:w-1/4 px-[15px]">
             <div class="tp-service-number">

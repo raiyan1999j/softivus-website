@@ -36,7 +36,7 @@ export const workData = [
     link: '#contact',
     btnText: 'See Full Case Study',
     colorClass: 'work-section-card--purple',
-    image: '',
+    image: 'assets/img/work/work-1.png',
   },
   {
     tag: 'Healthcare &middot; Enterprise',
@@ -51,7 +51,7 @@ export const workData = [
     link: '#contact',
     btnText: 'Explore the Platform',
     colorClass: 'work-section-card--orange',
-    image: '',
+    image: 'assets/img/work/work-2.png',
   },
   {
     tag: 'E-Commerce &middot; Headless',
@@ -66,7 +66,7 @@ export const workData = [
     link: '#contact',
     btnText: 'View the Results',
     colorClass: 'work-section-card--coral',
-    image: '',
+    image: 'assets/img/work/work-3.png',
   },
   {
     tag: 'Mobile App &middot; iOS & Android',
@@ -81,7 +81,7 @@ export const workData = [
     link: '#contact',
     btnText: 'Download Study',
     colorClass: 'work-section-card--green',
-    image: '',
+    image: 'assets/img/work/work-4.png',
   },
 ];
 

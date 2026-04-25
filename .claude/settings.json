@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm start:*)",
+      "Bash(perl -ne 'while \\(/\\(@media\\\\\\(max-width:1199px\\\\\\)[^}]*\\\\}[^}]*\\\\}[^}]*\\\\}[^}]*\\\\}[^}]*\\\\}[^}]*\\\\}[^}]*\\\\}[^}]*\\\\}[^}]*\\\\}[^}]*\\\\}[^}]*\\\\}\\)/g\\) { print $1 . \"\\\\n\" }')",
+      "Bash(start \"\" \"footer.html\")",
+      "Bash(sed -i '1s/^  <style>//' src/assets/css/footer-extracted.css)",
+      "Bash(sed -i '$s/  <\\\\/style>//' src/assets/css/footer-extracted.css)",
+      "Bash(python -c ':*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5001/)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5001/assets/css/footer-extracted.css)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5000/)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://demo.7iquid.com/finone/wp-content/uploads/2026/01/img2-footer.webp\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code} %{size_download}\" \"https://demo.7iquid.com/finone/wp-content/uploads/2026/01/img2-footer.webp\")",
+      "Bash(curl -s -o \"C:/tmp/phone-mockup.webp\" \"https://demo.7iquid.com/finone/wp-content/uploads/2026/01/img2-footer.webp\")",
+      "Bash(curl -s -o \"C:/tmp/phone-landscape.webp\" \"https://demo.7iquid.com/finone/wp-content/uploads/2026/01/img2-footer-340x710.webp\")",
+      "Bash(curl -s http://localhost:5000)",
+      "Bash(curl -s http://localhost:5000/assets/css/index.css)",
+      "Bash(curl -s http://localhost:5000/)",
+      "Bash(curl -s \"http://localhost:5000/\")",
+      "Bash(curl -s \"http://localhost:5000/assets/css/index.css\")",
+      "Bash(grep -o \"d59a88e.\\\\{0,200\\\\}\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"http://localhost:5000/assets/css/mainpage.css\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"http://localhost:5000/assets/css/footer-extracted.css\")",
+      "Bash(curl -s \"http://localhost:5001/assets/css/index.css\")",
+      "Bash(grep -o \"b0e88cb.\\\\{0,500\\\\}\" d:/project/softivus/softivus/footer.html)",
+      "Bash(curl -s -o \"C:/tmp/img1-footer.webp\" \"https://demo.7iquid.com/finone/wp-content/uploads/2026/01/img1-footer.webp\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"http://localhost:5001/assets/css/footer-extracted.css\")",
+      "Bash(curl -s \"http://localhost:5001/\")"
+    ]
+  }
+}
