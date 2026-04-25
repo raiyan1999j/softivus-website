@@ -1,6 +1,6 @@
 /* AI Hero Area Styles */
 .ai-hero-area {
-  background-color: #08041d;
+  background-color: var(--bg);
   overflow: hidden;
   height: 100vh;
   min-height: 800px;
@@ -29,7 +29,7 @@
   border-radius: 28px;
   display: inline-block;
   text-transform: uppercase;
-  color: #fff;
+  color: var(--text);
   backdrop-filter: blur(10px);
   background: rgba(255, 255, 255, 0.08);
 }
@@ -40,7 +40,7 @@
   line-height: 0.88;
   margin-bottom: 50px;
   letter-spacing: -0.04em;
-  color: #fff;
+  color: var(--text);
 }
 
 /* Utilities used in the template */
@@ -192,8 +192,8 @@
   padding: 22px 30px;
   padding-top: 25px;
   letter-spacing: -0.01em;
-  color: #fff;
-  background: linear-gradient(230deg, #FF994B 6.7%, #D34BE9 48.83%, #3188FF 90.96%);
+  color: var(--color-secondary);
+  background: var(--color-primary);
   text-decoration: none;
 }
 
@@ -255,7 +255,7 @@
   display: flex !important;
   align-items: center;
   justify-content: center;
-  background-color: #201C35;
+  background-color: var(--bg-2);
 }
 
 /* Brand Marquee Styles */
@@ -320,7 +320,7 @@
   font-weight: 500;
   font-size: 24px;
   line-height: 1;
-  color: var(--teal, #00FFC8);
+  color: var(--color-primary);
   font-family: var(--font-heading);
 }
 
@@ -354,7 +354,7 @@
   /* Vertical strip style from screenshot */
   transform: translateX(-50%);
   opacity: 0.35;
-  background-image: radial-gradient(var(--teal, #00FFC8) 1.2px, transparent 0);
+  background-image: radial-gradient(var(--color-primary) 1.2px, transparent 0);
   background-size: 12px 12px;
   mask-image: linear-gradient(to bottom, transparent, black 15%, black 85%, transparent);
   -webkit-mask-image: linear-gradient(to bottom, transparent, black 15%, black 85%, transparent);
@@ -430,7 +430,7 @@
 }
 
 .crp-project-category a:hover {
-  background-color: #e9edd5;
+  background-color: rgba(var(--teal-rgb), 0.15);
 }
 
 .crp-project-right {
@@ -534,11 +534,11 @@ only screen and (min-width: 768px) and (max-width: 991px),
   font-size: 28px;
   font-weight: 500;
   line-height: 1.35;
-  color: #e6f1ff;
+  color: var(--text);
 }
 
 .sw-award-title span {
-  color: #00FFC8;
+  color: var(--color-primary);
 }
 
 .sw-award-body {
@@ -613,7 +613,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
   bottom: 0;
   left: 0;
   border-radius: 5px;
-  background-color: #00FFC8;
+  background-color: var(--color-primary);
   transform: rotate(-55deg) translate(-100%, 150%);
   transition: all 0.5s;
   z-index: 1;
@@ -734,7 +734,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
   line-height: 1.3;
   font-weight: 500;
   transition: all 0.3s;
-  color: #e6f1ff;
+  color: var(--text);
   max-width: 100%;
 }
 
@@ -749,7 +749,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
 .sw-award-item.active .sw-award-num,
 .sw-award-item:hover .sw-award-name,
 .sw-award-item.active .sw-award-name {
-  color: #00FFC8;
+  color: var(--color-primary);
 }
 
 .sw-award-item:hover .sw-award-date,
@@ -795,7 +795,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
   height: 340px;
   width: 945px;
   z-index: -1;
-  background-color: #FFFBF6;
+  background-color: var(--bg-3);
   border-radius: 10px 0px 0px 10px;
 }
 
@@ -817,7 +817,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
   /* Extra bold */
   line-height: 1;
   letter-spacing: -0.04em;
-  color: #fff;
+  color: var(--text);
   text-transform: uppercase;
   font-family: var(--font-heading);
 
@@ -853,7 +853,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
   font-weight: 700;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: #fff;
+  color: var(--color-primary);
   padding: 18px 42px;
   border: 1px solid rgba(255, 255, 255, 0.15);
   border-radius: 50px;
@@ -862,9 +862,9 @@ only screen and (min-width: 768px) and (max-width: 991px),
 }
 
 .sw-choose-btn:hover {
-  background: #fff;
-  color: #08041D;
-  border-color: #fff;
+  background: var(--color-primary);
+  color: var(--color-secondary);
+  border-color: var(--color-primary);
 }
 
 .sw-choose-list ul {
@@ -879,7 +879,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
 .sw-choose-list li {
   font-size: 18px;
   font-weight: 700;
-  color: #fff;
+  color: var(--text);
 }
 
 .sw-choose-desc p {

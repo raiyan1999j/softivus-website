@@ -1,6 +1,6 @@
 /* ── New Contact Styles ── */
 .bg-dark-grid {
-    background-color: #0b0b0c;
+    background-color: var(--bg);
     background-image:
         linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
         linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
@@ -12,14 +12,14 @@
 .contact-subtitle-box .subtitle-dot {
     width: 8px;
     height: 8px;
-    background-color: #ff5722;
+    background-color: var(--color-primary);
     border-radius: 50%;
     margin-right: 12px;
     display: inline-block;
 }
 
 .contact-subtitle-box .tp-section-subtitle {
-    color: #fff;
+    color: var(--text);
     font-size: 14px;
     font-weight: 600;
     letter-spacing: 1px;
@@ -36,7 +36,7 @@
     font-size: 84px;
     font-weight: 800;
     line-height: 0.95;
-    color: #fff !important;
+    color: var(--text) !important;
     letter-spacing: -2px;
 }
 
@@ -193,7 +193,7 @@
     right: 100%;
     width: 80px;
     height: 1px;
-    background-color: #ff5722;
+    background-color: var(--color-primary);
     display: inline-block;
 }
 
@@ -211,16 +211,16 @@
     border-radius: 50%;
     display: inline-block;
     transform: translateY(-7px);
-    background-color: #ff5722;
+    background-color: var(--color-primary);
 }
 
 /* ── ar-about-funfact-color overrides the line color ── */
 .ar-about-funfact-color .crp-hero-funfact-line {
-    background-color: #ff5722;
+    background-color: var(--color-primary);
 }
 
 .ar-about-funfact-color .crp-hero-funfact-line::before {
-    background-color: #ff5722;
+    background-color: var(--color-primary);
 }
 
 /* ── tp-contact-main-ptb / tp-contact-main-bottom (from agntix L34527) ── */
@@ -304,7 +304,7 @@
     font-size: 14px;
     font-weight: 700;
     text-transform: uppercase;
-    color: #fff;
+    color: var(--text);
     letter-spacing: 0.1em;
     position: relative;
     padding-left: 15px;
@@ -320,7 +320,7 @@
     transform: translateY(-50%);
     width: 8px;
     height: 8px;
-    background-color: #ff4e00;
+    background-color: var(--color-primary);
     border-radius: 50%;
 }
 
@@ -328,7 +328,7 @@
     font-size: 72px;
     font-weight: 800;
     line-height: 0.95;
-    color: #fff;
+    color: var(--text);
     letter-spacing: -1.5px;
     margin-bottom: 0;
 }
@@ -469,7 +469,7 @@
     backdrop-filter: blur(7px);
     transform: translate(-20%, -20%);
     background: rgba(255, 255, 255, 0.04);
-    border: 1px solid var(--tp-common-white);
+    border: 1px solid rgba(var(--white-rgb), 0.2);
     animation: animate-pulse 3s linear infinite;
     box-shadow: 0px 20px 50px 0px rgba(17, 16, 19, 0.14);
 }
@@ -484,7 +484,7 @@
     text-align: center;
     border-radius: 50%;
 
-    background-color: var(--tp-common-red-3);
+    background-color: var(--color-primary);
 }
 
 .tp-contact-map-icon-box {
@@ -499,7 +499,7 @@
 .tp-contact-form-ptb {
     padding-top: 140px;
     padding-bottom: 140px;
-    background-color: #0b0b0c;
+    background-color: var(--bg);
 }
 
 @media (max-width: 991px) {
@@ -512,7 +512,7 @@
 .tp-contact-form-input label {
     font-size: 16px;
     font-weight: 800;
-    color: #fff;
+    color: var(--text);
     line-height: 1;
     margin-bottom: 15px;
     display: block;
@@ -521,17 +521,17 @@
 .tp-contact-form-input input,
 .tp-contact-form-input textarea {
     border-radius: 8px;
-    background: #111111;
+    background: var(--bg-2);
     border: 1px solid rgba(255, 255, 255, 0.05);
-    color: #fff;
+    color: var(--text);
     padding: 18px 25px;
     width: 100%;
 }
 
 .tp-contact-form-input input:focus,
 .tp-contact-form-input textarea:focus {
-    background: #1c1c1c;
-    border-color: #ff4e00;
+    background: var(--bg-3);
+    border-color: var(--color-primary);
     outline: none;
 }
 
@@ -547,15 +547,15 @@
     border-radius: 100px;
     padding: 26px 54px;
     letter-spacing: -0.18px;
-    color: #fff;
-    background-color: #ff4e00;
+    color: var(--color-secondary);
+    background-color: var(--color-accent);
     border: none;
     transition: all 0.3s ease;
     width: 100%;
 }
 
 .tp-contact-form-btn button:hover {
-    background-color: #e64a19;
+    background-color: color-mix(in srgb, var(--color-accent) 85%, #000);
     transform: translateY(-2px);
 }
 
@@ -603,14 +603,14 @@
     margin-right: 10px;
     display: inline-block;
     transition: all 0.3s ease;
-    color: var(--tp-common-white);
+    color: var(--text);
     border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .tp-contact-category-btn:hover,
 .tp-contact-category-btn.active {
-    background-color: #FFF669;
-    color: var(--tp-common-black-7);
+    background-color: var(--color-accent);
+    color: var(--color-secondary);
 }
 
 /* ── Map Icon Ripple Feature ── */
@@ -627,13 +627,13 @@
     position: relative;
     width: 65px;
     height: 65px;
-    background-color: #ff5722;
+    background-color: var(--color-primary);
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
 
-    box-shadow: 0 10px 30px rgba(255, 87, 34, 0.4);
+    box-shadow: 0 10px 30px rgba(var(--teal-rgb), 0.35);
 }
 
 
@@ -770,7 +770,7 @@ only screen and (min-width: 768px) and (max-width: 991px) {
     font-weight: 500;
     line-height: 1;
     letter-spacing: -0.8px;
-    color: var(--tp-common-white);
+    color: var(--text);
     margin-bottom: 160px;
 }
 
@@ -819,7 +819,7 @@ only screen and (min-width: 768px) and (max-width: 991px) {
     font-size: 20px;
     font-weight: 600;
     line-height: 1;
-    color: var(--tp-common-white);
+    color: var(--text);
     display: block;
     margin-bottom: 15px;
 }
@@ -838,14 +838,14 @@ only screen and (min-width: 768px) and (max-width: 991px) {
 }
 
 .tp-contact-location-loc a:hover {
-    color: var(--tp-common-white);
+    color: var(--text);
 }
 
 .tp-contact-location-map a {
     font-size: 20px;
     font-weight: 500;
     line-height: 1;
-    color: var(--tp-common-white);
+    color: var(--text);
     position: relative;
 }
 
@@ -873,7 +873,7 @@ only screen and (min-width: 768px) and (max-width: 991px) {
     height: 1px;
     width: 0;
     content: '';
-    background: var(--tp-common-white);
+    background: var(--text);
     transition: .4s;
 }
 
@@ -906,7 +906,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
     font-size: 20px;
     font-weight: 500;
     line-height: 1;
-    color: var(--tp-common-white);
+    color: var(--text);
     margin-bottom: 40px;
     position: relative;
     display: inline-block;
@@ -941,7 +941,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
     height: 1px;
     width: 0;
     content: '';
-    background: var(--tp-common-white);
+    background: var(--text);
     transition: .4s;
 }
 
@@ -963,7 +963,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
 }
 
 .tp-contact-us-text a:hover p {
-    color: var(--tp-common-white);
+    color: var(--text);
 }
 
 .tp-contact-us-form-ptb {}
@@ -1019,7 +1019,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
     font-weight: 600;
     letter-spacing: -0.6px;
     text-transform: uppercase;
-    color: var(--tp-common-white);
+    color: var(--text);
 }
 
 @media only screen and (min-width: 768px) and (max-width: 991px),
@@ -1059,20 +1059,20 @@ only screen and (min-width: 768px) and (max-width: 991px) {
 }
 
 .tp-contact-us-wrap .tp-contact-form-input label {
-    color: var(--tp-common-white);
+    color: var(--text);
 }
 
 .tp-contact-us-wrap .tp-contact-form-input input,
 .tp-contact-us-wrap .tp-contact-form-input textarea {
     background: #302F32;
     border-color: #302F32;
-    color: var(--tp-common-white);
+    color: var(--text);
 }
 
 .tp-contact-us-wrap .tp-contact-form-input input:focus,
 .tp-contact-us-wrap .tp-contact-form-input textarea:focus {
     background-color: #1B1B1D;
-    border-color: var(--tp-common-red-3);
+    border-color: var(--color-primary);
 }
 
 .tp-contact-us-thumb {
@@ -1134,7 +1134,7 @@ only screen and (min-width: 768px) and (max-width: 991px) {
 }
 
 .tp-contact-us-info-details a:hover {
-    color: var(--tp-common-white);
+    color: var(--text);
 }
 
 .tp-contact-us-bottom {
@@ -1148,13 +1148,13 @@ only screen and (min-width: 768px) and (max-width: 991px) {
     border-radius: 30px;
     display: inline-block;
     text-transform: capitalize;
-    color: var(--tp-common-white);
+    color: var(--text);
     background-color: transparent;
     border: 1px solid rgba(255, 255, 255, 0.10);
 }
 
 .tp-contact-us-btn .tp-btn-yellow-green.active {
-    background-color: var(--tp-common-red-3);
+    background-color: var(--color-primary);
 }
 
 /* cn-contactform */
@@ -1180,7 +1180,7 @@ only screen and (min-width: 768px) and (max-width: 991px) {
     margin: 0 auto;
     display: inline-block;
     letter-spacing: -0.88px;
-    color: var(--tp-common-white);
+    color: var(--text);
 }
 
 @media (max-width: 767px) {
@@ -1262,7 +1262,7 @@ only screen and (min-width: 768px) and (max-width: 991px) {
     width: 8px;
     height: 8px;
     border-radius: 8px;
-    background-color: #FFF669;
+    background-color: var(--color-accent);
 }
 
 .pp-service-details-title {
@@ -1331,30 +1331,30 @@ only screen and (min-width: 768px) and (max-width: 991px) {
     font-weight: 500;
     margin-bottom: 15px;
     letter-spacing: -0.46px;
-    color: var(--tp-common-white);
+    color: var(--text);
     font-family: var(--font-heading);
 }
 
 .tp-contact-me-interest-form-wrap .tp-contact-form-input label {
-    color: var(--tp-common-white);
+    color: var(--text);
 }
 
 .tp-contact-me-interest-form-wrap .tp-contact-form-input input,
 .tp-contact-me-interest-form-wrap .tp-contact-form-input textarea {
     background: #1D1D1F;
     border-color: #1D1D1F;
-    color: var(--tp-common-white);
+    color: var(--text);
 }
 
 .tp-contact-me-interest-form-wrap .tp-contact-form-input input:focus,
 .tp-contact-me-interest-form-wrap .tp-contact-form-input textarea:focus {
-    border-color: #FFF669;
-    background-color: var(--tp-common-black-7);
+    border-color: var(--color-accent);
+    background-color: var(--color-secondary);
 }
 
 .tp-contact-me-interest-form-wrap .tp-contact-form-btn button {
-    background-color: #FFF669;
-    color: var(--tp-common-black-7);
+    background-color: var(--color-accent);
+    color: var(--color-secondary);
 }
 
 /* -- Map Icon Ripple Feature -- */
@@ -1371,9 +1371,9 @@ only screen and (min-width: 768px) and (max-width: 991px) {
     position: relative;
     width: 65px;
     height: 65px;
-    background-color: #ff5722;
+    background-color: var(--color-primary);
     border-radius: 50%;
-    box-shadow: 0 10px 30px rgba(255, 87, 34, 0.4);
+    box-shadow: 0 10px 30px rgba(var(--teal-rgb), 0.35);
 }
 
 
@@ -1425,9 +1425,9 @@ only screen and (min-width: 768px) and (max-width: 991px) {
     position: relative;
     width: 100%;
     height: 100%;
-    background: #ff5722;
+    background: var(--color-primary);
     border-radius: 50%;
-    box-shadow: 0 10px 30px rgba(255, 87, 34, 0.4);
+    box-shadow: 0 10px 30px rgba(var(--teal-rgb), 0.35);
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;

@@ -44,7 +44,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
 
 /* ── Hero Background ── */
 .crp-hero-bg {
-  background-color: #0B2120;
+  background-color: color-mix(in srgb, var(--color-primary) 8%, var(--bg));
   /* Dark green base to prevent black overlap */
   background-size: cover;
   background-repeat: no-repeat;
@@ -53,7 +53,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
 
 /* ── Hero Title (ab-fs-100 variant) ── */
 .crp-hero-title {
-  color: var(--tp-common-cream-3, #f5f2e9);
+  color: var(--text);
   font-family: var(--font-heading);
 }
 
@@ -208,7 +208,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
 .crp-hero-funfact-top-content h4 {
   font-weight: 600;
   font-size: 28px;
-  color: #17312f;
+  color: var(--color-secondary);
   margin-bottom: 7px;
   font-family: var(--font-heading);
 }
@@ -227,14 +227,14 @@ only screen and (min-width: 768px) and (max-width: 991px),
   font-size: 17px;
   line-height: 1.4;
   letter-spacing: -0.01em;
-  color: rgba(23, 49, 47, 0.8);
+  color: rgba(var(--white-rgb), 0.6);
 }
 
 /* ── Funfact items ── */
 .crp-hero-funfact-wrap .crp-hero-funfact-item:not(:last-child) {
   margin-bottom: 30px;
   padding-bottom: 30px;
-  border-bottom: 1px solid rgba(23, 49, 47, 0.1);
+  border-bottom: 1px solid rgba(var(--white-rgb), 0.1);
 }
 
 .crp-hero-funfact-item h1,
@@ -243,7 +243,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
 .crp-hero-funfact-item h4 {
   font-weight: 500;
   font-size: 70px;
-  color: #17312f;
+  color: var(--color-secondary);
   margin-bottom: 8px;
   line-height: 0.7;
   font-family: var(--font-heading);
@@ -270,7 +270,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
   line-height: 1.5;
   margin-bottom: 0;
   letter-spacing: -0.01em;
-  color: rgba(23, 49, 47, 0.8);
+  color: rgba(var(--white-rgb), 0.6);
 }
 
 /* ── Hero Statistics Connector ── */
@@ -281,7 +281,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
   height: 2px;
   width: 60px;
   display: inline-block;
-  background-color: #E9FF48;
+  background-color: var(--color-accent);
 }
 
 @media (max-width: 767px) {
@@ -297,7 +297,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
   border-radius: 50%;
   display: inline-block;
   transform: translateY(-8px);
-  background-color: #E9FF48;
+  background-color: var(--color-accent);
 }
 
 /* ── Funfact circle image ── */
@@ -326,7 +326,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
   width: 74px;
   height: 74px;
   display: block;
-  background: #E9FF48;
+  background: var(--color-accent);
   margin: 0 5px;
   border-radius: 50%;
 }
@@ -339,7 +339,7 @@ only screen and (min-width: 768px) and (max-width: 991px),
   width: 30px;
   height: 30px;
   border-radius: 50%;
-  background: #17312f;
+  background: var(--color-secondary);
   transform: translate(-50%, -50%);
 }
 
@@ -432,7 +432,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 
 /* ── Section styles ── */
 .crp-about-area {
-  background-color: #2a4c3a; /* Exact background from reference body/section */
+  background-color: color-mix(in srgb, var(--color-primary) 10%, var(--bg));
   position: relative;
 }
 
@@ -474,7 +474,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   font-size: 40px; /* Increased to match user's visual reference */
   line-height: .8; /* Tight stack as seen in image */
   display: inline-block;
-  color: #f5f2e9;
+  color: var(--text);
   text-transform: lowercase;
 }
 
@@ -486,7 +486,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 
 .tp-section-subtitle-teko i {
   font-style: normal;
-  color: #E9FF48;
+  color: var(--color-accent);
 }
 
 /* Experience counter badge wrapper */
@@ -494,7 +494,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   height: 250px;
   width: 250px;
   border-radius: 50%;
-  background-color: #FFEB53;
+  background-color: var(--color-accent);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -530,7 +530,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   font-weight: bold;
   font-size: 260px; /* Original agntix size restored for impact */
   line-height: 0.8;
-  color: #2A4C3A;
+  color: var(--color-secondary);
   display: block;
   letter-spacing: -0.05em;
   font-family: var(--font-heading);
@@ -558,7 +558,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   font-weight: 600;
   font-size: 28px;
   line-height: 1;
-  color: #17312f;
+  color: var(--color-secondary);
   font-style: normal;
   font-family: var(--font-heading);
   position: relative;
@@ -585,7 +585,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   font-size: 64px; /* Reduced from 72px */
   line-height: 0.95;
   letter-spacing: -0.01em;
-  color: #EBFFF4;
+  color: var(--text);
 }
 
 @media (max-width: 767px) {
@@ -596,7 +596,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 }
 
 .tp-section-title-teko span {
-  color: #E9FF48;
+  color: var(--color-accent);
 }
 
 .crp-about-bottom-wrap {
@@ -633,7 +633,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   font-weight: 500;
   font-size: 17px; /* Reduced from 18px */
   line-height: 1.56;
-  color: rgba(255, 255, 230, 0.8);
+  color: var(--color-neutral);
 }
 
 @media only screen and (min-width: 1200px) and (max-width: 1399px) {
@@ -655,7 +655,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 ═══════════════════════════════════════════════════════ */
 
 :root {
-  --tp-common-green-regular: #C1ED00;
+  --tp-common-green-regular: var(--color-accent);
   --tp-ff-grotesk: var(--font-body);
 }
 
@@ -670,10 +670,10 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   line-height: 1;
   display: inline-block;
   text-transform: uppercase;
-  color: var(--tp-common-black, #141414);
+  color: var(--text);
 }
 .tp-section-subtitle.subtitle-grey {
-  color: #999;
+  color: var(--color-neutral);
 }
 
 .tp-section-title-grotesk {
@@ -731,7 +731,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 
 .dgm-service-item:hover .dgm-service-link {
   transform: translateX(-30px);
-  color: #141414;
+  color: var(--color-secondary);
   background-color: var(--tp-common-green-regular);
 }
 
@@ -766,7 +766,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   line-height: 1;
   min-width: 100px;
   transition: 0.3s;
-  color: #fff;
+  color: var(--text);
   font-family: var(--tp-ff-grotesk);
 }
 
@@ -775,7 +775,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   font-size: 30px;
   line-height: 1.07;
   letter-spacing: -0.02em;
-  color: #fff;
+  color: var(--text);
   font-family: var(--tp-ff-grotesk);
 }
 
@@ -796,7 +796,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   border-radius: 50%;
   text-align: center;
   display: inline-block;
-  color: #fff;
+  color: var(--text);
   transition: 0.3s;
   border: 1px solid rgba(255, 255, 255, 0.2);
 }
@@ -846,7 +846,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   }
   .dgm-service-link {
     background-color: var(--tp-common-green-regular);
-    color: #141414;
+    color: var(--color-secondary);
     border-color: transparent;
   }
   .dgm-service-content-left {
@@ -889,14 +889,14 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 .studio-award-area {
   position: relative;
   z-index: 1;
-  background-color: #141414; /* Deep black for maximum text clarity */
+  background-color: var(--bg-2);
 }
 
 .studio-award-area .studio-award-content p {
   font-size: 52px;
   line-height: 0.95;
   text-transform: uppercase;
-  color: #ffffff !important;
+  color: var(--text) !important;
   font-family: var(--font-heading);
   font-weight: 700;
   letter-spacing: -0.01em;
@@ -926,7 +926,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   display: block;
   line-height: 1;
   text-transform: uppercase;
-  color: #ffffff !important;
+  color: var(--text) !important;
   font-family: var(--font-heading);
   font-weight: 700;
   margin-top: 5px; /* Added spacing */
@@ -958,7 +958,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   line-height: 0.85;
   font-family: var(--font-heading);
   font-weight: bold;
-  color: #ffffff !important;
+  color: var(--text) !important;
   text-transform: uppercase;
 }
 
@@ -971,7 +971,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 .tp-section-subtitle-clash {
   font-size: 60px;
   line-height: 0.9;
-  color: #ffffff !important;
+  color: var(--text) !important;
   font-family: var(--font-heading);
   font-weight: 700;
   text-transform: uppercase;
@@ -984,13 +984,13 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 }
 
 .color-red {
-  color: #FF4851 !important;
+  color: var(--color-primary) !important;
 }
 
 .studio-award-subtitle-box h3 i {
   display: block;
   margin-top: 10px;
-  color: #FF4851;
+  color: var(--color-primary);
 }
 
 @media (max-width: 767px) {
@@ -1020,7 +1020,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 .ar-funfact-bg {
   padding: 100px 0; /* More vertical breathing room */
   padding-bottom: 60px;
-  background-color: #141414;
+  background-color: var(--bg-2);
 }
 
 .ar-funfact-item {
@@ -1032,7 +1032,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   line-height: 0.8;
   font-size: 140px; /* Reduced to a more balanced size */
   letter-spacing: 0.05em;
-  color: #ffffff !important;
+  color: var(--color-primary) !important;
   font-family: var(--font-heading);
   font-weight: 700;
   margin-bottom: 20px;
@@ -1049,7 +1049,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   line-height: 1;
   letter-spacing: 1px;
   text-transform: uppercase;
-  color: #ffffff !important;
+  color: var(--text) !important;
   font-family: var(--font-heading);
 }
 
@@ -1210,10 +1210,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
    DGM ABOUT SECTION (Ported from agntix)
 ═══════════════════════════════════════════════════════ */
 
-:root {
-  --tp-common-black-9: #16302f;
-  --tp-common-yellow-green: #E9FF48;
-}
+/* --tp-common-black-9 and --tp-common-yellow-green removed — use --color-secondary and --color-accent */
 
 /* -- DGM About General -- */
 .dgm-about-area {
@@ -1226,7 +1223,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   bottom: 0;
   right: 0;
   max-width: 290px;
-  border: 10px solid #141414;
+  border: 10px solid var(--bg-2);
   box-shadow: 0 20px 30px 0 rgba(20, 20, 20, 0.12);
 }
 
@@ -1336,7 +1333,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   line-height: 1;
   margin-bottom: 0;
   letter-spacing: -0.04em;
-  color: #fff;
+  color: var(--text);
   font-family: var(--tp-ff-grotesk);
 }
 
@@ -1345,7 +1342,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   font-size: 15px;
   line-height: 1;
   letter-spacing: -0.03em;
-  color: rgba(255, 255, 255, 0.6);
+  color: var(--color-neutral);
 }
 
 .dgm-about-ratting {
@@ -1358,7 +1355,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   line-height: 1;
   margin-bottom: 7px;
   letter-spacing: -0.02em;
-  color: #fff;
+  color: var(--text);
 }
 
 .dgm-about-ratting-icon span {
@@ -1367,8 +1364,8 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   line-height: 22px;
   text-align: center;
   display: inline-block;
-  color: #fff;
-  background-color: #000;
+  color: var(--color-secondary);
+  background-color: var(--color-primary);
 }
 
 /* -- DGM About Right Column -- */
@@ -1384,7 +1381,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 
 /* -- Section Subtitle -- */
 .tp-section-subtitle.subtitle-black {
-  color: #fff;
+  color: var(--text);
 }
 
 /* -- Section Title -- */
@@ -1405,8 +1402,8 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   display: inline-block;
   letter-spacing: -0.01em;
   text-transform: uppercase;
-  color: var(--tp-common-black-9);
-  background-color: var(--tp-common-yellow-green);
+  color: var(--color-secondary);
+  background-color: var(--color-accent);
   transition: 0.3s;
 }
 
@@ -1438,7 +1435,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   padding: 18px 24px;
   letter-spacing: -0.01em;
   text-transform: capitalize;
-  color: var(--tp-common-black, #141414);
+  color: var(--color-secondary);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1483,7 +1480,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 }
 
 .tp-btn-yellow-green:hover {
-  color: var(--tp-common-black, #141414);
+  color: var(--color-secondary);
 }
 
 .tp-btn-yellow-green.green-solid.btn-60:hover i svg:first-child {
@@ -1505,7 +1502,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   font-size: 30px;
   line-height: 1;
   letter-spacing: -0.04em;
-  color: #fff;
+  color: var(--text);
   font-family: var(--tp-ff-grotesk);
 }
 
@@ -1515,7 +1512,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   line-height: 1;
   margin-bottom: 15px;
   letter-spacing: -0.02em;
-  color: #fff;
+  color: var(--text);
   font-family: var(--tp-ff-grotesk);
 }
 
@@ -1523,7 +1520,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   font-weight: 400;
   font-size: 15px;
   line-height: 1.6;
-  color: rgba(255, 255, 255, 0.6);
+  color: var(--color-neutral);
   margin-bottom: 0;
 }
 
@@ -1535,7 +1532,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
   left: -30px;
   z-index: -1;
   color: transparent;
-  -webkit-text-stroke: 1px rgba(193, 237, 0, 0.6);
+  -webkit-text-stroke: 1px rgba(var(--lime-rgb), 0.5);
 }
 
 @media (max-width: 767px) {
@@ -1612,7 +1609,7 @@ only screen and (min-width: 1400px) and (max-width: 1599px) {
 
 /* Section Utility */
 .section-dark-bg {
-  background-color: #141414;
+  background-color: var(--bg-2);
 }
 
 .section-spacing-120 {

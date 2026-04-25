@@ -1,11 +1,10 @@
 /* ========== Case Study Card Stack (v4) ============ */
 
 :root {
-    --work-section-purple: #B1A2FF;
-    --work-section-orange: #FFAC7D;
-    --work-section-coral: #FF5E5E;
-    /* More distinct from orange */
-    --work-section-green: #A4B272;
+    --work-section-purple: var(--color-primary);
+    --work-section-orange: var(--color-accent);
+    --work-section-coral:  var(--color-neutral);
+    --work-section-green:  var(--color-primary);
 }
 
 .work-section-pin-wrap {
@@ -66,28 +65,28 @@
 .work-section-card[data-index="0"] {
     z-index: 40;
     transform: translateY(0) scale(1);
-    background-color: var(--work-section-purple);
+    background-color: color-mix(in srgb, var(--color-primary) 90%, #000);
     box-shadow: 0 40px 80px rgba(0, 0, 0, 0.15);
 }
 
 .work-section-card[data-index="1"] {
     z-index: 30;
     transform: translateY(40px) scale(0.97);
-    background-color: var(--work-section-orange);
+    background-color: color-mix(in srgb, var(--color-accent) 85%, #000);
     box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12);
 }
 
 .work-section-card[data-index="2"] {
     z-index: 20;
     transform: translateY(80px) scale(0.94);
-    background-color: var(--work-section-coral);
+    background-color: color-mix(in srgb, var(--color-neutral) 70%, #000);
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
 }
 
 .work-section-card[data-index="3"] {
     z-index: 10;
     transform: translateY(120px) scale(0.91);
-    background-color: var(--work-section-green);
+    background-color: color-mix(in srgb, var(--color-primary) 55%, #000);
 }
 
 /* Content visibility adjustments */
@@ -110,22 +109,22 @@
 }
 
 .work-section-card--orange {
-    background: linear-gradient(90deg, #FFAC7D 50%, #E69566 50%);
+    background-color: color-mix(in srgb, var(--color-accent) 85%, #000);
     padding-right: 0;
 }
 
 .work-section-card--coral {
-    background: linear-gradient(90deg, #FF5E5E 50%, #E64C4C 50%);
+    background-color: color-mix(in srgb, var(--color-neutral) 70%, #000);
     padding-right: 0;
 }
 
 .work-section-card--green {
-    background: linear-gradient(90deg, #A4B272 50%, #8C995C 50%);
+    background-color: color-mix(in srgb, var(--color-primary) 55%, #000);
     padding-right: 0;
 }
 
 .work-section-card--purple {
-    background: linear-gradient(90deg, #A895FF 50%, #8E78FF 50%);
+    background-color: color-mix(in srgb, var(--color-primary) 90%, #000);
     padding-right: 0;
 }
 
@@ -136,10 +135,6 @@
     .work-section-card--purple {
         border: none !important;
     }
-    .work-section-card--orange { background: linear-gradient(180deg, #FFAC7D 70%, #E69566 30%); }
-    .work-section-card--coral { background: linear-gradient(180deg, #FF5E5E 70%, #E64C4C 30%); }
-    .work-section-card--green { background: linear-gradient(180deg, #A4B272 70%, #8C995C 30%); }
-    .work-section-card--purple { background: linear-gradient(180deg, #A895FF 70%, #8E78FF 30%); }
 }
 
 .work-section-card--purple .work-section-title {

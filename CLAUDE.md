@@ -24,13 +24,13 @@ npm start
 npm run dev
 
 # Build for production
-npm build
+npm run build
 
 # Format code with Prettier
 npm run format
 ```
 
-The dev server runs on **port 5000** with hot module reloading enabled.
+The dev server runs on **port 5001** with hot module reloading enabled.
 
 ## Project Architecture
 
@@ -42,6 +42,9 @@ The dev server runs on **port 5000** with hot module reloading enabled.
     - **`script/`** — JavaScript files
       - **`index.js`** — Main entry point; registers GSAP plugins, initializes global components (cursor, nav, HUD clock), handles page routing to page-specific modules
       - **`mainpage.js`, `about.js`, `services.js`, etc.** — Page-specific initialization functions exported as `initXxxPage(reducedMotion, smoother)`
+      - **`additional.js`** — Shared data and utilities: exports `workData`, `industryData` arrays and helpers (`renderWorkCards`, `initAboutStats`, `renderIndustries`) used across multiple pages
+      - **`suppress-errors.js`** — Suppresses ResizeObserver console noise from GSAP/Webpack dev server
+      - **`hover-effect.umd.js`**, **`purecounter.js`** — Bundled third-party libraries
       - **`three.js`** — Large library for 3D graphics
     - **`css/`** — Stylesheets (one per page + index.css for global styles)
     - **`fonts/`** — Custom fonts (MangoGrotesque variants)
@@ -121,10 +124,11 @@ Element with ID `coordTL` displays system time in format `SYS://SOFTIVUS.ENG.V8 
 
 ## Code Style
 
-- Formatted with **Prettier** (config: `.prettierrc`)
+- Formatted with **Prettier** (config: `.prettierrc` — 420 char print width, single quotes, semicolons, 2-space indent, trailing commas)
 - CSS uses **Tailwind utilities** first, custom styles only when necessary
 - JavaScript uses **ES6 modules** (`import`/`export`)
 - Each page-specific module should be independent; avoid global state where possible
+- Details and AllWork page initializations are wrapped in try-catch in `index.js` to handle async/dynamic data loading errors
 
 ## Environment & Deployment
 

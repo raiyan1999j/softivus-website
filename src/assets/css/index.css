@@ -135,6 +135,12 @@
 
   /* ── Legacy Palette enabling ── */
   --color-rose-500: #f43f5e;
+
+  /* ── Semantic Role Colors ── */
+  --color-primary:   #00FFC8;  /* teal  — brand highlights, headings, SVG nodes */
+  --color-secondary: #010108;  /* bg    — page & section backgrounds */
+  --color-accent:    #AEE90D;  /* lime  — CTA buttons, social icons, hover states */
+  --color-neutral:   #8892B0;  /* steel — body copy, subtitles, muted labels */
 }
 
 /* ═══ typography ═══ */
