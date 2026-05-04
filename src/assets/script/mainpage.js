@@ -168,7 +168,7 @@ export function initMainPage(reducedMotion, smoother) {
       heroTL.fromTo('.hero-title > span', { opacity: 0, y: 40, filter: 'blur(4px)' }, { opacity: 1, y: 0, filter: 'blur(0px)', duration: 0.5, stagger: 0.08, ease: 'power3.out' }, 0.6);
       heroTL.fromTo('.hero-sub', { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5, ease: 'power2.out' }, 1.0);
       heroTL.set('.hero-btn', { opacity: 1 }, 1.2);
-      heroTL.fromTo('.hero-btn .hb', { opacity: 0, y: 20, x: -10 }, { opacity: 1, y: 0, x: 0, duration: 0.4, stagger: 0.12, ease: 'power3.out' }, 1.2);
+      heroTL.fromTo('.hero-btn .animated-border-box', { opacity: 0, y: 20, x: -10 }, { opacity: 1, y: 0, x: 0, duration: 0.4, stagger: 0.12, ease: 'power3.out' }, 1.2);
       heroTL.fromTo('.hero-trust', { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.4, ease: 'power2.out' }, 1.5);
       heroTL.fromTo('.scroll-cue', { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.4, ease: 'power2.out' }, 2.0);
       heroTL.fromTo('.video-widget', { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: 'back.out(1.2)' }, 2.0);

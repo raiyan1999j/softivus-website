@@ -63,17 +63,7 @@ export function initServicesPage(reducedMotion, smoother) {
               <h3 class="tp-section-title"><a class="tp_text_invert" href="${service.href}">${service.title}</a></h3>
               <p>${service.description}</p>
               <div class="tp-service-btn">
-                <a href="${service.href}" class="tp-btn-black btn-red-bg">
-                  <span class="tp-btn-black-filter-blur"></span>
-                  <span class="tp-btn-black-filter inline-flex items-center tp-service-btn-filter">
-                    <span class="tp-btn-black-text">See Our Services</span>
-                    <span class="tp-btn-black-circle">
-                      <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M1 9L9 1M9 1H1M9 1V9" stroke="currentcolor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                      </svg>
-                    </span>
-                  </span>
-                </a>
+                <button class="animated-border-box" tabindex="-1" aria-hidden="true"><a class="tp-btn-gradient p-relative" href="${service.href}"><span></span>See Our Services</a></button>
               </div>
               <div class="tp-service-category">
                 ${service.categories.map((cat) => `<span>${cat}</span>`).join('')}

@@ -379,44 +379,6 @@
  @apply flex items-center ml-auto gap-[10px];
 }
 
-.nb {
- @apply inline-flex items-center font-semibold no-underline tracking-[.06em] uppercase gap-[6px] pt-[8px] pb-[8px] pl-[16px] pr-[16px] text-[11px];
-  font-family: var(--font-heading);
-  transition: all .3s var(--ease);
-}
-
-.nb-g {
- @apply border border-solid bg-transparent text-(--text-2) border-(--border-2) rounded-[6px] pt-[8px] pb-[8px] pl-[18px] pr-[18px];
-}
-
-.nb-g:hover,
-.nb-g:focus-visible {
- @apply text-(--text) outline-none border-(--teal);
-  background-color: rgba(0, 255, 200, 0.04);
-}
-
-.nb-f {
- @apply text-(--bg) bg-(--teal) border-none font-bold rounded-[6px] pt-[9px] pb-[9px] pl-[20px] pr-[20px];
-}
-
-.nb-f:hover,
-.nb-f:focus-visible {
- @apply bg-(--teal-2) -translate-y-px outline-none;
-  box-shadow: 0 0 24px var(--teal-glow);
-}
-
-.nav.scrolled .nb-g {
- @apply hidden;
-}
-
-.nav.scrolled .nb {
- @apply pt-[6px] pb-[6px] pl-[14px] pr-[14px] text-[10px];
-}
-
-.nav.scrolled .nb-f {
- @apply pt-[7px] pb-[7px] pl-[16px] pr-[16px];
-}
-
 .burger {
  @apply hidden flex-col bg-none border-none cursor-pointer border gap-[4px] p-[6px] z-201;
 }
@@ -461,12 +423,6 @@
 .mobile-nav a:hover,
 .mobile-nav a.active {
  @apply opacity-100 text-(--teal);
-}
-
-.mobile-nav .mob-cta {
- @apply bg-(--teal) mt-[12px] pt-[14px] pb-[14px] pl-[28px] pr-[28px] rounded-[6px] text-(--bg) opacity-100;
-  font-size: 13px !important;
-  font-weight: bold !important;
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -564,7 +520,7 @@
 } */
 
 .hero-morph-container {
- @apply inline-block align-top min-w-[5em] whitespace-nowrap;
+ @apply block align-top min-w-[5em] whitespace-nowrap;
 }
 
 .hero-morph {
@@ -596,42 +552,6 @@
 /* CTAs */
 .hero-btn {
  @apply flex gap-3 w-auto items-center flex-wrap opacity-0 p-5 xl:p-0;
-}
-
-.hb {
- @apply inline-flex items-center font-bold no-underline tracking-[.06em] uppercase relative gap-[8px];
-  font-family: var(--font-heading);
-  transition: all .35s var(--ease);
-}
-
-.hb-main {
- @apply bg-(--teal) text-(--bg) border-none pt-[15px] pb-[15px] pl-[32px] pr-[32px] text-[13px] rounded-[6px];
-  box-shadow: 0 0 20px rgba(0, 255, 200, .08);
-}
-
-.hb-main:hover,
-.hb-main:focus-visible {
- @apply bg-(--teal-2) -translate-y-[2px] outline-none;
-  box-shadow: 0 0 40px var(--teal-glow), 0 6px 20px rgba(0, 255, 200, .12);
-}
-
-.hb-main svg {
-  transition: transform .3s;
-}
-
-.hb-main:hover svg,
-.hb-main:focus-visible svg {
- @apply translate-x-[3px];
-}
-
-.hb-out {
- @apply bg-transparent border border-solid border-(--border-2) text-(--text-2) pt-[12px] pb-[12px] pl-[24px] pr-[24px] text-[11px] rounded-[6px];
-}
-
-.hb-out:hover,
-.hb-out:focus-visible {
- @apply border-(--teal) text-(--teal) outline-none;
-  background-color: rgba(0, 255, 200, 0.03);
 }
 
 /* Trust */
@@ -766,8 +686,7 @@
 /* ═══ RESPONSIVE ═══ */
 @media(max-width:900px) {
 
-  .nav-links,
-  .nav-end .nb {
+  .nav-links {
    @apply hidden;
   }
 
@@ -827,10 +746,6 @@
 @media(max-width:640px) {
   .hero-btn {
    @apply flex-col items-stretch;
-  }
-
-  .hb {
-   @apply justify-center;
   }
 
   .hero-title {
@@ -1498,23 +1413,6 @@
 .svc-cta-trust {
  @apply uppercase text-(--text-3) tracking-widest text-[10px];
   font-family: var(--font-body);
-}
-
-.svc-cta-btn {
- @apply font-bold uppercase text-(--bg) bg-(--teal) no-underline cursor-pointer tracking-widest text-[12px] pt-[14px] pb-[14px] pl-[32px] pr-[32px];
-  font-family: var(--font-heading);
-  clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
-  transition: background .3s var(--ease), transform .3s var(--ease), box-shadow .3s var(--ease);
-  box-shadow: 0 0 20px rgba(0, 255, 200, .15);
-}
-
-.svc-cta-btn:hover {
- @apply bg-(--teal-2) -translate-y-px;
-  box-shadow: 0 0 30px rgba(0, 255, 200, .25)
-}
-
-.svc-cta-btn:focus-visible {
- @apply outline-2 outline-solid outline-(--teal) outline-offset-[3px];
 }
 
 /* ── Services V2 — Premium Masonry Grid ── */
@@ -4551,29 +4449,6 @@
   font-size: clamp(13px, 1.1vw, 15px);
   margin-bottom: clamp(28px, 4vh, 40px);
  @apply max-w-[480px];
-}
-
-.fcta-btn {
- @apply inline-flex items-center gap-2 px-8 py-3.5 md:py-[15px] min-h-12 font-bold no-underline tracking-wider uppercase bg-(--teal) text-(--bg) border-none cursor-pointer text-[13px];
-  font-family: var(--font-heading);
-  clip-path: polygon(10px 0%, 100% 0%, calc(100% - 10px) 100%, 0% 100%);
-  transition: all .35s var(--ease);
-}
-
-.fcta-btn:hover,
-.fcta-btn:focus-visible {
- @apply bg-(--teal-2);
-  box-shadow: 0 0 48px var(--teal-glow), 0 8px 24px rgba(var(--teal-rgb), .12);
-  transform: translateY(-2px);
-  outline: none;
-}
-
-.fcta-btn svg {
-  transition: transform .3s
-}
-
-.fcta-btn:hover svg {
-  transform: translateX(3px)
 }
 
 .fcta-reassure {
