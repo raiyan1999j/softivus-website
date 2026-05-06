@@ -142,6 +142,7 @@
   --color-secondary: #010108;  /* bg    — page & section backgrounds */
   --color-accent:    #AEE90D;  /* lime  — CTA buttons, social icons, hover states */
   --color-neutral:   #8892B0;  /* steel — body copy, subtitles, muted labels */
+  --color-signal:    var(--signal);
 }
 
 /* ═══ typography ═══ */

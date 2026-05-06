@@ -193,7 +193,7 @@
     right: 100%;
     width: 80px;
     height: 1px;
-    background-color: var(--color-primary);
+    background-color: var(--signal);
     display: inline-block;
 }
 
@@ -211,16 +211,16 @@
     border-radius: 50%;
     display: inline-block;
     transform: translateY(-7px);
-    background-color: var(--color-primary);
+    background-color: var(--signal);
 }
 
 /* ── ar-about-funfact-color overrides the line color ── */
 .ar-about-funfact-color .crp-hero-funfact-line {
-    background-color: var(--color-primary);
+    background-color: var(--signal);
 }
 
 .ar-about-funfact-color .crp-hero-funfact-line::before {
-    background-color: var(--color-primary);
+    background-color: var(--signal);
 }
 
 /* ── tp-contact-main-ptb / tp-contact-main-bottom (from agntix L34527) ── */
@@ -386,7 +386,7 @@
 .tp-contact-main-funfact-wrap {
     display: flex;
     justify-content: flex-end;
-    margin-right: 20%;
+    margin-right: -180%;
 }
 
 @media (max-width: 1400px) {

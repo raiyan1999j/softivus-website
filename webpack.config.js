@@ -34,14 +34,14 @@ function generateHtmlPlugins(rootDir) {
 const htmlFiles = generateHtmlPlugins(rootDirectory);
 // dynamic partial files
 const partialsDir = path.resolve(__dirname, 'src/partials');
-const includeMappings = {};
+const includeMappings = [];
 fs.readdirSync(partialsDir)
   .filter((file) => path.extname(file) === '.html')
   .forEach((file) => {
     const partial = path.basename(file, '.html');
     const content = fs.readFileSync(path.join(partialsDir, file), 'utf-8');
-    includeMappings[`<include-${partial} />`] = content;
-    includeMappings[`<include-${partial}></include-${partial}>`] = content;
+    includeMappings.push({ tag: `<include-${partial} />`, content });
+    includeMappings.push({ tag: `<include-${partial}></include-${partial}>`, content });
   });
 
 module.exports = {
