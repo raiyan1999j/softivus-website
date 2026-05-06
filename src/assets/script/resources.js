@@ -168,16 +168,190 @@ function renderResourceGrids() {
   });
 }
 
+/**
+ * Renders the product catalog grid dynamically.
+ */
+function renderProducts() {
+  const products = [
+    {
+      title: 'eLMS - Online Learning...',
+      desc: 'eLMS - Online Learning Management System LMS | Flutter App with Laravel...',
+      image: 'assets/img/allwork/portfolio-thumb-1.png',
+      price: '$39.00',
+      oldPrice: '$129.00',
+      discount: '70% off',
+      rating: '5',
+      sales: '81+',
+      awards: [1, 2, 3],
+      delay: 0,
+    },
+    {
+      title: 'eShop Plus',
+      desc: 'eShop Plus - Multi Vendor eCommerce, Multi Module Flutter App with...',
+      image: 'assets/img/allwork/portfolio-thumb-2.png',
+      price: '$59.00',
+      rating: '5',
+      sales: '161+',
+      awards: [1, 2],
+      delay: 0.1,
+    },
+    {
+      title: 'eClassify',
+      desc: 'eClassify - Classified Buy and Sell Marketplace Flutter App with Laravel...',
+      image: 'assets/img/allwork/portfolio-thumb-3.png',
+      price: '$69.00',
+      rating: '4.87',
+      sales: '1059+',
+      delay: 0.2,
+    },
+    {
+      title: 'eProperty',
+      desc: 'Complete Real Estate Management System with Mobile App Support.',
+      image: 'assets/img/allwork/portfolio-thumb-4.png',
+      price: '$49.00',
+      rating: '4.9',
+      sales: '240+',
+      awards: [1],
+      delay: 0.1,
+    },
+    {
+      title: 'eBooking',
+      desc: 'Service Booking & Appointment Scheduling Solution for Businesses.',
+      image: 'assets/img/allwork/portfolio-thumb-5.png',
+      price: '$35.00',
+      rating: '5',
+      sales: '150+',
+      awards: [2],
+      delay: 0.2,
+    },
+    {
+      title: 'eDelivery',
+      desc: 'Multi-Restaurant Food & Grocery Delivery Management Platform.',
+      image: 'assets/img/allwork/portfolio-thumb-6.png',
+      price: '$79.00',
+      rating: '4.8',
+      sales: '500+',
+      delay: 0.3,
+    },
+    {
+      title: 'eTicket',
+      desc: 'Event Management and Online Ticketing Solution.',
+      image: 'assets/img/allwork/portfolio-thumb-7.png',
+      price: '$29.00',
+      rating: '5',
+      sales: '120+',
+      delay: 0.1,
+    },
+    {
+      title: 'eDoctor',
+      desc: 'Telemedicine & Health Consultancy Platform with Appointment Booking.',
+      image: 'assets/img/allwork/portfolio-thumb-8.png',
+      price: '$55.00',
+      rating: '4.95',
+      sales: '320+',
+      delay: 0.2,
+    },
+    {
+      title: 'ePharmacy',
+      desc: 'Medicine Delivery & Pharmacy Management System.',
+      image: 'assets/img/allwork/portfolio-thumb-9.png',
+      price: '$45.00',
+      rating: '4.7',
+      sales: '410+',
+      delay: 0.3,
+    },
+    {
+      title: 'eMarket',
+      desc: 'Multi-Vendor Marketplace with Advanced Admin Dashboard.',
+      image: 'assets/img/project/project-1.png',
+      price: '$89.00',
+      rating: '5',
+      sales: '980+',
+      delay: 0.1,
+    },
+    {
+      title: 'ePos',
+      desc: 'Cloud-Based Point of Sale System for Retail & Restaurants.',
+      image: 'assets/img/project/project-2.png',
+      price: '$59.00',
+      rating: '4.85',
+      sales: '650+',
+      delay: 0.2,
+    },
+    {
+      title: 'eRent',
+      desc: 'Vehicle Rental and Management Software with Customer App.',
+      image: 'assets/img/project/project-3.png',
+      price: '$39.00',
+      rating: '4.9',
+      sales: '210+',
+      delay: 0.3,
+    },
+  ];
+
+  const grid = document.querySelector('.res-products-grid');
+  if (!grid) return;
+
+  grid.innerHTML = products
+    .map((prod) => {
+      const discountBadge = prod.discount ? `<span class="res-prod-card__badge-discount">${prod.discount}</span>` : '';
+      const awards = prod.awards
+        ? `
+        <div class="res-prod-card__icons">
+          ${prod.awards.map((id) => `<img src="assets/img/home-06/award/award-${id}.png" alt="icon" />`).join('')}
+        </div>`
+        : '';
+      const oldPrice = prod.oldPrice ? `<span class="res-prod-card__old-price">${prod.oldPrice}</span>` : '';
+
+      return `
+      <div class="res-prod-card tp_fade_anim" data-delay="${prod.delay}">
+        <div class="res-prod-card__image">
+          ${discountBadge}
+          <img src="${prod.image}" alt="Product" />
+          ${awards}
+        </div>
+        <div class="res-prod-card__body">
+          <h4 class="res-prod-card__title"><a href="details.html">${prod.title}</a></h4>
+          <p class="res-prod-card__desc">${prod.desc}</p>
+          <div class="res-prod-card__rating">
+            <span class="res-prod-card__stars"><i class="ph-bold ph-star"></i> (${prod.rating})</span>
+            <span class="res-prod-card__sales">${prod.sales} Sales</span>
+          </div>
+          <div class="res-prod-card__divider"></div>
+          <div class="res-prod-card__footer">
+            <div class="res-prod-card__price-box">
+              <span class="res-prod-card__price-label">Price:</span>
+              <div class="res-prod-card__prices">
+                <span class="res-prod-card__price">${prod.price}</span>
+                ${oldPrice}
+              </div>
+            </div>
+            <button class="res-prod-card__buy"><i class="ph-bold ph-shopping-cart"></i> Buy Now</button>
+          </div>
+        </div>
+      </div>`;
+    })
+    .join('');
+}
+
 export function initResourcesPage(reducedMotion, smoother) {
   gsap.registerPlugin(ScrollTrigger);
 
   renderCategories();
   renderResourceGrids();
+  renderProducts();
 
   if (reducedMotion) return;
 
   /* ── 1. Fade-in animations ── */
-  const fadeEls = document.querySelectorAll('.res-hero .tp_fade_anim, ' + '.res-categories .tp_fade_anim, ' + '.res-featured .tp_fade_anim, ' + '.res-grid-section .tp_fade_anim, ' + '.res-products .tp_fade_anim, ' + '.res-cta .tp_fade_anim');
+  const fadeEls = document.querySelectorAll(
+    '.res-hero .tp_fade_anim, ' +
+      '.res-categories .tp_fade_anim, ' +
+      '.res-featured .tp_fade_anim, ' +
+      '.res-grid-section .tp_fade_anim, ' +
+      '.res-products .tp_fade_anim, ' +
+      '.res-cta .tp_fade_anim'
+  );
 
   fadeEls.forEach((el) => {
     const delay = parseFloat(el.dataset.delay) || 0.1;
@@ -341,7 +515,22 @@ export function initResourcesPage(reducedMotion, smoother) {
       pinSpacing: false,
       onRefresh: (self) => {
         if (window.innerWidth <= 991) self.kill();
-      }
+      },
     });
   }
+
+  /* ── 9. Exclusive Accordion (One at a time) ── */
+  const details = document.querySelectorAll('.res-sidebar-accordion');
+  details.forEach((targetDetail) => {
+    targetDetail.addEventListener('click', (e) => {
+      // We only care when it's being opened
+      if (!targetDetail.open) {
+        details.forEach((detail) => {
+          if (detail !== targetDetail) {
+            detail.removeAttribute('open');
+          }
+        });
+      }
+    });
+  });
 }
