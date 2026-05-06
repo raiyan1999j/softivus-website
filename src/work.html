@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -16,7 +16,7 @@
   </head>
 
   <body>
-    <include-header />
+    <include-header></include-header>
     <div id="smooth-wrapper">
       <div id="smooth-content">
         <!-- section:heroArea -->
@@ -37,13 +37,13 @@
                         <span class="hidden md:inline-block"><img src="assets/img/home-07/hero/hero-text-img.png" alt="" /></span>
                         Products for Scale.
                       </h1>
-                      <div class="" data-delay=".7">
-                        <button class="animated-border-box" tabindex="-1" aria-hidden="true">
+                      <div class="tp_fade_anim" data-delay=".7">
+                        <div class="animated-border-box">
                           <a class="tp-btn-gradient p-relative" href="portfolio-col-3.html">
                             <span></span>
                             Explore our Work
                           </a>
-                        </button>
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -89,9 +89,9 @@
                     recent <br />
                     <span class="text-(--color-primary)">projects</span>
                   </h2>
-                  <div class="tp_fade_anim" data-delay=".5" data-fade-from="top" data-ease="bounce">
-                    <button class="animated-border-box" tabindex="-1" aria-hidden="true"><a class="tp-btn-gradient p-relative" href="allwork.html"><span></span>Explore All Projects</a></button>
-                  </div>
+                    <div class="tp_fade_anim" data-delay=".5" data-fade-from="top" data-ease="bounce">
+                      <div class="animated-border-box"><a class="tp-btn-gradient p-relative" href="allwork.html"><span></span>Explore All Projects</a></div>
+                    </div>
                 </div>
               </div>
               <div class="xl:w-7/12 w-full px-4">
@@ -112,7 +112,7 @@
                 <span class="w-[8px] h-[8px] rounded-full inline-block" style="background-color: var(--color-primary)"></span>
                 <span class="text-[13px] font-semibold tracking-widest uppercase" style="color: var(--text)">Featured Projects</span>
               </div>
-              <button class="animated-border-box" tabindex="-1" aria-hidden="true"><a class="tp-btn-gradient p-relative" href="allwork.html"><span></span>View all Works</a></button>
+              <div class="animated-border-box"><a class="tp-btn-gradient p-relative" href="allwork.html"><span></span>View all Works</a></div>
             </div>
 
             <!-- Two Column Grid -->
@@ -365,7 +365,7 @@
             <div class="sw-context-row mb-100">
               <div class="sw-context-btn">
                 <div class="sw-choose-btn-wrap tp_fade_anim" data-delay=".3">
-                  <button class="animated-border-box" tabindex="-1" aria-hidden="true"><a class="tp-btn-gradient p-relative" href="services.html"><span></span>KNOW MORE</a></button>
+                  <div class="animated-border-box"><a class="tp-btn-gradient p-relative" href="services.html"><span></span>KNOW MORE</a></div>
                 </div>
               </div>
               <div class="sw-context-list">
@@ -396,7 +396,7 @@
             </div>
           </div>
         </section>
-        <include-footer />
+        <include-footer></include-footer>
       </div>
     </div>
 

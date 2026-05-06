@@ -1,15 +1,15 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-    <title>Softivus — Resources & Insights</title>
+    <title>Softivus — Resources &amp; Insights</title>
 
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/bold/style.css" />
   </head>
 
   <body>
-    <include-header />
+    <include-header></include-header>
     <div id="smooth-wrapper">
       <div id="smooth-content">
         <!-- ════════════════════════════════════════
@@ -33,12 +33,12 @@
             </div>
 
             <nav class="res-hero__filters tp_fade_anim" data-delay=".7">
-              <button class="res-filter-btn active" data-filter="all">All</button>
-              <button class="res-filter-btn" data-filter="blog">Blog</button>
-              <button class="res-filter-btn" data-filter="whitepaper">Whitepapers</button>
-              <button class="res-filter-btn" data-filter="case-study">Case Studies</button>
-              <button class="res-filter-btn" data-filter="tutorial">Tutorials</button>
-              <button class="res-filter-btn" data-filter="video">Videos</button>
+              <button type="button" class="res-filter-btn active" data-filter="all">All</button>
+              <button type="button" class="res-filter-btn" data-filter="blog">Blog</button>
+              <button type="button" class="res-filter-btn" data-filter="whitepaper">Whitepapers</button>
+              <button type="button" class="res-filter-btn" data-filter="case-study">Case Studies</button>
+              <button type="button" class="res-filter-btn" data-filter="tutorial">Tutorials</button>
+              <button type="button" class="res-filter-btn" data-filter="video">Videos</button>
             </nav>
           </div>
           <div class="res-hero__glow"></div>
@@ -91,7 +91,7 @@
                       <span class="res-featured__card-read-time">40 min read</span>
                     </div>
                   </div>
-                  <button class="animated-border-box" tabindex="-1" aria-hidden="true"><a class="tp-btn-gradient p-relative" href="#"><span></span>Read Now</a></button>
+                  <div class="animated-border-box"><a class="tp-btn-gradient p-relative" href="#"><span></span>Read Now</a></div>
                 </div>
               </div>
             </div>
@@ -111,7 +111,7 @@
             <div class="res-resources-grid" id="newTemplatesGrid"></div>
 
             <div class="res-grid-section__load-more tp_fade_anim" data-delay=".3">
-              <button class="res-btn-outline" id="loadMoreNewBtn">
+              <button type="button" class="res-btn-outline" id="loadMoreNewBtn">
                 <span>Load More Resources</span>
                 <i class="ph-bold ph-arrow-down"></i>
               </button>
@@ -132,7 +132,7 @@
             <div class="res-resources-grid" id="featuredTemplatesGrid"></div>
 
             <div class="res-grid-section__load-more tp_fade_anim" data-delay=".3">
-              <button class="res-btn-outline" id="loadMoreFeaturedBtn">
+              <button type="button" class="res-btn-outline" id="loadMoreFeaturedBtn">
                 <span>Load More Resources</span>
                 <i class="ph-bold ph-arrow-down"></i>
               </button>
@@ -152,7 +152,7 @@
                 <p class="res-cta__desc">Get our latest engineering insights, tutorials, and case studies delivered straight to your inbox. No spam, just high-signal content.</p>
                 <div class="res-cta__form">
                   <input type="email" class="res-cta__input" placeholder="you@company.com" aria-label="Email address" />
-                  <button class="res-cta__submit">Subscribe <i class="ph-bold ph-paper-plane-tilt"></i></button>
+                  <button type="submit" class="res-cta__submit">Subscribe <i class="ph-bold ph-paper-plane-tilt"></i></button>
                 </div>
                 <span class="res-cta__note">Join 2,400+ engineers. Unsubscribe anytime.</span>
               </div>
@@ -177,7 +177,7 @@
           </div>
         </section>
 
-        <include-footer />
+        <include-footer></include-footer>
       </div>
     </div>
 

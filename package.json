@@ -8,7 +8,8 @@
     "start": "webpack serve",
     "dev": "node watch-new-files.js",
     "build": "webpack --mode production",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "validate:html": "html-validate \"src/**/*.html\""
   },
   "devDependencies": {
     "autoprefixer": "^10.4.22",
@@ -17,6 +18,7 @@
     "css-loader": "^7.1.2",
     "file-loader": "^6.2.0",
     "html-loader": "^5.1.0",
+    "html-validate": "^10.15.0",
     "html-webpack-plugin": "^5.6.3",
     "html-webpack-simple-include-plugin": "^1.0.6",
     "kill-port": "^2.0.1",
