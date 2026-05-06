@@ -17,7 +17,7 @@ export function initServicesPage(reducedMotion, smoother) {
         'Whether you need stunning visuals for your website, captivating graphics <br /> for your marketing materials, or innovative UI/UX designs for your app, our <br /> team of experts is here to turn your vision into reality.',
       image: 'assets/resources/services/service-1.png',
       categories: ['UX Design', 'User Testing', 'Motion Design', 'Product Prototype'],
-      href: 'service-details-dark.html',
+      href: 'resources.html',
     },
     {
       id: '02.',
@@ -25,7 +25,7 @@ export function initServicesPage(reducedMotion, smoother) {
       description: 'Our product design services focus on creating intuitive and aesthetically <br /> pleasing products that resonate with your audience and stand out <br /> in the market.',
       image: 'assets/resources/services/service-2.png',
       categories: ['UX Design', 'User Testing', 'Product Prototype', 'Mobile UI', 'Sotware UI design', 'Web app design'],
-      href: 'service-details-dark.html',
+      href: 'resources.html',
     },
     {
       id: '03.',
@@ -33,7 +33,7 @@ export function initServicesPage(reducedMotion, smoother) {
       description: 'From website development and e-commerce platforms to custom <br /> software and mobile apps, our development team has the expertise to <br /> bring your ideas to life.',
       image: 'assets/resources/services/service-3.png',
       categories: ['UX Design', 'Frontend', 'Backend', 'E-commerce', 'No Code / Low Code'],
-      href: 'service-details-dark.html',
+      href: 'resources.html',
     },
     {
       id: '04.',
@@ -41,7 +41,7 @@ export function initServicesPage(reducedMotion, smoother) {
       description: "It's the core of your company's identity. It guides all business decisions, <br /> ensuring a consistent and impactful presence in the market.",
       image: 'assets/resources/services/service-4.png',
       categories: ['Research & Insights', 'Unique Ways', 'Value Proposition', 'Naming', 'Verbal Identity'],
-      href: 'service-details-dark.html',
+      href: 'resources.html',
     },
   ];
 
