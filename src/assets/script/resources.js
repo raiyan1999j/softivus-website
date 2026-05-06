@@ -177,7 +177,7 @@ export function initResourcesPage(reducedMotion, smoother) {
   if (reducedMotion) return;
 
   /* ── 1. Fade-in animations ── */
-  const fadeEls = document.querySelectorAll('.res-hero .tp_fade_anim, ' + '.res-categories .tp_fade_anim, ' + '.res-featured .tp_fade_anim, ' + '.res-grid-section .tp_fade_anim, ' + '.res-cta .tp_fade_anim');
+  const fadeEls = document.querySelectorAll('.res-hero .tp_fade_anim, ' + '.res-categories .tp_fade_anim, ' + '.res-featured .tp_fade_anim, ' + '.res-grid-section .tp_fade_anim, ' + '.res-products .tp_fade_anim, ' + '.res-cta .tp_fade_anim');
 
   fadeEls.forEach((el) => {
     const delay = parseFloat(el.dataset.delay) || 0.1;
@@ -329,4 +329,19 @@ export function initResourcesPage(reducedMotion, smoother) {
       }, 1200);
     });
   });
+
+  /* ── 8. Sticky Sidebar ── */
+  const sidebar = document.querySelector('.res-sidebar');
+  if (sidebar && window.innerWidth > 991) {
+    ScrollTrigger.create({
+      trigger: '.res-products',
+      start: 'top 120px',
+      end: 'bottom bottom',
+      pin: sidebar,
+      pinSpacing: false,
+      onRefresh: (self) => {
+        if (window.innerWidth <= 991) self.kill();
+      }
+    });
+  }
 }

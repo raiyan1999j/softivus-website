@@ -34,15 +34,14 @@ function generateHtmlPlugins(rootDir) {
 const htmlFiles = generateHtmlPlugins(rootDirectory);
 // dynamic partial files
 const partialsDir = path.resolve(__dirname, 'src/partials');
-const partialFiles = fs
-  .readdirSync(partialsDir)
+const includeMappings = {};
+fs.readdirSync(partialsDir)
   .filter((file) => path.extname(file) === '.html')
-  .map((file) => {
+  .forEach((file) => {
     const partial = path.basename(file, '.html');
-    return {
-      tag: `<include-${partial} />`,
-      content: fs.readFileSync(path.join(partialsDir, file)),
-    };
+    const content = fs.readFileSync(path.join(partialsDir, file), 'utf-8');
+    includeMappings[`<include-${partial} />`] = content;
+    includeMappings[`<include-${partial}></include-${partial}>`] = content;
   });
 
 module.exports = {
@@ -120,7 +119,7 @@ module.exports = {
       patterns: [{ from: 'src/assets', to: 'assets' }],
     }),
     ...htmlFiles,
-    new HtmlWebpackSimpleIncludePlugin([...partialFiles]),
+    new HtmlWebpackSimpleIncludePlugin(includeMappings),
   ],
   output: {
     filename: 'assets/script/app.js',
