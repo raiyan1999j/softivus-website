@@ -213,6 +213,26 @@ export function initGlobalReveals() {
 }
 initGlobalReveals();
 
+/* ── 4. Global Marquee Helper ── */
+export function initMarquees() {
+  document.querySelectorAll('.proof-track, .foot-marquee-track').forEach((track) => {
+    if (track.dataset.marqueeDone === 'true') return;
+
+    const originalItems = [...track.children];
+    if (originalItems.length === 0) return;
+
+    // Clear and re-populate with exactly 4 sets to ensure consistent speed
+    track.innerHTML = '';
+    const fragment = document.createDocumentFragment();
+    for (let i = 0; i < 4; i++) {
+      originalItems.forEach(item => fragment.appendChild(item.cloneNode(true)));
+    }
+    track.appendChild(fragment);
+    track.dataset.marqueeDone = 'true';
+  });
+}
+initMarquees();
+
 /* ── 4. Initialize Page-Specific Modules ── */
 /* ── 4. Footer Back to Top ── */
 const footBtt = document.getElementById('footBtt');

@@ -255,7 +255,7 @@ export function initServicesPage(reducedMotion, smoother) {
         spaceBetween: 30,
         centeredSlides: false,
         allowTouchMove: false,
-        speed: 12000,
+        speed: 180000,
         autoplay: {
           delay: 1,
           disableOnInteraction: false,

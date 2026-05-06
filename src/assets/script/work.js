@@ -58,7 +58,8 @@ export function initWorkPage(reducedMotion, smoother) {
       .join('');
 
     // Set content and then duplicate it for seamless CSS scroll
-    track.innerHTML = html + html;
+    // Set content and duplicate 4 times for seamless CSS scroll on wide screens
+    track.innerHTML = html + html + html + html;
   }
 
   /* ── 4. Project Items (Dynamic Render) ── */
@@ -211,7 +212,7 @@ export function initWorkPage(reducedMotion, smoother) {
 
       // 2. Init Slick for Hero
       const slickOptions = {
-        speed: 10000,
+        speed: 100000,
         autoplay: true,
         autoplaySpeed: 0,
         cssEase: 'linear',

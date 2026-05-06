@@ -228,16 +228,15 @@ export function initMainPage(reducedMotion, smoother) {
         `<div class="stack-item"><i class="ph ${icon}"></i><span>${label}</span></div>`
       ).join('');
 
-    // render twice for seamless infinite loop
-    track.innerHTML = renderItems(stackData) + renderItems(stackData);
+    // render multiple times to ensure no gaps on very wide screens
+    const itemHtml = renderItems(stackData);
+    track.innerHTML = itemHtml + itemHtml + itemHtml + itemHtml;
   })();
 
-  /* ── 12. Proof marquee ── */
+  /* ── 12. Industry Grid ── */
   renderIndustries();
-  document.querySelectorAll('.proof-track').forEach((track) => {
-    const items = [...track.children];
-    items.forEach((item) => track.appendChild(item.cloneNode(true)));
-  });
+  
+  // Marquee cloning handled globally in index.js for all pages
 
   /* ── foot marquee: guarantee seamless infinite loop ── */
   document.querySelectorAll('.foot-marquee-track').forEach((track) => {

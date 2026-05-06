@@ -888,15 +888,16 @@
 
 /* Track — cloned by JS for seamless loop */
 .proof-track {
- @apply flex items-center w-max will-change-transform gap-[12px];
+  @apply flex items-center w-max will-change-transform gap-[12px];
+  padding-right: 12px; /* Matches the gap for a perfect -50% loop */
 }
 
 .proof-track--ltr {
-  animation: marquee-ltr 40s linear infinite
+  animation: marquee-ltr 600s linear infinite;
 }
 
 .proof-track--rtl {
-  animation: marquee-rtl 45s linear infinite
+  animation: marquee-rtl 650s linear infinite;
 }
 
 @keyframes marquee-ltr {
@@ -2914,7 +2915,7 @@
 
 .marquee-inner {
  @apply flex items-center w-max;
-  animation: marquee-scroll 40s linear infinite;
+  animation: marquee-scroll 600s linear infinite;
 }
 
 .marquee-unit {
@@ -3764,9 +3765,10 @@
 }
 
 .stack-marquee {
-  @apply flex w-max px-10;
+  @apply flex w-max;
   gap: 14px;
-  animation: marquee-scroll 40s linear infinite;
+  padding-right: 14px; /* Matches the gap for a perfect -50% loop */
+  animation: marquee-scroll 600s linear infinite;
 }
 
 .stack-marquee:hover {
@@ -3818,7 +3820,7 @@
   }
 
   to {
-    transform: translateX(calc(-50% - 40px));
+    transform: translateX(-50%);
   }
 }
 
@@ -4552,12 +4554,15 @@
 }
 
 .foot-marquee-track {
- @apply flex items-center gap-8 w-max font-bold tracking-widest uppercase whitespace-nowrap;
+  @apply flex items-center gap-8 w-max font-bold tracking-widest uppercase whitespace-nowrap;
   color: var(--black);
   opacity: 1;
   font-family: var(--font-heading);
   font-size: clamp(14px, 1.5vw, 18px);
-  animation: marquee-ltr 30s linear infinite;
+  padding-right: 2rem; /* Half of gap-8 (32px / 2 = 16px or 2rem in some contexts, but gap-8 is 2rem) */
+  /* Wait, gap-8 in Tailwind is 2rem (32px). So padding-right should be 32px. */
+  padding-right: 32px;
+  animation: marquee-ltr 600s linear infinite;
   will-change: transform;
   animation-play-state: running;
 }
@@ -6393,12 +6398,12 @@
 
 /* Left-to-right (default) */
 .proof-track--ltr {
-  animation: marquee-ltr 28s linear infinite;
+  animation: marquee-ltr 600s linear infinite;
 }
 
 /* Right-to-left */
 .proof-track--rtl {
-  animation: marquee-rtl 32s linear infinite;
+  animation: marquee-rtl 650s linear infinite;
 }
 
 /* Pause on hover */
