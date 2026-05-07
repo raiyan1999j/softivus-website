@@ -45,14 +45,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/raiyan1999j/softivus-fintrix.git"
+    "url": "git+ssh://git@github.com/raiyan1999j/softivus-website.git"
   },
   "keywords": [
     "dashboard"
   ],
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/raiyan1999j/softivus-fintrix/issues"
+    "url": "https://github.com/raiyan1999j/softivus-website/issues"
   },
-  "homepage": "https://github.com/raiyan1999j/softivus-fintrix#readme"
+  "homepage": "https://github.com/raiyan1999j/softivus-website#readme"
 }
